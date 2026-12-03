@@ -89,6 +89,7 @@ def call_model(
     model: str = "qwen2.5-7b-instruct-q4-k-m",
     api_key: str | None = None,
     json_mode: str = "schema",
+    timeout: float = 300,
 ) -> tuple[str, dict, float]:
     if "qwen3" in model.lower() and "qwen3.8" not in model.lower():
         user += "\n/no_think"
@@ -120,7 +121,7 @@ def call_model(
         headers=headers,
     )
     started = time.perf_counter()
-    with urllib.request.urlopen(request, timeout=300, context=HTTPS_CONTEXT) as response:
+    with urllib.request.urlopen(request, timeout=timeout, context=HTTPS_CONTEXT) as response:
         data = json.load(response)
     choice = data["choices"][0]
     usage = {**data.get("usage", {}), "finish_reason": choice.get("finish_reason")}

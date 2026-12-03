@@ -230,6 +230,7 @@ def read_evidence(args, key, question, evidence):
         model=args.model,
         api_key=key,
         json_mode="object",
+        timeout=getattr(args, "request_timeout", 300),
     )
     return parse_answer(raw), usage, seconds
 

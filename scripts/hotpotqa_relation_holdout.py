@@ -3,6 +3,8 @@
 import argparse
 import csv
 import json
+import time
+import urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict
 from pathlib import Path
@@ -149,6 +151,18 @@ def make_plan(e, graph, contexts, encoder):
     return dict(id=e.id, question=e.question, anchors=anchors, witnesses=witnesses, arms=arms)
 
 
+def read_with_retry(args, key, question, evidence):
+    for attempt in range(3):
+        try:
+            return read_evidence(args, key, question, evidence)
+        except (TimeoutError, urllib.error.URLError) as exc:
+            if attempt == 2 or (
+                isinstance(exc, urllib.error.HTTPError) and exc.code < 500 and exc.code != 429
+            ):
+                raise
+            time.sleep(2**attempt)
+
+
 def read_plans(args, plans):
     path = args.out_dir / "reader.jsonl"
     answers = {r["digest"]: r for r in read_jsonl(path)}
@@ -165,7 +179,7 @@ def read_plans(args, plans):
     key = auth_key(args)
     with ThreadPoolExecutor(max_workers=args.workers) as executor:
         pending = {
-            executor.submit(read_evidence, args, key, question, ev): fingerprint
+            executor.submit(read_with_retry, args, key, question, ev): fingerprint
             for fingerprint, (_, question, ev) in work.items()
         }
         try:
@@ -213,19 +227,29 @@ def summarize(rows):
     return dict(n=len(rows), eligible=sum(r["eligible"] for r in rows), arms=stats, pairs=pairs)
 
 
-def late_article_counts(plans, gold, groups):
-    counts = dict(total=0, anchored=0, gold_in_candidates=0, reserved_gold=0)
-    for r in plans:
+def late_article_counts(plans, gold, groups, examples, contexts):
+    counts = dict(
+        total=0, anchored=0, valid_graph=0, gold_in_graph=0, gold_in_candidates=0, reserved_gold=0
+    )
+    for r, example in zip(plans, examples, strict=True):
+        if r["id"] != example.id:
+            raise ValueError("Mismatched example in late-article audit")
         if groups[r["id"]] != "later":
             continue
         facts = gold[r["id"]].supporting_facts
         anchored = {title for _, title in r["anchors"]}
+        paragraphs = grouped_paragraphs(example)
         witnesses = {w["title"]: w for w in r["witnesses"]}
         for title in {t for t, _ in facts if (t, 0) not in facts}:
             ids = {i for t, i in facts if t == title}
             witness = witnesses.get(title)
             counts["total"] += 1
-            counts["anchored"] += title in anchored
+            if title not in anchored:
+                continue
+            counts["anchored"] += 1
+            ctx = contexts[digest_paragraph(title, paragraphs[title])]
+            counts["valid_graph"] += ctx["valid"]
+            counts["gold_in_graph"] += any(tr["sent_id"] in ids for tr in ctx["triples"])
             if witness is not None:
                 counts["gold_in_candidates"] += bool(
                     ids.intersection(witness["candidate_sentences"])
@@ -287,7 +311,7 @@ def evaluate(args, examples, gold, groups, queries, contexts):
     summary["answer_criterion_met"] = all(
         all_arms["predicate"]["answer_f1"] >= all_arms[c]["answer_f1"] for c in ("opening", "joint")
     )
-    summary["late_articles"] = late_article_counts(plans, gold, groups)
+    summary["late_articles"] = late_article_counts(plans, gold, groups, examples, contexts)
     export_cases(args.out_dir / "cases.tsv", scored)
     summary["cost"] = {}
     for name in ("queries", "articles", "reader"):
@@ -324,5 +348,6 @@ if __name__ == "__main__":
         query_max_tokens=512,
         context_max_tokens=1536,
         reader_max_tokens=128,
+        request_timeout=45,
     )
     run(parser.parse_args())

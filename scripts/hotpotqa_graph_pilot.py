@@ -159,6 +159,7 @@ def extract_task(
                 model=args.model,
                 api_key=key,
                 json_mode="object",
+                timeout=getattr(args, "request_timeout", 300),
             )
             break
         except (TimeoutError, urllib.error.URLError):
