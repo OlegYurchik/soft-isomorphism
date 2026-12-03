@@ -3,7 +3,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
 
-from hotpotqa_conditional_matching import plan, text_pair  # noqa: E402
+from hotpotqa_conditional_matching import longest_pair, plan, text_pair  # noqa: E402
 from hotpotqa_graph_aware_extract import grouped_paragraphs  # noqa: E402
 
 from soft_isomorphism.hotpotqa import HotpotInput, Sentence  # noqa: E402
@@ -47,3 +47,10 @@ def test_article_bm25_ties_by_title_and_overlapping_names_are_retained_in_questi
     assert text_pair(ex, grouped_paragraphs(ex))[1] == []
     tied = HotpotInput("id2", "xyz", (Sentence("Z", 0, "text"), Sentence("A", 0, "text")))
     assert text_pair(tied, grouped_paragraphs(tied)) == (["A", "Z"], [])
+
+
+def test_longest_control_requires_a_unique_pair_of_disjoint_spans():
+    mentions = [(0, 3, "new", "New"), (0, 8, "new york", "New York"), (12, 16, "york", "York")]
+    assert longest_pair(mentions) == [("new york", "New York"), ("york", "York")]
+    tied = [(0, 1, "a", "A"), (2, 3, "b", "B"), (4, 5, "c", "C")]
+    assert longest_pair(tied) == []

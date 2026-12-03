@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 from dataclasses import asdict, replace
+from itertools import combinations
 from pathlib import Path
 from statistics import mean
 
@@ -24,7 +25,8 @@ from soft_isomorphism.hotpotqa import (
 )
 
 SPLIT = Path("configs/splits/hotpotqa-conditional-matching.json")
-ARMS = ("bm25", "text", "anchors_only", "graph")
+PRIMARY_ARMS = ("bm25", "text", "anchors_only", "graph")
+ARMS = (*PRIMARY_ARMS, "longest")
 METRICS = ("both", "support_f1", "answer_em", "answer_f1")
 
 
@@ -40,6 +42,22 @@ def text_pair(example, paragraphs):
         and sum(left < end and start < right for left, right, _, _ in mentions) == 1
     ]
     return best, mask
+
+
+def longest_pair(mentions):
+    """Prefer a unique disjoint pair covering the most characters of the question."""
+    best = []
+    size = 0
+    for left, right in combinations(mentions, 2):
+        if left[1] > right[0]:
+            continue
+        covered = left[1] - left[0] + right[1] - right[0]
+        if covered > size:
+            best = []
+            size = covered
+        if covered == size:
+            best.append([(left[2], left[3]), (right[2], right[3])])
+    return best[0] if len(best) == 1 else []
 
 
 def plan(example, query, encoder):
@@ -63,6 +81,9 @@ def plan(example, query, encoder):
     if match:
         arms["anchors_only"] = hybrid(anchors, [])
         arms["graph"] = hybrid(anchors, relations)
+    mentions = literal_mentions(example.question, paragraphs)
+    longest = longest_pair(mentions)
+    arms["longest"] = hybrid(longest, []) if longest else control
     for arm, ev in arms.items():
         if len(ev) != 5 or len({(s["title"], s["sent_id"]) for s in ev}) != 5:
             raise ValueError(f"Invalid evidence budget for {example.id} {arm}")
@@ -72,6 +93,8 @@ def plan(example, query, encoder):
         valid_query=query["valid"],
         text_titles=titles,
         graph_anchors=anchors,
+        longest_anchors=longest,
+        mention_count=len(mentions),
         relations=relations,
         arms=arms,
     )
@@ -87,6 +110,7 @@ def score(plans, gold, predictions, model):
             raise ValueError(f"Unexpected gold articles for {qid}")
         text_pair_ok = set(r["text_titles"]) == correct
         anchors = {t for _, t in r["graph_anchors"]}
+        longest = {t for _, t in r["longest_anchors"]}
         arm_scores = {}
         for arm, ev in r["arms"].items():
             answer = predictions[digest(qid, r["question"], ev, model)]["answer"]
@@ -101,6 +125,9 @@ def score(plans, gold, predictions, model):
                 id=qid,
                 valid_query=r["valid_query"],
                 matched=bool(anchors),
+                mention_count=r["mention_count"],
+                longest_matched=bool(r["longest_anchors"]),
+                longest_pair_ok=(longest == correct if longest else text_pair_ok),
                 text_pair_ok=text_pair_ok,
                 chosen_pair_ok=(anchors == correct if anchors else text_pair_ok),
                 scores=arm_scores,
@@ -144,12 +171,19 @@ def summarize(rows, queries, predictions):
         costs=costs,
         correct_text_pair=sum(r["text_pair_ok"] for r in rows),
         correct_chosen_pair=sum(r["chosen_pair_ok"] for r in rows),
+        correct_longest_pair=sum(r["longest_pair_ok"] for r in rows),
+        longest_matched=sum(r["longest_matched"] for r in rows),
         coverage_criterion_met=coverage,
         answer_criterion_met=answer,
         go=coverage and answer,
         comparisons={
             f"{a}_vs_{b}": {m: paired(rows, a, b, m) for m in METRICS}
-            for a, b in (("graph", "text"), ("anchors_only", "text"), ("graph", "anchors_only"))
+            for a, b in (
+                ("graph", "text"),
+                ("anchors_only", "text"),
+                ("graph", "anchors_only"),
+                ("graph", "longest"),
+            )
         },
     )
 
@@ -177,10 +211,35 @@ def run(args):
     predictions = {k: predictions[k] for k in expected}
     rows = score(plans, gold, predictions, args.model)
     summary = summarize(rows, queries, predictions)
+    shared = {
+        digest(r["id"], r["question"], r["arms"][arm], args.model)
+        for r in plans
+        for arm in PRIMARY_ARMS
+    }
+    summary["primary_reader"] = dict(
+        completions=len(shared), tokens=sum(predictions[k]["usage"]["total_tokens"] for k in shared)
+    )
+    summary["reader_tokens_per_arm"] = {
+        a: sum(
+            predictions[digest(r["id"], r["question"], r["arms"][a], args.model)]["usage"][
+                "total_tokens"
+            ]
+            for r in plans
+        )
+        for a in ARMS
+    }
     (args.out_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     with (args.out_dir / "cases.tsv").open("w", newline="") as stream:
         writer = csv.writer(stream, delimiter="\t", lineterminator="\n")
-        flags = ("valid_query", "matched", "text_pair_ok", "chosen_pair_ok")
+        flags = (
+            "valid_query",
+            "matched",
+            "text_pair_ok",
+            "chosen_pair_ok",
+            "mention_count",
+            "longest_matched",
+            "longest_pair_ok",
+        )
         writer.writerow(["id", *flags, *(f"{a}.{m}" for a in ARMS for m in METRICS)])
         for r in rows:
             writer.writerow(
