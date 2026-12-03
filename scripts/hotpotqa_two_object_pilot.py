@@ -88,6 +88,17 @@ def choose(ranked, joint):
     return (selected + [k for k in ranked if k not in selected])[:2]
 
 
+def rank_article_sentences(question, anchors, relations, paragraphs, encoder):
+    residual = norm(question)
+    for label, _ in sorted(anchors, key=lambda a: -len(a[0])):
+        residual = re.sub(r"(?<!\w)" + re.escape(label) + r"(?!\w)", " ", residual)
+    target = " ".join((" ".join(relations) + " " + residual).split())
+    texts = {(title, i): text for _, title in anchors for i, text in enumerate(paragraphs[title])}
+    encoder.encode_many({target, *texts.values()})
+    ranked = sorted(texts, key=lambda k: (-encoder.similarity(target, texts[k]), k[1], k[0]))
+    return target, ranked
+
+
 def plan(example, previous, graph, selected, contexts, encoder):
     paragraphs = grouped_paragraphs(example)
     match = anchor_pair(example.question, graph, paragraphs, selected)
@@ -95,23 +106,17 @@ def plan(example, previous, graph, selected, contexts, encoder):
     if not match:
         return dict(id=example.id, question=example.question, anchors=[], arms=arms)
     anchors, relations = match
+    target, ranked = rank_article_sentences(
+        example.question, anchors, relations, paragraphs, encoder
+    )
     evidence = {(s.title, s.sent_id): asdict(s) for s in example.sentences}
-    residual = norm(example.question)
-    for label, _ in sorted(anchors, key=lambda a: -len(a[0])):
-        residual = re.sub(r"(?<!\w)" + re.escape(label) + r"(?!\w)", " ", residual)
-    target = " ".join((" ".join(relations) + " " + residual).split())
-    narrow, wide = set(), set()
+    narrow = set()
     for label, title in anchors:
-        wide.update((title, i) for i in range(len(paragraphs[title])))
         ctx = contexts[digest_paragraph(title, paragraphs[title])]
         if ctx["valid"]:
             for tr in ctx["triples"]:
                 if any(norm(tr[end]) in {label, norm(title)} for end in ("source", "target")):
                     narrow.add((title, tr["sent_id"]))
-    encoder.encode_many({target, *(evidence[k]["text"] for k in wide)})
-    ranked = sorted(
-        wide, key=lambda k: (-encoder.similarity(target, evidence[k]["text"]), k[1], k[0])
-    )
     opening = [(t, 0) for _, t in anchors]
     arms["opening"] = [evidence[k] for k in reserve(previous, opening)]
     for arm, full, joint in (
