@@ -216,6 +216,24 @@ def paragraph_triples(
     return triples, invalid, selected
 
 
+def read_evidence(args, key, question, evidence):
+    raw, usage, seconds = call_model(
+        args.server_url,
+        "Answer the question using only the supplied evidence sentences. "
+        "Return one JSON object with one short answer string. Do not explain.",
+        "Question: "
+        + question
+        + "\nEvidence: "
+        + json.dumps(evidence, ensure_ascii=False)
+        + '\nReturn {"answer":"..."}.',
+        args.reader_max_tokens,
+        model=args.model,
+        api_key=key,
+        json_mode="object",
+    )
+    return parse_answer(raw), usage, seconds
+
+
 def run(args: argparse.Namespace) -> None:
     inputs, gold = load_hotpot_split(
         args.parquet, args.split_file, args.split, args.limit, args.offset
@@ -318,21 +336,7 @@ def run(args: argparse.Namespace) -> None:
     for index, row in enumerate(retrieval_rows, start=1):
         identifier = row["id"]
         if identifier not in existing:
-            raw, usage, seconds = call_model(
-                args.server_url,
-                "Answer the question using only the supplied evidence sentences. "
-                "Return one JSON object with one short answer string. Do not explain.",
-                "Question: "
-                + row["question"]
-                + "\nEvidence: "
-                + json.dumps(row["evidence"], ensure_ascii=False)
-                + '\nReturn {"answer":"..."}.',
-                args.reader_max_tokens,
-                model=args.model,
-                api_key=key,
-                json_mode="object",
-            )
-            answer = parse_answer(raw)
+            answer, usage, seconds = read_evidence(args, key, row["question"], row["evidence"])
             record = {
                 "id": identifier,
                 "arm": "H10-transfer-Hotpot",
