@@ -88,9 +88,11 @@ def choose(ranked, joint):
     return (selected + [k for k in ranked if k not in selected])[:2]
 
 
-def rank_article_sentences(question, anchors, relations, paragraphs, encoder):
+def rank_article_sentences(question, anchors, relations, paragraphs, encoder, *, mask_labels=None):
     residual = norm(question)
-    for label, _ in sorted(anchors, key=lambda a: -len(a[0])):
+    if mask_labels is None:
+        mask_labels = [label for label, _ in anchors]
+    for label in sorted(mask_labels, key=len, reverse=True):
         residual = re.sub(r"(?<!\w)" + re.escape(label) + r"(?!\w)", " ", residual)
     target = " ".join((" ".join(relations) + " " + residual).split())
     texts = {(title, i): text for _, title in anchors for i, text in enumerate(paragraphs[title])}

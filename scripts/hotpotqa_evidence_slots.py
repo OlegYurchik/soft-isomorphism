@@ -43,7 +43,7 @@ def opening_and_semantic(order, previous):
     return reserve(previous, [k for k in order if k in protected])
 
 
-def literal_pair(question, paragraphs):
+def literal_mentions(question, paragraphs):
     bases = Counter(stem(title) for title in paragraphs)
     candidates = []
     for title in paragraphs:
@@ -56,6 +56,11 @@ def literal_pair(question, paragraphs):
                 candidates.append((hit.start(), hit.end(), name, title))
                 break
     candidates.sort()
+    return candidates
+
+
+def literal_pair(question, paragraphs):
+    candidates = literal_mentions(question, paragraphs)
     if len(candidates) != 2 or candidates[0][1] > candidates[1][0]:
         return []
     return [(name, title) for _, _, name, title in candidates]
