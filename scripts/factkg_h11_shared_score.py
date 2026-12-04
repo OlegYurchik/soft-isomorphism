@@ -10,7 +10,9 @@ from factkg_e4_experiment import has_annotated_path
 from factkg_h11_contradiction import FACTKG
 from factkg_h11_cost_gate import MODEL, by_id, paired, tally
 from factkg_h11_shared_sample import MANIFEST, OUT, WORK
+from factkg_h11_shared_vertex import query_stars
 from factkg_h11_unknown_fallback import evidence_hash
+from hotpotqa_compare import exact_binary_pvalue
 
 ARMS = ("full", "independent", "shared")
 
@@ -51,7 +53,9 @@ def pack():
             id=i,
             gold=str(label).upper(),
             b1=base["verdict"],
+            b1_evidence_sha=base["evidence_sha256"],
             valid_graph=bool(e["valid_views"]),
+            max_focus_degree=max((len(v) for _, v in query_stars(e["graph"])), default=-1),
             extract_usage=usage(e["usage"][0]["tokens"]),
             b1_usage=usage(base["usage"]),
         )
@@ -78,7 +82,9 @@ def pack():
                 rec["arms"][a] = dict(
                     facts=facts,
                     verdict=pred["verdict"],
-                    usage=usage(pred["usage"]),
+                    usage=[0, 0]
+                    if pred["evidence_sha256"] == base["evidence_sha256"]
+                    else usage(pred["usage"]),
                     supports=m.get("supports", []),
                 )
         cases.append(rec)
@@ -89,6 +95,16 @@ def selected_arm(row, arm):
     if arm == "independent_on_shared":
         return "independent" if row["trace"]["shared_candidate"] else "full"
     return arm
+
+
+def path_checks(row, arm):
+    facts = row["arms"][selected_arm(row, arm)]["facts"]
+    return [
+        has_annotated_path(v, path, facts)
+        for v, paths in row["annotation"].items()
+        for path in paths
+        if path
+    ]
 
 
 def summarize(rows, arm):
@@ -104,12 +120,7 @@ def summarize(rows, arm):
             inputs += a["usage"][0]
             outputs += a["usage"][1]
             if r["gold"] == "TRUE":
-                checks = [
-                    has_annotated_path(v, path, a["facts"])
-                    for v, paths in r["annotation"].items()
-                    for path in paths
-                    if path
-                ]
+                checks = path_checks(r, arm)
                 if checks:
                     annotated += 1
                     total += len(checks)
@@ -162,8 +173,28 @@ def score():
             result["changed_verdict"] = sum(
                 x != y for x, y in zip(predictions[a], predictions[b], strict=True)
             )
+            changes = [
+                sum(path_checks(r, a)) - sum(path_checks(r, b))
+                for r in fallback
+                if r["gold"] == "TRUE"
+            ]
+            better, worse = sum(x > 0 for x in changes), sum(x < 0 for x in changes)
+            result["path_change_by_claim"] = dict(
+                better=better, worse=worse, sign_test_p=exact_binary_pvalue(better, worse)
+            )
         diffs[f"{a}_vs_{b}"] = result
     stages = Counter(k for r in fallback for k, v in r["trace"].items() if k != "budget" and v)
+    centres = Counter()
+    for r in fallback:
+        supports = r["arms"]["shared"]["supports"]
+        if supports:
+            hit = supports[0]
+            if not hit["h11_centre"]:
+                centres["previously_unmapped"] += 1
+            elif hit["h11_centre"] == hit["centre"]:
+                centres["unchanged"] += 1
+            else:
+                centres["changed"] += 1
     criteria = {
         b: dict(
             path_gain=stats["shared"]["paths_covered"] > stats[b]["paths_covered"],
@@ -178,7 +209,10 @@ def score():
         n=len(rows),
         fallback=len(fallback),
         valid_graphs=sum(r["valid_graph"] for r in rows),
+        recognized_focus=sum(r["max_focus_degree"] >= 0 for r in rows),
+        focus_with_two_neighbours=sum(r["max_focus_degree"] >= 2 for r in rows),
         stages=dict(stages),
+        shared_focus_vs_h11=dict(centres),
         budget_ge_two=sum(r["trace"]["budget"] >= 2 for r in fallback),
         arms=stats,
         pairs=diffs,

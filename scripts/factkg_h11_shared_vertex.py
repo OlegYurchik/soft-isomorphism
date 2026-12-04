@@ -111,14 +111,16 @@ def ranked_supports(graph, focus, anchors, kg, encoder):
                     if not centre or centre.startswith('"') or centre == anchor:
                         continue
                     triple = (centre, relation, anchor) if outbound else (anchor, relation, centre)
-                    matches.append((similarity, other, anchor, centre, triple, edge["relation"]))
+                    matches.append(
+                        (similarity, other, anchor, centre, triple, edge["relation"], focus)
+                    )
     return sorted(matches, key=lambda x: (-x[0], x[1], x[4]))
 
 
 def select_distinct(ranked, budget):
     selected, nodes, values, facts = [], set(), set(), set()
     for hit in ranked:
-        _, node, anchor, _, fact, _ = hit
+        _, node, anchor, _, fact, _, _ = hit
         if node in nodes or norm(anchor.strip('"')) in values or fact in facts:
             continue
         selected.append(hit)
@@ -132,6 +134,20 @@ def select_distinct(ranked, budget):
 
 def ranking_key(hits):
     return -len(hits), -sum(h[0] for h in hits), tuple(h[4] for h in hits)
+
+
+def query_stars(graph):
+    for node in graph["nodes"]:
+        if generic(node["label"]):
+            focus = node["id"]
+            others = {
+                e["target"] if e["source"] == focus else e["source"]
+                for e in graph["edges"]
+                if focus in (e["source"], e["target"])
+                and e["source"] != e["target"]
+                and e.get("polarity") != "negative"
+            }
+            yield focus, others
 
 
 def rerank(pool, original, kg, encoder):
@@ -150,17 +166,8 @@ def rerank(pool, original, kg, encoder):
         shared_candidate=False,
     )
     anchors = {}
-    for focus, label in labels.items():
-        if not generic(label):
-            continue
+    for focus, others in query_stars(graph):
         trace["generic_focus"] = True
-        others = {
-            e["target"] if e["source"] == focus else e["source"]
-            for e in graph["edges"]
-            if focus in (e["source"], e["target"])
-            and e["source"] != e["target"]
-            and e.get("polarity") != "negative"
-        }
         if len(others) < 2:
             continue
         trace["two_query_neighbours"] = True
@@ -214,6 +221,7 @@ def rerank(pool, original, kg, encoder):
                     "centre": h[3],
                     "fact": h[4],
                     "query_relation": h[5],
+                    "focus_node": h[6],
                 }
                 for h in hits
             ],
@@ -226,7 +234,9 @@ def retrieve():
     started = time.monotonic()
     with Path("data/factkg/data/dbpedia_2015_undirected_light.pickle").open("rb") as stream:
         kg = pickle.load(stream)
+    graph_loaded = time.monotonic()
     encoder = OnnxRelationEncoder()
+    encoder_ready = time.monotonic()
     outputs = {a: [] for a in ARMS}
     with (WORK / "pools/candidate-pools.jsonl").open() as stream:
         for line in stream:
@@ -239,17 +249,31 @@ def retrieve():
                 raise ValueError("Claim mismatch")
             arms, trace = rerank(pool, original["match"]["evidence"], kg, encoder)
             for a in ARMS:
+                for support in arms[a]["supports"]:
+                    support["h11_centre"] = original["match"]["mapping"].get(support["focus_node"])
                 outputs[a].append(dict(id=i, text=pool["text"], trace=trace, **arms[a]))
     for a, rows in outputs.items():
         if {r["id"] for r in rows} != full.keys() or len(rows) != len(full):
             raise ValueError("Incomplete retrieval")
         write_jsonl(WORK / f"match/{a}.jsonl", rows)
+    finished = time.monotonic()
+    pool_stats = json.loads((WORK / "pools/candidate-pools-summary.json").read_text())
+    base_stats = json.loads((WORK / "match/structural-summary.json").read_text())
+    profile = dict(
+        fallbacks=len(full),
+        common_pools_wall_s=pool_stats["run_wall_seconds"],
+        h11_graph_matching_wall_s=base_stats["variants"]["full"]["seconds"],
+        kg_load_wall_s=graph_loaded - started,
+        encoder_load_wall_s=encoder_ready - graph_loaded,
+        both_rerankers_and_pool_io_wall_s=finished - encoder_ready,
+    )
+    (OUT / "timing.json").write_text(json.dumps(profile, indent=2) + "\n")
     example = json.loads((OUT / "development-example.json").read_text())
     arms, trace = rerank(example, example["h11_facts"], kg, encoder)
     (OUT / "development-example-retrieval.json").write_text(
         json.dumps(dict(id=example["id"], trace=trace, arms=arms), indent=2) + "\n"
     )
-    print(json.dumps({"fallbacks": len(full), "elapsed_seconds": time.monotonic() - started}))
+    print(json.dumps(profile), flush=True)
 
 
 if __name__ == "__main__":
