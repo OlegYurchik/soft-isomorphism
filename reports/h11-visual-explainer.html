@@ -185,6 +185,19 @@
       <p><a href="../docs/benchmarks/h11-third-edge/results.md">Полный разбор и команды</a> · <a href="../docs/benchmarks/h11-third-edge/evidence-review.tsv">30 пар для проверки</a> · <a href="../docs/benchmarks/h11-third-edge/local-summary.json">Сравнение способов выбора связи</a></p>
     </section>
 
+    <section class="shell" id="semantic-proof" aria-labelledby="semantic-title">
+      <div class="section-head"><div class="kicker">Смысловая проверка · 5 декабря 2026</div><h2 id="semantic-title">Подтверждают ли факты всё утверждение?</h2>
+      <p>Главный результат НИР — доля утверждений с полным доказательством по смыслу. Точные рёбра FactKG продолжаем считать отдельно.</p></div>
+      <figure class="shared-figure"><figcaption>«Человек родился на Статен-Айленде и умер в США»</figcaption><div class="boundary">
+      <article class="can"><h3>Оба события подтверждены</h3><p>Фаунтин → место рождения → Статен-Айленд<br>Фаунтин → место рождения → Нью-Йорк<br>Фаунтин → место смерти → США</p></article>
+      <article class="cannot"><h3>Страна смерти неизвестна</h3><p>Фаунтин → место рождения → Статен-Айленд<br>Фаунтин → место рождения → Нью-Йорк<br>Фаунтин → место рождения → США</p></article></div></figure>
+      <div class="audit-table-wrap" tabindex="0" role="region" aria-label="Смысловые и точные доказательства"><table class="audit-table"><caption>60 истинных утверждений с известными опорами · число полных доказательств</caption>
+      <thead><tr><th scope="col">Как выбирали связь</th><th scope="col">По Codex</th><th scope="col">По Qwen</th><th scope="col">Точные рёбра</th></tr></thead>
+      <tbody><tr><th scope="row">Совпадение слов</th><td>24</td><td>44</td><td>35</td></tr><tr><th scope="row">Смысл всего предложения</th><td>22</td><td>45</td><td>25</td></tr><tr><th scope="row">Смысл слов рядом с опорой</th><td>24</td><td>46</td><td>31</td></tr></tbody></table></div>
+      <p>Преимущество локального метода не подтверждено. Два оценщика разошлись в 39 из 90 непустых наборов. Для независимой проверки разницы между методами подготовлены 58 наборов по всем 27 утверждениям, на которых их выдачи различаются.</p>
+      <p><a href="../docs/benchmarks/h11-semantic-proof/results.md">Результаты и разбор ошибок</a> · <a href="../docs/benchmarks/h11-semantic-proof/comparison-review.tsv">Бланк независимой проверки</a></p>
+    </section>
+
     <section class="shell">
       <div class="section-head"><div class="kicker">06 · Вывод</div><h2>Что результат доказывает — и чего пока не доказывает</h2></div>
       <div class="boundary"><article class="can"><h3>Можно утверждать</h3><p>На FactKG independent dev-500 и fixed test-500 H11 значимо улучшила B1. H10-fallback восстановил больше ответов, чем H8/H9 controls, при fallback rate ниже 40%.</p></article><article class="cannot"><h3>Пока нельзя утверждать</h3><p>Что H11 превосходит SimGRAG, переносится на другой benchmark или является универсальным методом для любого KG-RAG. Эти проверки ещё предстоят.</p></article></div>
