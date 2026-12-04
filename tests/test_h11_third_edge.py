@@ -47,3 +47,12 @@ def test_equivalent_surface_forms_keep_decimal_and_date_meanings():
     assert canonical("25th of August 1987") == canonical('"1987-08-25"')
     assert canonical("U.S._Città_di_Palermo") == canonical("US Citta di Palermo")
     assert canonical("F.C") == canonical("FC")
+
+
+def test_local_context_excludes_the_anchor_and_stops_at_sentence_boundaries():
+    from factkg_h11_third_local import context_for
+
+    assert (
+        context_for("Born in Moscow. Played for Torpedo Moscow.", "Torpedo_Moscow") == "played for"
+    )
+    assert context_for("Another claim.", "Uppsala") == "Another claim."

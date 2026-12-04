@@ -79,7 +79,7 @@ def raw_spans(q):
 
 
 def extra_index(kg, claims):
-    wanted = {k for q in claims for *_, k in raw_spans(q)}
+    wanted = {k for q in claims for *_, k in raw_spans(q) if k}
     variants = defaultdict(list)
     for a in kg:
         k = canonical(a)

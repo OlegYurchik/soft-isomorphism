@@ -35,6 +35,9 @@ RESERVE = MANIFEST.with_name("factkg-h11-third-edge-reserve.json")
 NORMALIZED = MANIFEST.with_name("factkg-h11-third-edge-normalized.json")
 
 
+LOCAL = MANIFEST.with_name("factkg-h11-third-edge-local.json")
+
+
 def freeze(split, manifest):
     with KG.open("rb") as stream:
         kg = pickle.load(stream)
@@ -67,13 +70,17 @@ def freeze(split, manifest):
             if spec:
                 centres.update(solutions(kg, spec))
     salt = "h11-third-edge-v1"
-    if manifest == NORMALIZED:
+    if manifest in (NORMALIZED, LOCAL):
         previous = set(json.loads(RESERVE.read_text()))
+        if manifest == LOCAL:
+            previous.update(json.loads(NORMALIZED.read_text()))
         for q, row in splits["train"].items():
             if digest(q) in previous:
                 groups.add(frozenset(row["Entity_set"]))
                 centres.update(solutions(kg, requirements(row)))
         salt = "h11-third-edge-normalized-v1"
+    if manifest == LOCAL:
+        salt = "h11-third-edge-local-v1"
     source = splits[split]
     other = splits["train" if split == "dev" else "dev"]
     counts = {True: 0, False: 0}
@@ -124,13 +131,17 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--freeze", action="store_true")
     parser.add_argument("--split", choices=("dev", "train"), default="dev")
-    parser.add_argument("--normalized", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--normalized", action="store_true")
+    mode.add_argument("--local", action="store_true")
     args = parser.parse_args()
     manifest, work = (MANIFEST, WORK) if args.split == "dev" else (RESERVE, WORK / "reserve")
-    if args.normalized:
+    if args.normalized or args.local:
         if args.split != "train":
-            parser.error("--normalized uses the train split")
-        manifest, work = NORMALIZED, WORK / "normalized"
+            parser.error("These follow-ups require the train split")
+        manifest, work = (
+            (LOCAL, WORK / "local") if args.local else (NORMALIZED, WORK / "normalized")
+        )
     if args.freeze:
         freeze(args.split, manifest)
     prepare(args.split, manifest, work)
