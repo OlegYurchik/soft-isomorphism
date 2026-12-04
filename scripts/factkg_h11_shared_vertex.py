@@ -8,7 +8,7 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
-from factkg_e1_pilot import direct_id_variants, norm, read_jsonl, write_jsonl
+from factkg_e1_pilot import direct_id_variants, norm, write_jsonl
 from factkg_e4_experiment import SIMILARITY_THRESHOLD, OnnxRelationEncoder, relation_text
 from factkg_h11_cost_gate import by_id
 from factkg_h11_shared_sample import KINDS, WORK
@@ -111,14 +111,14 @@ def ranked_supports(graph, focus, anchors, kg, encoder):
                     if not centre or centre.startswith('"') or centre == anchor:
                         continue
                     triple = (centre, relation, anchor) if outbound else (anchor, relation, centre)
-                    matches.append((similarity, other, anchor, centre, triple))
+                    matches.append((similarity, other, anchor, centre, triple, edge["relation"]))
     return sorted(matches, key=lambda x: (-x[0], x[1], x[4]))
 
 
 def select_distinct(ranked, budget):
     selected, nodes, values, facts = [], set(), set(), set()
     for hit in ranked:
-        _, node, anchor, _, fact = hit
+        _, node, anchor, _, fact, _ = hit
         if node in nodes or norm(anchor.strip('"')) in values or fact in facts:
             continue
         selected.append(hit)
@@ -208,7 +208,14 @@ def rerank(pool, original, kg, encoder):
         results[arm] = {
             "match": {"evidence": selected},
             "supports": [
-                {"score": h[0], "anchor": h[2], "centre": h[3], "fact": h[4]} for h in hits
+                {
+                    "score": h[0],
+                    "anchor": h[2],
+                    "centre": h[3],
+                    "fact": h[4],
+                    "query_relation": h[5],
+                }
+                for h in hits
             ],
         }
     return results, trace
@@ -221,16 +228,18 @@ def retrieve():
         kg = pickle.load(stream)
     encoder = OnnxRelationEncoder()
     outputs = {a: [] for a in ARMS}
-    for pool in read_jsonl(WORK / "pools/candidate-pools.jsonl"):
-        i = pool["id"]
-        if i not in full:
-            continue
-        original = full[i]
-        if pool["text"] != original["text"]:
-            raise ValueError("Claim mismatch")
-        arms, trace = rerank(pool, original["match"]["evidence"], kg, encoder)
-        for a in ARMS:
-            outputs[a].append(dict(id=i, text=pool["text"], trace=trace, **arms[a]))
+    with (WORK / "pools/candidate-pools.jsonl").open() as stream:
+        for line in stream:
+            pool = json.loads(line)
+            i = pool["id"]
+            if i not in full:
+                continue
+            original = full[i]
+            if pool["text"] != original["text"]:
+                raise ValueError("Claim mismatch")
+            arms, trace = rerank(pool, original["match"]["evidence"], kg, encoder)
+            for a in ARMS:
+                outputs[a].append(dict(id=i, text=pool["text"], trace=trace, **arms[a]))
     for a, rows in outputs.items():
         if {r["id"] for r in rows} != full.keys() or len(rows) != len(full):
             raise ValueError("Incomplete retrieval")

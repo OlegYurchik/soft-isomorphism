@@ -7,7 +7,8 @@ import re
 from pathlib import Path
 
 from factkg_e1_pilot import digest, read_jsonl
-from factkg_h11_contradiction import FACTKG, MANIFEST as PRIOR_300
+from factkg_h11_contradiction import FACTKG
+from factkg_h11_contradiction import MANIFEST as PRIOR_300
 
 WORK = Path("data/evaluation/h11-shared-vertex")
 OUT = Path("docs/benchmarks/h11-shared-vertex")
