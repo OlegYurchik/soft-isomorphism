@@ -13,9 +13,12 @@ ROOT = Path("configs/splits")
 RUNS = Path("data/evaluation/hotpotqa-bridge")
 # Input examples inspected while proposing the experiment.
 SEEN = {
-    "5a879ab05542996e4f30887e", "5a8d7341554299441c6b9fe5",
-    "5a7d0db955429909bec76924", "5aba66c855429939ce03dcdb",
-    "5a7722d655429966f1a36c99", "5ade025e5542997dc790711e",
+    "5a879ab05542996e4f30887e",
+    "5a8d7341554299441c6b9fe5",
+    "5a7d0db955429909bec76924",
+    "5aba66c855429939ce03dcdb",
+    "5a7722d655429966f1a36c99",
+    "5ade025e5542997dc790711e",
 }
 
 
@@ -83,7 +86,9 @@ def dataset(attempt, group):
     directory.mkdir(parents=True, exist_ok=True)
     file = directory / "subset.parquet"
     if not file.exists():
-        pq.write_table(pa.concat_tables([pq.read_table(p, filters=[("id", "in", ids)]) for p in TRAIN]), file)
+        pq.write_table(
+            pa.concat_tables([pq.read_table(p, filters=[("id", "in", ids)]) for p in TRAIN]), file
+        )
     return load_hotpot_split(file, split, group)
 
 
