@@ -230,13 +230,13 @@ def run(args):
     import pyarrow as pa
     import pyarrow.parquet as pq
 
-    ids = json.loads(SPLIT.read_text())["roles"]
+    ids = json.loads(args.split.read_text())["roles"]
     args.out_dir.mkdir(exist_ok=True, parents=True)
     subset = args.out_dir / "subset.parquet"
     pq.write_table(
         pa.concat_tables([pq.read_table(p, filters=[("id", "in", ids)]) for p in TRAIN]), subset
     )
-    examples, gold = load_hotpot_split(subset, SPLIT, "roles")
+    examples, gold = load_hotpot_split(subset, args.split, "roles")
     replies = model_pairs(args, examples)
     encoder = OnnxRelationEncoder()
     plans = [plan(e, replies, encoder) for e in examples]
@@ -313,6 +313,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--freeze", action="store_true")
     parser.add_argument("--fetch", action="store_true")
+    parser.add_argument("--split", type=Path, default=SPLIT)
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument(
         "--out-dir", type=Path, default=Path("data/evaluation/hotpotqa-role-matching")
