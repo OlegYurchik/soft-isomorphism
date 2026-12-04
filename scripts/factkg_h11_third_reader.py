@@ -1,11 +1,12 @@
 """Diagnose relation ambiguity with the same blinded reader on positive oracle-anchor cases."""
 
 import argparse
+import csv
 import json
 from collections import Counter
 from types import SimpleNamespace
 
-from factkg_e1_pilot import read_jsonl, write_jsonl
+from factkg_e1_pilot import digest, read_jsonl, write_jsonl
 from factkg_h11_cost_gate import MODEL
 from factkg_h11_third_edge import physical
 from factkg_h11_third_eval import exact_witness
@@ -17,6 +18,8 @@ ARMS = ("annotation", "names", "words", "context")
 
 
 def representation(facts, required, solutions):
+    if not facts:
+        return "no_proof"
     if exact_witness(facts, required, solutions):
         return "exact"
     for c in solutions:
@@ -108,6 +111,20 @@ def score():
         out["context_vs_" + arm] = dict(
             wins=wins, losses=losses, p=exact_binary_pvalue(wins, losses)
         )
+    # A reviewer may already have filled the last two columns. Preserve their work on replay.
+    if not (OUT / "evidence-review.tsv").exists():
+        with (OUT / "evidence-review.tsv").open("x", newline="") as stream:
+            writer = csv.writer(stream, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_ALL)
+            writer.writerow(("id", "claim", "evidence_A", "evidence_B", "supports_claim", "reason"))
+            for r in sorted(data, key=lambda r: digest("review-order/" + r["id"])):
+                if r["arms"]["context"]["classification"] == "exact":
+                    continue
+                pair = [r["arms"][key]["evidence"] for key in ("annotation", "context")]
+                if int(digest("review-position/" + r["id"]), 16) % 2:
+                    pair.reverse()
+                writer.writerow(
+                    (r["id"], r["text"], *(json.dumps(v, ensure_ascii=False) for v in pair), "", "")
+                )
     (OUT / "reader-summary.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))
 

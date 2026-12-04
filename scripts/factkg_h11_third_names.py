@@ -15,7 +15,7 @@ from factkg_e4_experiment import OnnxRelationEncoder
 from factkg_h11_shared_vertex import iso_date
 from factkg_h11_third_edge import STOP, WORD, lexicon, mentions, text_search
 from factkg_h11_third_eval import exact_witness
-from factkg_h11_third_sample import FACTKG, KG, NORMALIZED, OUT, requirements, solutions
+from factkg_h11_third_sample import FACTKG, KG, LOCAL, NORMALIZED, OUT, requirements, solutions
 from hotpotqa_compare import exact_binary_pvalue
 
 NUMBER = re.compile(r"[+-]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?")
@@ -141,8 +141,8 @@ def calculate(rows):
     return result
 
 
-def run():
-    ids = json.loads(NORMALIZED.read_text())
+def run(manifest, prefix):
+    ids = json.loads(manifest.read_text())
     with (FACTKG / "factkg_train.pickle").open("rb") as stream:
         raw = {digest(q): (q, r) for q, r in pickle.load(stream).items()}
     qs = [raw[i][0] for i in ids]
@@ -172,17 +172,20 @@ def run():
                 **arms,
             )
         )
-    write_jsonl(OUT / "normalized-cases.jsonl", rows)
+    write_jsonl(OUT / f"{prefix}-cases.jsonl", rows)
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("step", choices=("run", "score"))
-    if cli.parse_args().step == "run":
-        run()
-    rows = read_jsonl(OUT / "normalized-cases.jsonl")
-    if [r["id"] for r in rows] != json.loads(NORMALIZED.read_text()):
+    cli.add_argument("--replicate", action="store_true")
+    args = cli.parse_args()
+    manifest, prefix = (LOCAL, "replication") if args.replicate else (NORMALIZED, "normalized")
+    if args.step == "run":
+        run(manifest, prefix)
+    rows = read_jsonl(OUT / f"{prefix}-cases.jsonl")
+    if [r["id"] for r in rows] != json.loads(manifest.read_text()):
         raise ValueError("Frozen cohort mismatch")
     result = calculate(rows)
-    (OUT / "normalized-summary.json").write_text(json.dumps(result, indent=2) + "\n")
+    (OUT / f"{prefix}-summary.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
