@@ -59,7 +59,7 @@ def run(args):
                         timeout=args.request_timeout,
                     )
                     break
-                except (TimeoutError, urllib.error.URLError) as exc:
+                except (ConnectionError, TimeoutError, urllib.error.URLError) as exc:
                     if i == 2 or (
                         isinstance(exc, urllib.error.HTTPError)
                         and exc.code < 500

@@ -155,7 +155,7 @@ def read_with_retry(args, key, question, evidence):
     for attempt in range(3):
         try:
             return read_evidence(args, key, question, evidence)
-        except (TimeoutError, urllib.error.URLError) as exc:
+        except (ConnectionError, TimeoutError, urllib.error.URLError) as exc:
             if attempt == 2 or (
                 isinstance(exc, urllib.error.HTTPError) and exc.code < 500 and exc.code != 429
             ):

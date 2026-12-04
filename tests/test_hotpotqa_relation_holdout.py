@@ -61,3 +61,20 @@ def test_witness_ties_resolve_by_sentence_and_ignore_other_subjects_or_polaritie
         )
         is None
     )
+
+
+def test_reader_retries_connection_reset_and_keeps_same_input(monkeypatch):
+    import hotpotqa_relation_holdout as holdout
+
+    calls = []
+
+    def interrupted(*args):
+        calls.append(args)
+        if len(calls) == 1:
+            raise ConnectionResetError("upstream connection closed")
+        return "answer", {}, 0
+
+    monkeypatch.setattr(holdout, "read_evidence", interrupted)
+    monkeypatch.setattr(holdout.time, "sleep", lambda _: None)
+    assert holdout.read_with_retry(None, "test", "question", []) == ("answer", {}, 0)
+    assert len(calls) == 2 and calls[0] == calls[1]
