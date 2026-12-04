@@ -42,7 +42,7 @@ def context_for(q, anchor):
     return best[1] if best else q
 
 
-def retrieve(kg, enc, q, anchors):
+def retrieve(kg, enc, q, anchors, *, arms=ARMS):
     anchors = sorted(anchors)
     contexts = {a: context_for(q, a) for a in anchors}
     common = set.intersection(*(neighbors(kg, [a]) for a in anchors))
@@ -51,7 +51,7 @@ def retrieve(kg, enc, q, anchors):
         edge_sets = [sorted(links(kg, c, [a])) for a in anchors]
         if not all(edge_sets):
             continue
-        for arm in ARMS:
+        for arm in arms:
             cost = 0.0
             facts = []
             for a, edges in zip(anchors, edge_sets, strict=True):
@@ -72,7 +72,7 @@ def retrieve(kg, enc, q, anchors):
                 facts.append(t)
             if distinct(facts, c):
                 pick(best, arm, (cost, tuple(facts)), facts)
-    return {arm: best[arm][1] if arm in best else [] for arm in ARMS}, contexts
+    return {arm: best[arm][1] if arm in best else [] for arm in arms}, contexts
 
 
 def run():
