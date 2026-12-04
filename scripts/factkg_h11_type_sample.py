@@ -18,7 +18,8 @@ WORK = Path("data/evaluation/h11-endpoint-type")
 MANIFEST = Path("configs/splits/factkg-h11-endpoint-type.json")
 KG = Path("data/factkg/data/dbpedia_2015_undirected_light.pickle")
 FOCUSED = re.compile(
-    r"\d|\b(?:born|birth|died|death|located|location|founded|built|opened|retired|population|height|length|country|city|town)\b",
+    r"\d|\b(?:born|birth|died|death|located|location|founded|built|opened|"
+    r"retired|population|height|length|country|city|town)\b",
     re.I,
 )
 

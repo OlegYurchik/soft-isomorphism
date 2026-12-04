@@ -86,9 +86,12 @@ def exact_anchors(label, claim, ids, kg):
     return sorted(i for i in ids if i in kg)
 
 
-def ranked_supports(graph, focus, anchors, kg, encoder, threshold=SIMILARITY_THRESHOLD):
+def ranked_supports(
+    graph, focus, anchors, kg, encoder, threshold=SIMILARITY_THRESHOLD, accept_weak=None
+):
     """Use physical directions in DBpedia. An inverse predicate is indexed at the object."""
     matches = []
+    labels = {n["id"]: n["label"] for n in graph["nodes"]} if accept_weak else {}
     for edge in graph["edges"]:
         if edge.get("polarity") == "negative" or edge["source"] == edge["target"]:
             continue
@@ -106,6 +109,14 @@ def ranked_supports(graph, focus, anchors, kg, encoder, threshold=SIMILARITY_THR
                     relation_text(edge["relation"]), relation_text(relation)
                 )
                 if similarity < threshold:
+                    continue
+                if (
+                    similarity < SIMILARITY_THRESHOLD
+                    and accept_weak is not None
+                    and not accept_weak(
+                        edge["relation"], labels[other], anchor, relation, outbound, kg
+                    )
+                ):
                     continue
                 for centre in neighbourhood[p]:
                     if not centre or centre.startswith('"') or centre == anchor:
@@ -150,7 +161,7 @@ def query_stars(graph):
             yield focus, others
 
 
-def rerank(pool, original, kg, encoder):
+def rerank(pool, original, kg, encoder, *, threshold=SIMILARITY_THRESHOLD, accept_weak=None):
     budget = len(original)
     graph = pool["graph"]
     labels = {n["id"]: n["label"] for n in graph["nodes"]}
@@ -178,7 +189,7 @@ def rerank(pool, original, kg, encoder):
         if sum(bool(anchors[o]) for o in others) < 2:
             continue
         trace["two_anchors"] = True
-        ranked = ranked_supports(graph, focus, anchors, kg, encoder)
+        ranked = ranked_supports(graph, focus, anchors, kg, encoder, threshold, accept_weak)
         independent = select_distinct(ranked, max(2, budget))
         if len(independent) < 2:
             continue

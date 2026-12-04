@@ -25,16 +25,19 @@ def usage(tokens):
     return [ins, outs]
 
 
-def pack():
-    b1 = by_id(WORK / "reader/b1-predictions.jsonl")
-    extraction = by_id(WORK / "extract/extract.jsonl")
-    ids = json.loads(MANIFEST.read_text())
-    if not (len(ids) == len(set(ids)) == 180 and b1.keys() == extraction.keys() == set(ids)):
+def pack(work=WORK, out=OUT, ids=None, arms=ARMS, trace_arm="shared"):
+    b1 = by_id(work / "reader/b1-predictions.jsonl")
+    extraction = by_id(work / "extract/extract.jsonl")
+    if ids is None:
+        ids = json.loads(MANIFEST.read_text())
+        if len(ids) != 180:
+            raise ValueError("Invalid shared-vertex manifest")
+    if not (ids and len(ids) == len(set(ids)) and b1.keys() == extraction.keys() == set(ids)):
         raise ValueError("Unpaired frozen claims")
     unknown = {i for i in ids if b1[i]["verdict"] == "UNKNOWN"}
-    matched = {a: by_id(WORK / f"match/{a}.jsonl") for a in ARMS}
-    predictions = {a: by_id(WORK / f"reader/{a}-predictions.jsonl") for a in ARMS}
-    if any(matched[a].keys() != unknown or predictions[a].keys() != unknown for a in ARMS):
+    matched = {a: by_id(work / f"match/{a}.jsonl") for a in arms}
+    predictions = {a: by_id(work / f"reader/{a}-predictions.jsonl") for a in arms}
+    if any(matched[a].keys() != unknown or predictions[a].keys() != unknown for a in arms):
         raise ValueError("Missing or unexpected fallback")
     with (FACTKG / "factkg_dev.pickle").open("rb") as stream:
         gold = {digest(q): v for q, v in pickle.load(stream).items()}
@@ -64,10 +67,10 @@ def pack():
                 claim=e["text"],
                 query_graph=e["graph"],
                 annotation=gold[i]["Evidence"],
-                trace=matched["shared"][i]["trace"],
+                trace=matched[trace_arm][i]["trace"],
                 arms={},
             )
-            for a in ARMS:
+            for a in arms:
                 m, pred = matched[a][i], predictions[a][i]
                 facts = m["match"]["evidence"]
                 if (
@@ -88,7 +91,7 @@ def pack():
                     supports=m.get("supports", []),
                 )
         cases.append(rec)
-    write_jsonl(OUT / "cases.jsonl", cases)
+    write_jsonl(out / "cases.jsonl", cases)
 
 
 def selected_arm(row, arm):
