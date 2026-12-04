@@ -158,10 +158,11 @@ def text_search(kg, encoder, claim, items):
     for length, triple in sorted(candidates):
         if best_length is not None and length > best_length:
             break
-        for _, _, name, ids in triple:
-            if name not in neighbourhood:
-                neighbourhood[name] = neighbors(kg, ids)
-        overlap = set.intersection(*(neighbourhood[s[2]] for s in triple))
+        for _, _, _, ids in triple:
+            key = tuple(ids)
+            if key not in neighbourhood:
+                neighbourhood[key] = neighbors(kg, ids)
+        overlap = set.intersection(*(neighbourhood[tuple(s[3])] for s in triple))
         for centre in sorted(overlap):
             edge_sets = [sorted(set(links(kg, centre, ids))) for _, _, _, ids in triple]
             if not all(edge_sets):

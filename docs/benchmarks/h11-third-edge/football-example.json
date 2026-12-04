@@ -1,0 +1,60 @@
+{
+  "id": "bf723dec7e589d680221acb0a04c19c0f1bd58fe614580918192d3f16fc362f0",
+  "text": "A soccer player, whose club was FC Torpedo Moscow, was born in Moscow and now plays for the Soviet Union national football team.",
+  "arms": {
+    "single": [],
+    "uniform35": [],
+    "uniform20": [
+      [
+        "Aleksandr_Chumakov",
+        "placeOfBirth",
+        "Moscow"
+      ],
+      [
+        "Aleksandr_Chumakov",
+        "clubs",
+        "FC_Torpedo_Moscow"
+      ],
+      [
+        "Aleksandr_Chumakov",
+        "team",
+        "Soviet_Union_national_football_team"
+      ]
+    ],
+    "complete": [
+      [
+        "Aleksandr_Chumakov",
+        "placeOfBirth",
+        "Moscow"
+      ],
+      [
+        "Aleksandr_Chumakov",
+        "clubs",
+        "FC_Torpedo_Moscow"
+      ],
+      [
+        "Aleksandr_Chumakov",
+        "team",
+        "Soviet_Union_national_football_team"
+      ]
+    ]
+  },
+  "reader": {
+    "single": {
+      "verdict": "UNKNOWN",
+      "tokens": 0
+    },
+    "uniform35": {
+      "verdict": "UNKNOWN",
+      "tokens": 0
+    },
+    "uniform20": {
+      "verdict": "TRUE",
+      "tokens": 186
+    },
+    "complete": {
+      "verdict": "TRUE",
+      "tokens": 186
+    }
+  }
+}

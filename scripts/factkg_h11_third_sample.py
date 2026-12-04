@@ -32,6 +32,9 @@ def solutions(kg, spec):
 RESERVE = MANIFEST.with_name("factkg-h11-third-edge-reserve.json")
 
 
+NORMALIZED = MANIFEST.with_name("factkg-h11-third-edge-normalized.json")
+
+
 def freeze(split, manifest):
     with KG.open("rb") as stream:
         kg = pickle.load(stream)
@@ -63,11 +66,19 @@ def freeze(split, manifest):
             spec = requirements(row)
             if spec:
                 centres.update(solutions(kg, spec))
+    salt = "h11-third-edge-v1"
+    if manifest == NORMALIZED:
+        previous = set(json.loads(RESERVE.read_text()))
+        for q, row in splits["train"].items():
+            if digest(q) in previous:
+                groups.add(frozenset(row["Entity_set"]))
+                centres.update(solutions(kg, requirements(row)))
+        salt = "h11-third-edge-normalized-v1"
     source = splits[split]
     other = splits["train" if split == "dev" else "dev"]
     counts = {True: 0, False: 0}
     ids = []
-    for q in sorted(source, key=lambda x: digest("h11-third-edge-v1\n" + x)):
+    for q in sorted(source, key=lambda x: digest(salt + "\n" + x)):
         r = source[q]
         spec = requirements(r)
         label = r["Label"][0]
@@ -113,8 +124,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--freeze", action="store_true")
     parser.add_argument("--split", choices=("dev", "train"), default="dev")
+    parser.add_argument("--normalized", action="store_true")
     args = parser.parse_args()
     manifest, work = (MANIFEST, WORK) if args.split == "dev" else (RESERVE, WORK / "reserve")
+    if args.normalized:
+        if args.split != "train":
+            parser.error("--normalized uses the train split")
+        manifest, work = NORMALIZED, WORK / "normalized"
     if args.freeze:
         freeze(args.split, manifest)
     prepare(args.split, manifest, work)

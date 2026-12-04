@@ -37,3 +37,13 @@ def test_text_control_cannot_count_overlapping_names_as_distinct_mentions():
     grounded = mentions(q, lexicon(kg, [q]))
     assert len(grounded) == 3
     assert not any(text_search(kg, Encoder(), q, grounded).values())
+
+
+def test_equivalent_surface_forms_keep_decimal_and_date_meanings():
+    from factkg_h11_third_names import canonical
+
+    assert canonical("3,990") == canonical('"3990.0"')
+    assert canonical("3.990") != canonical("3,990")
+    assert canonical("25th of August 1987") == canonical('"1987-08-25"')
+    assert canonical("U.S._Città_di_Palermo") == canonical("US Citta di Palermo")
+    assert canonical("F.C") == canonical("FC")
