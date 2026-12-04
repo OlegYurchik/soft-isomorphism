@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
 from factkg_h11_endpoint_type import accept_weak, variants  # noqa: E402
 from factkg_h11_type_probe import people_at  # noqa: E402
+from factkg_h11_type_score import event_values  # noqa: E402
 
 
 def test_endpoint_relaxation_requires_agreement_and_correct_orientation():
@@ -53,3 +54,17 @@ def test_crossed_pair_exclusion_includes_alias_predicates():
     kg = {'"1933-10-17"': {"~birthDate": ["B"]}, "Tokyo": {"~placeOfBirth": ["B"]}, "Osaka": {}}
     assert people_at(kg, "birth", '"1933-10-17"', "Tokyo") == {"B"}
     assert not people_at(kg, "birth", '"1933-10-17"', "Osaka")
+
+
+def test_surface_place_audit_still_requires_subject_event_and_date():
+    item = dict(subject="P", event="death", date='"1952-04-21"', place="Switzerland")
+    date = ("P", "dateOfDeath", item["date"])
+    place = ("P", "placeOfDeath", '"Switzerland"')
+    assert not event_values([date, place], item, surface_place=False)
+    assert event_values([date, place], item, surface_place=True)
+    for mismatch in [
+        ("Q", "dateOfDeath", item["date"]),
+        ("P", "birthDate", item["date"]),
+        ("P", "dateOfDeath", '"1952-04-22"'),
+    ]:
+        assert not event_values([mismatch, place], item, surface_place=True)

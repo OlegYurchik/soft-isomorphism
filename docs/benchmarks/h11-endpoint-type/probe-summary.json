@@ -1,0 +1,146 @@
+{
+  "all": {
+    "positive": 120,
+    "crossed": 120,
+    "arms": {
+      "strict": {
+        "exact_positive": 0,
+        "joined_positive": 0,
+        "joined_crossed": 0,
+        "correct_subject": 0,
+        "alias_predicates_exact_values": 0,
+        "alias_predicates_surface_place": 0
+      },
+      "loose": {
+        "exact_positive": 56,
+        "joined_positive": 120,
+        "joined_crossed": 0,
+        "correct_subject": 120,
+        "alias_predicates_exact_values": 117,
+        "alias_predicates_surface_place": 120
+      },
+      "typed": {
+        "exact_positive": 58,
+        "joined_positive": 116,
+        "joined_crossed": 0,
+        "correct_subject": 116,
+        "alias_predicates_exact_values": 116,
+        "alias_predicates_surface_place": 116
+      },
+      "typed-independent": {
+        "exact_positive": 1,
+        "joined_positive": 3,
+        "joined_crossed": 0,
+        "correct_subject": 3,
+        "alias_predicates_exact_values": 3,
+        "alias_predicates_surface_place": 3
+      }
+    },
+    "typed_vs_strict": {
+      "wins": 58,
+      "losses": 0,
+      "p": 6.938893903907228e-18
+    },
+    "typed_vs_loose": {
+      "wins": 3,
+      "losses": 1,
+      "p": 0.625
+    }
+  },
+  "birth": {
+    "positive": 60,
+    "crossed": 60,
+    "arms": {
+      "strict": {
+        "exact_positive": 0,
+        "joined_positive": 0,
+        "joined_crossed": 0,
+        "correct_subject": 0,
+        "alias_predicates_exact_values": 0,
+        "alias_predicates_surface_place": 0
+      },
+      "loose": {
+        "exact_positive": 30,
+        "joined_positive": 60,
+        "joined_crossed": 0,
+        "correct_subject": 60,
+        "alias_predicates_exact_values": 60,
+        "alias_predicates_surface_place": 60
+      },
+      "typed": {
+        "exact_positive": 30,
+        "joined_positive": 60,
+        "joined_crossed": 0,
+        "correct_subject": 60,
+        "alias_predicates_exact_values": 60,
+        "alias_predicates_surface_place": 60
+      },
+      "typed-independent": {
+        "exact_positive": 0,
+        "joined_positive": 1,
+        "joined_crossed": 0,
+        "correct_subject": 1,
+        "alias_predicates_exact_values": 1,
+        "alias_predicates_surface_place": 1
+      }
+    },
+    "typed_vs_strict": {
+      "wins": 30,
+      "losses": 0,
+      "p": 1.862645149230957e-09
+    },
+    "typed_vs_loose": {
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0
+    }
+  },
+  "death": {
+    "positive": 60,
+    "crossed": 60,
+    "arms": {
+      "strict": {
+        "exact_positive": 0,
+        "joined_positive": 0,
+        "joined_crossed": 0,
+        "correct_subject": 0,
+        "alias_predicates_exact_values": 0,
+        "alias_predicates_surface_place": 0
+      },
+      "loose": {
+        "exact_positive": 26,
+        "joined_positive": 60,
+        "joined_crossed": 0,
+        "correct_subject": 60,
+        "alias_predicates_exact_values": 57,
+        "alias_predicates_surface_place": 60
+      },
+      "typed": {
+        "exact_positive": 28,
+        "joined_positive": 56,
+        "joined_crossed": 0,
+        "correct_subject": 56,
+        "alias_predicates_exact_values": 56,
+        "alias_predicates_surface_place": 56
+      },
+      "typed-independent": {
+        "exact_positive": 1,
+        "joined_positive": 2,
+        "joined_crossed": 0,
+        "correct_subject": 2,
+        "alias_predicates_exact_values": 2,
+        "alias_predicates_surface_place": 2
+      }
+    },
+    "typed_vs_strict": {
+      "wins": 28,
+      "losses": 0,
+      "p": 7.450580596923828e-09
+    },
+    "typed_vs_loose": {
+      "wins": 3,
+      "losses": 1,
+      "p": 0.625
+    }
+  }
+}

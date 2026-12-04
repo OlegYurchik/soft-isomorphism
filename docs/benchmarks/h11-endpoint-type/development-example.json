@@ -1,0 +1,185 @@
+{
+  "strict": {
+    "match": {
+      "evidence": [
+        {
+          "source": "Astronauta",
+          "relation": "class",
+          "target": "Insect"
+        },
+        {
+          "source": "Astronauta",
+          "relation": "family",
+          "target": "Olethreutinae"
+        }
+      ]
+    },
+    "supports": [],
+    "trace": {
+      "budget": 2,
+      "generic_focus": true,
+      "two_query_neighbours": true,
+      "two_anchors": true,
+      "compatible_pair_without_budget": false,
+      "shared_pair_without_budget": false,
+      "two_relations": false,
+      "shared_candidate": false
+    }
+  },
+  "loose": {
+    "match": {
+      "evidence": [
+        {
+          "source": "William_Anders",
+          "relation": "birthPlace",
+          "target": "British_Hong_Kong"
+        },
+        {
+          "source": "William_Anders",
+          "relation": "birthDate",
+          "target": "\"1933-10-17\""
+        }
+      ]
+    },
+    "supports": [
+      {
+        "score": 0.6773652886408597,
+        "anchor": "British_Hong_Kong",
+        "centre": "William_Anders",
+        "fact": [
+          "William_Anders",
+          "birthPlace",
+          "British_Hong_Kong"
+        ],
+        "query_relation": "born in",
+        "focus_node": "n1"
+      },
+      {
+        "score": 0.47975281885712134,
+        "anchor": "\"1933-10-17\"",
+        "centre": "William_Anders",
+        "fact": [
+          "William_Anders",
+          "birthDate",
+          "\"1933-10-17\""
+        ],
+        "query_relation": "born on",
+        "focus_node": "n1"
+      }
+    ],
+    "trace": {
+      "budget": 2,
+      "generic_focus": true,
+      "two_query_neighbours": true,
+      "two_anchors": true,
+      "compatible_pair_without_budget": true,
+      "shared_pair_without_budget": true,
+      "two_relations": true,
+      "shared_candidate": true
+    }
+  },
+  "typed": {
+    "match": {
+      "evidence": [
+        {
+          "source": "William_Anders",
+          "relation": "birthPlace",
+          "target": "British_Hong_Kong"
+        },
+        {
+          "source": "William_Anders",
+          "relation": "birthDate",
+          "target": "\"1933-10-17\""
+        }
+      ]
+    },
+    "supports": [
+      {
+        "score": 0.6773652886408597,
+        "anchor": "British_Hong_Kong",
+        "centre": "William_Anders",
+        "fact": [
+          "William_Anders",
+          "birthPlace",
+          "British_Hong_Kong"
+        ],
+        "query_relation": "born in",
+        "focus_node": "n1"
+      },
+      {
+        "score": 0.47975281885712134,
+        "anchor": "\"1933-10-17\"",
+        "centre": "William_Anders",
+        "fact": [
+          "William_Anders",
+          "birthDate",
+          "\"1933-10-17\""
+        ],
+        "query_relation": "born on",
+        "focus_node": "n1"
+      }
+    ],
+    "trace": {
+      "budget": 2,
+      "generic_focus": true,
+      "two_query_neighbours": true,
+      "two_anchors": true,
+      "compatible_pair_without_budget": true,
+      "shared_pair_without_budget": true,
+      "two_relations": true,
+      "shared_candidate": true
+    }
+  },
+  "typed-independent": {
+    "match": {
+      "evidence": [
+        {
+          "source": "Ann_Chiang",
+          "relation": "placeOfBirth",
+          "target": "British_Hong_Kong"
+        },
+        {
+          "source": "Frank_Beattie",
+          "relation": "birthDate",
+          "target": "\"1933-10-17\""
+        }
+      ]
+    },
+    "supports": [
+      {
+        "score": 0.717940959881579,
+        "anchor": "British_Hong_Kong",
+        "centre": "Ann_Chiang",
+        "fact": [
+          "Ann_Chiang",
+          "placeOfBirth",
+          "British_Hong_Kong"
+        ],
+        "query_relation": "born in",
+        "focus_node": "n1"
+      },
+      {
+        "score": 0.47975281885712134,
+        "anchor": "\"1933-10-17\"",
+        "centre": "Frank_Beattie",
+        "fact": [
+          "Frank_Beattie",
+          "birthDate",
+          "\"1933-10-17\""
+        ],
+        "query_relation": "born on",
+        "focus_node": "n1"
+      }
+    ],
+    "trace": {
+      "budget": 2,
+      "generic_focus": true,
+      "two_query_neighbours": true,
+      "two_anchors": true,
+      "compatible_pair_without_budget": true,
+      "shared_pair_without_budget": true,
+      "two_relations": true,
+      "shared_candidate": true
+    }
+  }
+}

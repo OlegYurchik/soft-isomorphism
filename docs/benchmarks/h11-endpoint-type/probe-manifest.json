@@ -1,0 +1,842 @@
+[
+  {
+    "event": "birth",
+    "subject": "Robert_Dorsay",
+    "date": "\"1904-08-16\"",
+    "place": "Bremen",
+    "alternative_place": "Kolkata"
+  },
+  {
+    "event": "birth",
+    "subject": "Alfred_W._McCune",
+    "date": "\"1849-06-11\"",
+    "place": "Kolkata",
+    "alternative_place": "County_Donegal"
+  },
+  {
+    "event": "birth",
+    "subject": "Daniel_O'Donnell",
+    "date": "\"1961-12-12\"",
+    "place": "County_Donegal",
+    "alternative_place": "British_Kenya"
+  },
+  {
+    "event": "birth",
+    "subject": "Ngũgĩ_wa_Thiong'o",
+    "date": "\"1938-01-05\"",
+    "place": "British_Kenya",
+    "alternative_place": "Offenbach_am_Main"
+  },
+  {
+    "event": "birth",
+    "subject": "Jens_Joneleit",
+    "date": "\"1968-09-17\"",
+    "place": "Offenbach_am_Main",
+    "alternative_place": "San_Clemente,_California"
+  },
+  {
+    "event": "birth",
+    "subject": "Kelly_Crean",
+    "date": "\"1974-09-09\"",
+    "place": "San_Clemente,_California",
+    "alternative_place": "Melrose,_Scottish_Borders"
+  },
+  {
+    "event": "birth",
+    "subject": "Jim_Telfer",
+    "date": "\"1940-03-17\"",
+    "place": "Melrose,_Scottish_Borders",
+    "alternative_place": "Kuala_Kangsar"
+  },
+  {
+    "event": "birth",
+    "subject": "Rafidah_Aziz",
+    "date": "\"1943-11-04\"",
+    "place": "Kuala_Kangsar",
+    "alternative_place": "Wisconsin_Rapids,_Wisconsin"
+  },
+  {
+    "event": "birth",
+    "subject": "Grim_Natwick",
+    "date": "\"1890-08-16\"",
+    "place": "Wisconsin_Rapids,_Wisconsin",
+    "alternative_place": "Newark,_Ohio"
+  },
+  {
+    "event": "birth",
+    "subject": "Gregory_L._Frost",
+    "date": "\"1949-04-17\"",
+    "place": "Newark,_Ohio",
+    "alternative_place": "Stockholm"
+  },
+  {
+    "event": "birth",
+    "subject": "Ingemar_Ståhl",
+    "date": "\"1938-06-02\"",
+    "place": "Stockholm",
+    "alternative_place": "Alexandria,_Virginia"
+  },
+  {
+    "event": "birth",
+    "subject": "Arthur_Shores",
+    "date": "\"1904-09-25\"",
+    "place": "Alexandria,_Virginia",
+    "alternative_place": "Fulham"
+  },
+  {
+    "event": "birth",
+    "subject": "Jill_Craigie",
+    "date": "\"1911-03-07\"",
+    "place": "Fulham",
+    "alternative_place": "Bridgend"
+  },
+  {
+    "event": "birth",
+    "subject": "Gavin_Cattle",
+    "date": "\"1980-04-05\"",
+    "place": "Bridgend",
+    "alternative_place": "Arkansas"
+  },
+  {
+    "event": "birth",
+    "subject": "Royce_L._McMahen",
+    "date": "\"1923-07-09\"",
+    "place": "Arkansas",
+    "alternative_place": "Amsterdam"
+  },
+  {
+    "event": "birth",
+    "subject": "Samuel_Wiselius",
+    "date": "\"1769-02-04\"",
+    "place": "Amsterdam",
+    "alternative_place": "Northampton,_Massachusetts"
+  },
+  {
+    "event": "birth",
+    "subject": "Bill_Amend",
+    "date": "\"1962-09-20\"",
+    "place": "Northampton,_Massachusetts",
+    "alternative_place": "Akita,_Akita"
+  },
+  {
+    "event": "birth",
+    "subject": "Yoshiki_Takaya",
+    "date": "\"1960-02-21\"",
+    "place": "Akita,_Akita",
+    "alternative_place": "Rio_de_Janeiro"
+  },
+  {
+    "event": "birth",
+    "subject": "Carla_Camurati",
+    "date": "\"1960-10-14\"",
+    "place": "Rio_de_Janeiro",
+    "alternative_place": "Uttar_Pradesh"
+  },
+  {
+    "event": "birth",
+    "subject": "Shyamlal_Yadav",
+    "date": "\"1927-03-01\"",
+    "place": "Uttar_Pradesh",
+    "alternative_place": "Cambridge"
+  },
+  {
+    "event": "birth",
+    "subject": "Jonathan_Mestel",
+    "date": "\"1957-03-13\"",
+    "place": "Cambridge",
+    "alternative_place": "Orbost"
+  },
+  {
+    "event": "birth",
+    "subject": "Richard_Dalla-Riva",
+    "date": "\"1963-04-06\"",
+    "place": "Orbost",
+    "alternative_place": "Kochi"
+  },
+  {
+    "event": "birth",
+    "subject": "Deepak_Dev",
+    "date": "\"1974-03-02\"",
+    "place": "Kochi",
+    "alternative_place": "The_Bronx"
+  },
+  {
+    "event": "birth",
+    "subject": "Cory_Gunz",
+    "date": "\"1987-06-22\"",
+    "place": "The_Bronx",
+    "alternative_place": "San_Francisco"
+  },
+  {
+    "event": "birth",
+    "subject": "Rube_Goldberg",
+    "date": "\"1883-07-04\"",
+    "place": "San_Francisco",
+    "alternative_place": "Floyd_County,_Kentucky"
+  },
+  {
+    "event": "birth",
+    "subject": "Andrew_J._May",
+    "date": "\"1875-06-24\"",
+    "place": "Floyd_County,_Kentucky",
+    "alternative_place": "Lisbon"
+  },
+  {
+    "event": "birth",
+    "subject": "Maria_Teresa_Horta",
+    "date": "\"1937-05-20\"",
+    "place": "Lisbon",
+    "alternative_place": "Tashkent"
+  },
+  {
+    "event": "birth",
+    "subject": "Ignatyev_Sergey_Yurievich",
+    "date": "\"1958-06-14\"",
+    "place": "Tashkent",
+    "alternative_place": "San_Cristóbal,_Táchira"
+  },
+  {
+    "event": "birth",
+    "subject": "Daniela_Torrealba",
+    "date": "\"1989-08-08\"",
+    "place": "San_Cristóbal,_Táchira",
+    "alternative_place": "Cologne"
+  },
+  {
+    "event": "birth",
+    "subject": "Georg_von_Schnitzler",
+    "date": "\"1884-08-29\"",
+    "place": "Cologne",
+    "alternative_place": "Rome"
+  },
+  {
+    "event": "birth",
+    "subject": "Checco_Durante",
+    "date": "\"1893-11-19\"",
+    "place": "Rome",
+    "alternative_place": "Haute-Garonne"
+  },
+  {
+    "event": "birth",
+    "subject": "Guy_André_Boy",
+    "date": "\"1952-05-25\"",
+    "place": "Haute-Garonne",
+    "alternative_place": "Bielsko"
+  },
+  {
+    "event": "birth",
+    "subject": "Emil_Zegadłowicz",
+    "date": "\"1888-07-20\"",
+    "place": "Bielsko",
+    "alternative_place": "Kingdom_of_Italy"
+  },
+  {
+    "event": "birth",
+    "subject": "Silvio_Leonardi",
+    "date": "\"1914-07-16\"",
+    "place": "Kingdom_of_Italy",
+    "alternative_place": "Braintree,_Essex"
+  },
+  {
+    "event": "birth",
+    "subject": "Liam_Howlett",
+    "date": "\"1971-08-21\"",
+    "place": "Braintree,_Essex",
+    "alternative_place": "Pakistan"
+  },
+  {
+    "event": "birth",
+    "subject": "Noor_Muhammad_Butt",
+    "date": "\"1936-06-03\"",
+    "place": "Pakistan",
+    "alternative_place": "Miami"
+  },
+  {
+    "event": "birth",
+    "subject": "Bizzy_Crook",
+    "date": "\"1991-12-27\"",
+    "place": "Miami",
+    "alternative_place": "Chattanooga,_Tennessee"
+  },
+  {
+    "event": "birth",
+    "subject": "Granville_Crabtree",
+    "date": "\"1929-11-29\"",
+    "place": "Chattanooga,_Tennessee",
+    "alternative_place": "Washington,_D.C."
+  },
+  {
+    "event": "birth",
+    "subject": "Margaret_Kilgallen",
+    "date": "\"1967-10-28\"",
+    "place": "Washington,_D.C.",
+    "alternative_place": "La_Trinitaria,_Chiapas"
+  },
+  {
+    "event": "birth",
+    "subject": "Juan_Carlos_López_Fernández",
+    "date": "\"1965-11-07\"",
+    "place": "La_Trinitaria,_Chiapas",
+    "alternative_place": "The_Hague"
+  },
+  {
+    "event": "birth",
+    "subject": "Paul_van_Meenen",
+    "date": "\"1956-01-29\"",
+    "place": "The_Hague",
+    "alternative_place": "Bolivia"
+  },
+  {
+    "event": "birth",
+    "subject": "Guido_Vildoso",
+    "date": "\"1937-04-05\"",
+    "place": "Bolivia",
+    "alternative_place": "Central_Java"
+  },
+  {
+    "event": "birth",
+    "subject": "Hartono_Rekso_Dharsono",
+    "date": "\"1925-06-10\"",
+    "place": "Central_Java",
+    "alternative_place": "Guntur_district"
+  },
+  {
+    "event": "birth",
+    "subject": "Jaggayya_(Telugu_actor)",
+    "date": "\"1926-12-31\"",
+    "place": "Guntur_district",
+    "alternative_place": "Saint_Martin,_Jersey"
+  },
+  {
+    "event": "birth",
+    "subject": "Edmund_Blampied",
+    "date": "\"1886-03-30\"",
+    "place": "Saint_Martin,_Jersey",
+    "alternative_place": "Waterloo,_Iowa"
+  },
+  {
+    "event": "birth",
+    "subject": "Staci_Appel",
+    "date": "\"1966-04-19\"",
+    "place": "Waterloo,_Iowa",
+    "alternative_place": "Eastern_Galicia"
+  },
+  {
+    "event": "birth",
+    "subject": "Hans_Moretti",
+    "date": "\"1928-07-24\"",
+    "place": "Eastern_Galicia",
+    "alternative_place": "Gwalior"
+  },
+  {
+    "event": "birth",
+    "subject": "Purushottam_Agrawal",
+    "date": "\"1955-08-25\"",
+    "place": "Gwalior",
+    "alternative_place": "Vienna"
+  },
+  {
+    "event": "birth",
+    "subject": "Victor_Papanek",
+    "date": "\"1923-11-23\"",
+    "place": "Vienna",
+    "alternative_place": "Norfolk_County,_Ontario"
+  },
+  {
+    "event": "birth",
+    "subject": "Egerton_Ryerson",
+    "date": "\"1803-03-24\"",
+    "place": "Norfolk_County,_Ontario",
+    "alternative_place": "Charlottetown"
+  },
+  {
+    "event": "birth",
+    "subject": "Percy_Downe",
+    "date": "\"1954-07-08\"",
+    "place": "Charlottetown",
+    "alternative_place": "Le_Mans"
+  },
+  {
+    "event": "birth",
+    "subject": "Christian_de_Bonchamps",
+    "date": "\"1860-06-15\"",
+    "place": "Le_Mans",
+    "alternative_place": "Westport,_Connecticut"
+  },
+  {
+    "event": "birth",
+    "subject": "Alexander_McCormick_Sturm",
+    "date": "\"1923-06-23\"",
+    "place": "Westport,_Connecticut",
+    "alternative_place": "Washington,_D.C."
+  },
+  {
+    "event": "birth",
+    "subject": "John_F._Kennedy_Jr.",
+    "date": "\"1960-11-25\"",
+    "place": "Washington,_D.C.",
+    "alternative_place": "Istanbul"
+  },
+  {
+    "event": "birth",
+    "subject": "Kâzım_Karabekir",
+    "date": "\"1882-07-23\"",
+    "place": "Istanbul",
+    "alternative_place": "Manitoba"
+  },
+  {
+    "event": "birth",
+    "subject": "Tina_Keeper",
+    "date": "\"1962-03-20\"",
+    "place": "Manitoba",
+    "alternative_place": "Deoria,_Uttar_Pradesh"
+  },
+  {
+    "event": "birth",
+    "subject": "Gorakh_Prasad_Jaiswal",
+    "date": "\"1938-09-25\"",
+    "place": "Deoria,_Uttar_Pradesh",
+    "alternative_place": "Wantage"
+  },
+  {
+    "event": "birth",
+    "subject": "Theodore_Andrea_Cook",
+    "date": "\"1867-03-28\"",
+    "place": "Wantage",
+    "alternative_place": "Rockledge,_Florida"
+  },
+  {
+    "event": "birth",
+    "subject": "DeLane_Matthews",
+    "date": "\"1961-08-07\"",
+    "place": "Rockledge,_Florida",
+    "alternative_place": "Mumbai"
+  },
+  {
+    "event": "birth",
+    "subject": "Eruch_Jessawala",
+    "date": "\"1916-10-13\"",
+    "place": "Mumbai",
+    "alternative_place": "Bremen"
+  },
+  {
+    "event": "death",
+    "subject": "Milton_H._Hardy",
+    "date": "\"1905-08-23\"",
+    "place": "Provo,_Utah",
+    "alternative_place": "Bavaria"
+  },
+  {
+    "event": "death",
+    "subject": "Countess_Ina_Marie_von_Bassewitz",
+    "date": "\"1973-09-17\"",
+    "place": "Bavaria",
+    "alternative_place": "Bournemouth"
+  },
+  {
+    "event": "death",
+    "subject": "J._R._R._Tolkien",
+    "date": "\"1973-09-02\"",
+    "place": "Bournemouth",
+    "alternative_place": "Buffalo,_New_York"
+  },
+  {
+    "event": "death",
+    "subject": "Philip_Becker",
+    "date": "\"1898-07-04\"",
+    "place": "Buffalo,_New_York",
+    "alternative_place": "Massachusetts"
+  },
+  {
+    "event": "death",
+    "subject": "Richard_Kindleberger",
+    "date": "\"2010-01-01\"",
+    "place": "Massachusetts",
+    "alternative_place": "Indiana"
+  },
+  {
+    "event": "death",
+    "subject": "Earl_Landgrebe",
+    "date": "\"1986-07-01\"",
+    "place": "Indiana",
+    "alternative_place": "Kingdom_of_Sardinia"
+  },
+  {
+    "event": "death",
+    "subject": "Cesare_Balbo",
+    "date": "\"1853-06-03\"",
+    "place": "Kingdom_of_Sardinia",
+    "alternative_place": "Brighton,_Victoria"
+  },
+  {
+    "event": "death",
+    "subject": "John_Ilhan",
+    "date": "\"2007-10-23\"",
+    "place": "Brighton,_Victoria",
+    "alternative_place": "Como,_Western_Australia"
+  },
+  {
+    "event": "death",
+    "subject": "Harry_Frederick_Baker",
+    "date": "\"1986-06-08\"",
+    "place": "Como,_Western_Australia",
+    "alternative_place": "Colombia"
+  },
+  {
+    "event": "death",
+    "subject": "Víctor_Julio_Suárez_Rojas",
+    "date": "\"2010-09-22\"",
+    "place": "Colombia",
+    "alternative_place": "Shelter_Island,_New_York"
+  },
+  {
+    "event": "death",
+    "subject": "Bourke_B._Hickenlooper",
+    "date": "\"1971-09-04\"",
+    "place": "Shelter_Island,_New_York",
+    "alternative_place": "Brussels"
+  },
+  {
+    "event": "death",
+    "subject": "John_IV,_Duke_of_Brabant",
+    "date": "\"1427-04-17\"",
+    "place": "Brussels",
+    "alternative_place": "Chicago"
+  },
+  {
+    "event": "death",
+    "subject": "June_Travis",
+    "date": "\"2008-04-14\"",
+    "place": "Chicago",
+    "alternative_place": "Hobart"
+  },
+  {
+    "event": "death",
+    "subject": "David_Collins_(lieutenant_governor)",
+    "date": "\"1810-03-24\"",
+    "place": "Hobart",
+    "alternative_place": "Bern"
+  },
+  {
+    "event": "death",
+    "subject": "Charlotte_Kerr",
+    "date": "\"2011-12-28\"",
+    "place": "Bern",
+    "alternative_place": "Newport_News,_Virginia"
+  },
+  {
+    "event": "death",
+    "subject": "John_M._Riebe",
+    "date": "\"2011-02-21\"",
+    "place": "Newport_News,_Virginia",
+    "alternative_place": "Colonial_Brazil"
+  },
+  {
+    "event": "death",
+    "subject": "Honório_Hermeto_Carneiro_Leão,_Marquis_of_Paraná",
+    "date": "\"1856-09-03\"",
+    "place": "Colonial_Brazil",
+    "alternative_place": "Brighton"
+  },
+  {
+    "event": "death",
+    "subject": "David_Lyon_(actor)",
+    "date": "\"2013-06-07\"",
+    "place": "Brighton",
+    "alternative_place": "Greensborough,_Victoria"
+  },
+  {
+    "event": "death",
+    "subject": "Bill_Brown_(Australian_politician)",
+    "date": "\"2001-06-26\"",
+    "place": "Greensborough,_Victoria",
+    "alternative_place": "Switzerland"
+  },
+  {
+    "event": "death",
+    "subject": "Stafford_Cripps",
+    "date": "\"1952-04-21\"",
+    "place": "Switzerland",
+    "alternative_place": "Augustenborg,_Denmark"
+  },
+  {
+    "event": "death",
+    "subject": "Princess_Charlotte_Amalie_Wilhelmine_of_Schleswig-Holstein-Sonderburg-Plön",
+    "date": "\"1770-10-11\"",
+    "place": "Augustenborg,_Denmark",
+    "alternative_place": "Madrid"
+  },
+  {
+    "event": "death",
+    "subject": "Eduardo_Jimeno",
+    "date": "\"1947-10-30\"",
+    "place": "Madrid",
+    "alternative_place": "Miami"
+  },
+  {
+    "event": "death",
+    "subject": "Rolando_Barral",
+    "date": "\"2002-01-21\"",
+    "place": "Miami",
+    "alternative_place": "Madison,_Wisconsin"
+  },
+  {
+    "event": "death",
+    "subject": "Eston_Hemings",
+    "date": "\"1856-01-03\"",
+    "place": "Madison,_Wisconsin",
+    "alternative_place": "Barcelona"
+  },
+  {
+    "event": "death",
+    "subject": "Omar_Bongo",
+    "date": "\"2009-06-08\"",
+    "place": "Barcelona",
+    "alternative_place": "La_Malbaie"
+  },
+  {
+    "event": "death",
+    "subject": "Francis_Cabot",
+    "date": "\"2011-11-19\"",
+    "place": "La_Malbaie",
+    "alternative_place": "Kolpino"
+  },
+  {
+    "event": "death",
+    "subject": "Charles_Gascoigne",
+    "date": "\"1806-08-01\"",
+    "place": "Kolpino",
+    "alternative_place": "India"
+  },
+  {
+    "event": "death",
+    "subject": "Purnima_Sinha",
+    "date": "\"2015-07-11\"",
+    "place": "India",
+    "alternative_place": "Connecticut"
+  },
+  {
+    "event": "death",
+    "subject": "John_Allen_(Connecticut)",
+    "date": "\"1812-07-31\"",
+    "place": "Connecticut",
+    "alternative_place": "Punjab_region"
+  },
+  {
+    "event": "death",
+    "subject": "Nanak_Singh",
+    "date": "\"1971-12-28\"",
+    "place": "Punjab_region",
+    "alternative_place": "United_Kingdom"
+  },
+  {
+    "event": "death",
+    "subject": "Mirza_Tahir_Ahmad",
+    "date": "\"2003-04-19\"",
+    "place": "United_Kingdom",
+    "alternative_place": "Wisconsin"
+  },
+  {
+    "event": "death",
+    "subject": "Theodore_Abrahamson",
+    "date": "\"1978-10-01\"",
+    "place": "Wisconsin",
+    "alternative_place": "Guadalcanal"
+  },
+  {
+    "event": "death",
+    "subject": "Benjamin_Boyd",
+    "date": "\"1851-10-15\"",
+    "place": "Guadalcanal",
+    "alternative_place": "Ljubljana"
+  },
+  {
+    "event": "death",
+    "subject": "Dominik_Smole",
+    "date": "\"1992-07-29\"",
+    "place": "Ljubljana",
+    "alternative_place": "Columbus,_Ohio"
+  },
+  {
+    "event": "death",
+    "subject": "Jesse_B._Jackson",
+    "date": "\"1947-12-04\"",
+    "place": "Columbus,_Ohio",
+    "alternative_place": "Gravesend"
+  },
+  {
+    "event": "death",
+    "subject": "Pocahontas",
+    "date": "\"1617-03-21\"",
+    "place": "Gravesend",
+    "alternative_place": "Ventura,_California"
+  },
+  {
+    "event": "death",
+    "subject": "Ralph_S._Hurst",
+    "date": "\"1972-07-26\"",
+    "place": "Ventura,_California",
+    "alternative_place": "Australia"
+  },
+  {
+    "event": "death",
+    "subject": "Eva_Burrows",
+    "date": "\"2015-03-20\"",
+    "place": "Australia",
+    "alternative_place": "Odos"
+  },
+  {
+    "event": "death",
+    "subject": "Marguerite_de_Navarre",
+    "date": "\"1549-12-21\"",
+    "place": "Odos",
+    "alternative_place": "Ithaca,_New_York"
+  },
+  {
+    "event": "death",
+    "subject": "Edmund_Ezra_Day",
+    "date": "\"1951-03-23\"",
+    "place": "Ithaca,_New_York",
+    "alternative_place": "Government_Medical_College_(Thiruvananthapuram)"
+  },
+  {
+    "event": "death",
+    "subject": "Vayalar_Ramavarma",
+    "date": "\"1975-10-27\"",
+    "place": "Government_Medical_College_(Thiruvananthapuram)",
+    "alternative_place": "First_Philippine_Republic"
+  },
+  {
+    "event": "death",
+    "subject": "Prince_Ludwig_of_Löwenstein-Wertheim-Freudenberg",
+    "date": "\"1899-03-26\"",
+    "place": "First_Philippine_Republic",
+    "alternative_place": "Canton,_South_Dakota"
+  },
+  {
+    "event": "death",
+    "subject": "Oscar_S._Gifford",
+    "date": "\"1913-01-16\"",
+    "place": "Canton,_South_Dakota",
+    "alternative_place": "Fort_Worth,_Texas"
+  },
+  {
+    "event": "death",
+    "subject": "John_W._Lewis",
+    "date": "\"1913-12-20\"",
+    "place": "Fort_Worth,_Texas",
+    "alternative_place": "Washington,_D.C."
+  },
+  {
+    "event": "death",
+    "subject": "Venerando_Pulizzi",
+    "date": "\"1852-10-08\"",
+    "place": "Washington,_D.C.",
+    "alternative_place": "San_Diego"
+  },
+  {
+    "event": "death",
+    "subject": "George_E._A._Hallett",
+    "date": "\"1982-06-02\"",
+    "place": "San_Diego",
+    "alternative_place": "Connecticut"
+  },
+  {
+    "event": "death",
+    "subject": "Frederic_M._Richards",
+    "date": "\"2009-01-11\"",
+    "place": "Connecticut",
+    "alternative_place": "Portuguese_Mozambique"
+  },
+  {
+    "event": "death",
+    "subject": "Francisco_Barreto",
+    "date": "\"1573-07-09\"",
+    "place": "Portuguese_Mozambique",
+    "alternative_place": "Manhasset,_New_York"
+  },
+  {
+    "event": "death",
+    "subject": "Payne_Whitney",
+    "date": "\"1927-05-25\"",
+    "place": "Manhasset,_New_York",
+    "alternative_place": "Denmark"
+  },
+  {
+    "event": "death",
+    "subject": "Povl_Wøldike",
+    "date": "\"1975-07-25\"",
+    "place": "Denmark",
+    "alternative_place": "Venice,_Los_Angeles"
+  },
+  {
+    "event": "death",
+    "subject": "Gerry_Davis_(screenwriter)",
+    "date": "\"1991-08-31\"",
+    "place": "Venice,_Los_Angeles",
+    "alternative_place": "Isfahan"
+  },
+  {
+    "event": "death",
+    "subject": "Mohammad_Hoqouqi",
+    "date": "\"2009-06-29\"",
+    "place": "Isfahan",
+    "alternative_place": "Newark,_New_Jersey"
+  },
+  {
+    "event": "death",
+    "subject": "John_F._Dryden",
+    "date": "\"1911-11-24\"",
+    "place": "Newark,_New_Jersey",
+    "alternative_place": "Cape_Elizabeth,_Maine"
+  },
+  {
+    "event": "death",
+    "subject": "Richard_Hewes",
+    "date": "\"2014-07-08\"",
+    "place": "Cape_Elizabeth,_Maine",
+    "alternative_place": "Bonn"
+  },
+  {
+    "event": "death",
+    "subject": "Ludwig_Weber_(pastor)",
+    "date": "\"1922-01-29\"",
+    "place": "Bonn",
+    "alternative_place": "West_Orange,_New_Jersey"
+  },
+  {
+    "event": "death",
+    "subject": "Walter_H._Seward",
+    "date": "\"2008-09-14\"",
+    "place": "West_Orange,_New_Jersey",
+    "alternative_place": "Berlin"
+  },
+  {
+    "event": "death",
+    "subject": "Hanna_Ralph",
+    "date": "\"1978-03-25\"",
+    "place": "Berlin",
+    "alternative_place": "Calgary"
+  },
+  {
+    "event": "death",
+    "subject": "Frederick_Ernest_Osborne",
+    "date": "\"1948-10-22\"",
+    "place": "Calgary",
+    "alternative_place": "Celle"
+  },
+  {
+    "event": "death",
+    "subject": "Anna_of_Nassau-Dillenburg",
+    "date": "\"1514-04-08\"",
+    "place": "Celle",
+    "alternative_place": "Baltimore"
+  },
+  {
+    "event": "death",
+    "subject": "Hugo_Moser_(scientist)",
+    "date": "\"2007-01-20\"",
+    "place": "Baltimore",
+    "alternative_place": "Provo,_Utah"
+  }
+]

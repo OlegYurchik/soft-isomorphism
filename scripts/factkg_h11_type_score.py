@@ -4,12 +4,28 @@ import argparse
 import json
 from collections import Counter
 
-from factkg_e1_pilot import read_jsonl
+from factkg_e1_pilot import norm, read_jsonl
 from factkg_h11_cost_gate import paired
 from factkg_h11_endpoint_type import ARMS, predicate_type
 from factkg_h11_shared_score import pack, path_checks, summarize
 from factkg_h11_type_sample import MANIFEST, OUT, WORK
 from hotpotqa_compare import exact_binary_pvalue
+
+
+def event_values(facts, item, *, surface_place):
+    """Secondary audit: allow the two DBpedia predicate spellings for each event."""
+    event = item["event"]
+    dates, places = (
+        ({"birthDate", "dateOfBirth"}, {"birthPlace", "placeOfBirth"})
+        if event == "birth"
+        else ({"deathDate", "dateOfDeath"}, {"deathPlace", "placeOfDeath"})
+    )
+    targets = [(p, v) for s, p, v in facts if s == item["subject"]]
+    return any(p in dates and v == item["date"] for p, v in targets) and any(
+        p in places
+        and (v == item["place"] or (surface_place and norm(v.strip('"')) == norm(item["place"])))
+        for p, v in targets
+    )
 
 
 def score():
@@ -63,7 +79,9 @@ def score():
     )
     data = dict(
         n=len(rows),
-        with_known_centres=sum(bool(r["centres"]) for r in manifest),
+        gold_counts=dict(Counter(gold)),
+        with_candidate_centres=sum(bool(r["centres"]) for r in manifest),
+        with_single_candidate=sum(len(r["centres"]) == 1 for r in manifest),
         valid_extractions=sum(r["valid_graph"] for r in rows),
         fallback=len(fallbacks),
         two_anchors=sum(r["trace"]["two_anchors"] for r in fallbacks),
@@ -76,6 +94,7 @@ def score():
     )
     (OUT / "summary.json").write_text(json.dumps(data, indent=2) + "\n")
     design = json.loads((OUT / "probe-manifest.json").read_text())
+    items = {v["subject"]: v for v in design}
     probe = read_jsonl(OUT / "probe-cases.jsonl")
     expected = {(v["subject"], v["event"], tag) for v in design for tag in (True, False)}
     if (
@@ -98,6 +117,21 @@ def score():
                     exact_positive=sum(r["arms"][a]["exact"] for r in pos),
                     joined_positive=sum(r["arms"][a]["joined"] for r in pos),
                     joined_crossed=sum(r["arms"][a]["joined"] for r in neg),
+                    correct_subject=sum(
+                        bool(r["arms"][a]["facts"])
+                        and all(t[0] == r["subject"] for t in r["arms"][a]["facts"])
+                        for r in pos
+                    ),
+                    alias_predicates_exact_values=sum(
+                        event_values(
+                            r["arms"][a]["facts"], items[r["subject"]], surface_place=False
+                        )
+                        for r in pos
+                    ),
+                    alias_predicates_surface_place=sum(
+                        event_values(r["arms"][a]["facts"], items[r["subject"]], surface_place=True)
+                        for r in pos
+                    ),
                 )
                 for a in ARMS
             },
