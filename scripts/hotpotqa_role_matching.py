@@ -88,6 +88,7 @@ def freeze():
         raise ValueError("Selection differs from the frozen manifest")
     SPLIT.write_text(serialized)
     print(f"{dict(counts)}, eligible={len(eligible)}, selected={len(manifest['roles'])}")
+    return eligible
 
 
 def candidates(example):
