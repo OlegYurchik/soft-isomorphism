@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка доказательств · FactKG</title>
+<style>
+:root{color-scheme:light;--ink:#152e30;--muted:#465e60;--line:#cbd9d5;--accent:#116557;--paper:#fafaf6}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",sans-serif}main{max-width:1120px;margin:auto;padding:26px clamp(14px,4vw,48px) 48px}header,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}a{color:var(--accent);text-underline-offset:3px}progress{width:125px;max-width:30vw;accent-color:var(--accent)}h1{font-size:clamp(1.65rem,3.8vw,2.4rem);line-height:1.2;margin:24px 0 16px;max-width:50ch}details{margin:16px 0;color:var(--muted)}summary{cursor:pointer;color:var(--ink)}details p{max-width:80ch}fieldset{min-width:0;margin:0;padding:16px;border:1px solid var(--line);border-radius:14px;background:white}legend{padding:0 6px;font-size:1.2rem;font-weight:650}.sets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.95rem;margin-bottom:16px}th,td{text-align:left;padding:7px 4px;vertical-align:top;overflow-wrap:anywhere;border-bottom:1px solid var(--line)}th{font-size:.77rem;color:var(--muted)}label.option{display:flex;align-items:center;gap:8px;cursor:pointer;padding:6px;border-radius:6px}.option:has(input:checked){background:#e2f1e9}input[type=radio]{accent-color:var(--accent)}textarea{width:100%;min-height:70px;margin-top:4px;padding:8px;font:inherit;color:inherit;border:1px solid #9aadaa;border-radius:6px}.reason{display:block;font-weight:550;margin-top:10px}button{border:0;background:var(--accent);color:white;border-radius:7px;padding:11px 18px;font:inherit;font-weight:600;cursor:pointer}select{font:inherit;padding:5px}.notice{background:#e2f1e9;padding:10px;border-radius:7px}.meta{color:var(--muted)}:focus-visible{outline:3px solid #b36110;outline-offset:3px}@media(max-width:750px){.sets{grid-template-columns:1fr}main{padding-top:16px}}
+</style>
+<main>
+<header><span>Проверка доказательств · FactKG</span><span class="meta">Сохранено <strong>$done из $total</strong> <progress max="$total" value="$done" aria-label="Сохранённые оценки"></progress></span></header>
+$notice
+<h1 lang="en">$claim</h1>
+<p>Оцени каждый набор отдельно. Подтверждают ли его факты всё утверждение?</p>
+<details><summary>Как выставлять оценки</summary>
+<p><b>S</b> — все обязательные условия установлены. Допустимы синонимы и обратное отношение, если участники поменялись местами. <b>I</b> — есть конкретный пробел или подмена. Назови недостающее условие. <b>U</b> — исход зависит от неоднозначного смысла фразы, свойства или неизвестных единиц. Укажи, что именно неоднозначно.</p>
+<p>Используй только показанные факты. Проверь роли участников, направления связей, числа, единицы, даты и отрицание. Оба набора могут получить одинаковую оценку.</p></details>
+<form method="post" action="/save" id="assessment">
+<input type="hidden" name="token" value="$token"><input type="hidden" name="n" value="$number"><input type="hidden" name="version" value="$version">
+<div class="sets">$sets</div>
+<div class="actions"><button type="submit">Сохранить обе оценки</button><span class="meta">Карточка $number из $count</span></div></form>
+<hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+<div class="actions"><form method="get" action="/"><label>Карточка <select name="n">$options</select></label> <button type="submit">Перейти</button></form>
+<a href="/export.tsv" download>Скачать сохранённые оценки</a></div>
+</main>
+<script>
+const form=document.querySelector('#assessment');
+let edited=false;
+form.addEventListener('input',()=>{edited=true;});
+form.addEventListener('submit',()=>{edited=false;});
+window.addEventListener('beforeunload',event=>{if(edited){event.preventDefault();event.returnValue='';}});
+</script>
+</html>
