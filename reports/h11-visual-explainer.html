@@ -21,6 +21,9 @@
     .audit-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:var(--card)}
     .audit-table th,.audit-table td{padding:.75rem 1rem;text-align:right;border-bottom:1px solid var(--line)}
     .audit-table th:first-child{text-align:left}.audit-table thead th{color:var(--teal);font-size:.9rem}.audit-table caption{text-align:left;font-weight:700;margin-bottom:.6rem}
+    .shared-figure{margin:1rem 0 2rem}.shared-figure figcaption{font-weight:700;margin-bottom:.75rem}
+    .shared-figure dl{margin:1rem 0}.shared-figure dt{font-size:.875rem;color:var(--muted)}
+    .shared-figure dd{margin:0 0 .7rem;padding-left:1rem;border-left:3px solid currentColor;font-weight:650}
     @media print{body{background:#fff}.hero{min-height:auto}.stage,.method,.score-panel,.ablation-panel{box-shadow:none}.play,.scroll-cue{display:none}section{break-inside:avoid}}
   </style>
 </head>
@@ -124,7 +127,23 @@
         <article class="can"><h3>Почему стоит сохранить H11</h3><p>Если можно отвечать «неизвестно», H11 дал на 27 правильных ответов больше B1 (+9,0 процентного пункта) за 14 614 дополнительных токенов (+4,83%). Если требуется бинарный ответ и оставшиеся отказы заполняются словом «истина», результат 245 против 240. Это различие статистически не подтверждено.</p></article>
         <article class="cannot"><h3>Где теряются сведения</h3><p>В 10 из 11 ошибочных опровержений исходные кандидаты содержали хотя бы одну сущность или значение из разметки. До модели такие сведения дошли лишь в 4 случаях. Например, для утверждения об астронавте поиск выбрал факты о насекомом <i>Astronauta</i>. В исходном пуле были место рождения и дата выхода в отставку из утверждения.</p></article>
       </div>
-      <p>Следующий вопрос — можно ли находить безымянный объект по нескольким связанным признакам ещё до передачи фактов модели. Эффект такого изменения пока не измерен. <a href="../docs/benchmarks/h11-contradiction/results.md">Данные, критерии, сравнение и разбор ошибок</a> · <a href="../docs/benchmarks/h11-contradiction/protocol.md">Протокол и воспроизведение</a>.</p>
+      <p>Следующий вопрос — можно ли находить безымянный объект по нескольким связанным признакам ещё до передачи фактов модели. Этот опыт проведён на 180 новых описаниях. <a href="#shared-vertex">Результат и пример</a>. <a href="../docs/benchmarks/h11-contradiction/results.md">Данные, критерии, сравнение и разбор ошибок</a> · <a href="../docs/benchmarks/h11-contradiction/protocol.md">Протокол и воспроизведение</a>.</p>
+    </section>
+
+    <section class="shell" id="shared-vertex" aria-labelledby="shared-title">
+      <div class="section-head"><div class="kicker">FactKG · 180 описаний</div><h2 id="shared-title">Можно ли найти объект одновременно по году и месту?</h2>
+      <p>Проверили утверждение «Его построили в 1911 году, и он находится в Ашертоне, Техас». Объект не назван. У каждого варианта было место ровно для двух фактов.</p></div>
+      <figure class="shared-figure">
+        <figcaption>Какие объекты нашёл поиск для каждого признака</figcaption>
+        <div class="boundary">
+          <article class="cannot"><h3>Признаки по отдельности</h3><dl><dt>Построен в 1911 году</dt><dd>Баптистская церковь на 16-й улице</dd><dt>Находится в Ашертоне</dt><dd>Дом Ричардсонов</dd></dl><p>Два разных здания. Ответ модели — «неизвестно».</p></article>
+          <article class="can"><h3>Признаки с общей вершиной</h3><dl><dt>Построен в 1911 году</dt><dd>Дом Ричардсонов</dd><dt>Находится в Ашертоне</dt><dd>Дом Ричардсонов</dd></dl><p>Оба ребра ведут к одному дому. Ответ модели — «истина».</p></article>
+        </div>
+      </figure>
+      <div class="audit-table-wrap" tabindex="0" role="region" aria-label="Сравнение выбора признаков и H11"><table class="audit-table"><caption>Ответы на 180 утверждений и покрытие размеченных путей после отказов B1</caption><thead><tr><th scope="col">Метод</th><th scope="col">Найдено путей</th><th scope="col">Верно</th><th scope="col">Ошибок</th><th scope="col">Отказов</th><th scope="col">Токены всего</th></tr></thead><tbody><tr><th scope="row">Поиск по словам (B1)</th><td>—</td><td>95</td><td>23</td><td>62</td><td>185 621</td></tr><tr><th scope="row">Исходный H11</th><td>9/110</td><td>106</td><td>29</td><td>45</td><td>193 557</td></tr><tr><th scope="row">Независимый выбор признаков</th><td>9/110</td><td>106</td><td>29</td><td>45</td><td>193 591</td></tr><tr><th scope="row">Выбор признаков с общей вершиной</th><td>13/110</td><td>107</td><td>29</td><td>44</td><td>193 591</td></tr></tbody></table></div>
+      <p><b>Что получилось на всей выборке.</b> Одно дополнительное утверждение проверено правильно, число ошибок осталось прежним. Доплата к H11 — 34 входных токена на весь прогон. Все четыре дополнительных размеченных пути относятся к двум описаниям одного дома. Во втором описании дополнительно спрашивали регистрационный номер. Среди выбранных фактов его не оказалось, и модель сохранила ответ «неизвестно». Обобщаемый выигрыш пока не подтверждён (парный p = 1).</p>
+      <p><b>Где теряются кандидаты.</b> Для 20 из 62 отказов B1 нашлись два явных признака. В 12 случаях в графе была вершина, связанная с обоими. Только в двух случаях обе связи прошли порог смыслового сходства. Например, в прежнем описании астронавта нашлись место и дата рождения Уильяма Андерса. Для пары «родился такого-то числа» и «дата рождения» сходство оказалось 0,480 при пороге 0,55. Следующая проверяемая идея — учитывать, какое значение стоит на конце ребра: дата, место или другой объект.</p>
+      <p><a href="../docs/benchmarks/h11-shared-vertex/results.md">Полный разбор эксперимента</a> · <a href="../docs/benchmarks/h11-shared-vertex/summary.json">Метрики и парные сравнения</a>.</p>
     </section>
 
     <section class="shell">

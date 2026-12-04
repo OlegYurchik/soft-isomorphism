@@ -86,7 +86,7 @@ def exact_anchors(label, claim, ids, kg):
     return sorted(i for i in ids if i in kg)
 
 
-def ranked_supports(graph, focus, anchors, kg, encoder):
+def ranked_supports(graph, focus, anchors, kg, encoder, threshold=SIMILARITY_THRESHOLD):
     """Use physical directions in DBpedia. An inverse predicate is indexed at the object."""
     matches = []
     for edge in graph["edges"]:
@@ -105,7 +105,7 @@ def ranked_supports(graph, focus, anchors, kg, encoder):
                 similarity = encoder.similarity(
                     relation_text(edge["relation"]), relation_text(relation)
                 )
-                if similarity < SIMILARITY_THRESHOLD:
+                if similarity < threshold:
                     continue
                 for centre in neighbourhood[p]:
                     if not centre or centre.startswith('"') or centre == anchor:
