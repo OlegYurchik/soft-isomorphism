@@ -1,0 +1,42 @@
+{
+  "hotpotqa": {
+    "n": 1000,
+    "changed": 20,
+    "calls": 40,
+    "em_gain_pp": 0.5,
+    "f1_gain_pp": 0.6115873015873016,
+    "wins": 5,
+    "losses": 0,
+    "exact_p": 0.0625,
+    "usage_changed_only": {
+      "author": {
+        "prompt_tokens": 7198,
+        "completion_tokens": 186
+      },
+      "ours": {
+        "prompt_tokens": 5438,
+        "completion_tokens": 209
+      }
+    }
+  },
+  "2wikimultihopqa": {
+    "n": 1000,
+    "changed": 31,
+    "calls": 62,
+    "em_gain_pp": 1.2,
+    "f1_gain_pp": 1.2774358974358975,
+    "wins": 12,
+    "losses": 0,
+    "exact_p": 0.00048828125,
+    "usage_changed_only": {
+      "author": {
+        "prompt_tokens": 13529,
+        "completion_tokens": 314
+      },
+      "ours": {
+        "prompt_tokens": 9736,
+        "completion_tokens": 330
+      }
+    }
+  }
+}

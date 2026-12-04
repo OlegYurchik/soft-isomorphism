@@ -87,7 +87,8 @@
 
     <section class="shell">
       <div class="section-head"><div class="kicker">05 · Цена</div><h2>Fallback ограничивает дополнительную стоимость</h2><p>На test H10 потребовался не для всех claims, а только после B1=UNKNOWN.</p></div>
-      <div class="economy"><article class="econ"><b>30,6%</b><span>test claims вошли в fallback</span></article><article class="econ"><b>629</b><span>уникальных Qwen calls для production-варианта H11 на 500 claims</span></article><article class="econ"><b>343 736</b><span>input + output tokens на test-run B1→H10</span></article></div>
+      <div class="economy"><article class="econ"><b>30,6%</b><span>test claims вошли в fallback</span></article><article class="econ"><b>629</b><span>вызовов Qwen на чтение доказательств, включая повторную проверку</span></article><article class="econ"><b>343 736</b><span>входных и выходных токенов на чтение доказательств</span></article></div>
+      <p>С извлечением графа весь прогон H11 занял 532 106 токенов против 512 021 у B1. Добавочные 20 085 токенов (+3,92%) дали 32 дополнительных правильных ответа из 500. <a href="../docs/unknown-fallback-experiment.md">Расход по этапам</a>.</p>
       <div class="formula">H11(x) = B1(x), если B1 ≠ UNKNOWN; иначе H10(x)</div>
     </section>
 
