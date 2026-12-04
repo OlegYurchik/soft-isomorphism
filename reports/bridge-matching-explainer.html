@@ -11,6 +11,7 @@
 a{color:var(--nav);text-decoration-thickness:1px;text-underline-offset:.2em}a:focus-visible,button:focus-visible,pre:focus-visible,summary:focus-visible{outline:3px solid #bb670d;outline-offset:3px}
 h1,h2,h3,h4,p{margin:0}h1,h2{font-family:"PT Serif",Georgia,serif;font-weight:500;line-height:1.06;letter-spacing:-.043em}
 header{padding:32px 0 17px}h1{font-size:clamp(36px,5.25vw,68px);max-width:1040px}header p{font-size:clamp(16px,1.58vw,21px);line-height:1.43;max-width:86ch;margin-top:12px}
+.origin{margin:0 0 18px;padding:15px 19px;border:1px solid var(--border);border-radius:8px;background:#fffdf7}.origin h2{margin-bottom:6px;font:700 1.15rem/1.3 Inter,system-ui,sans-serif;letter-spacing:normal}.origin p,.origin li{max-width:95ch}.origin details{margin-top:9px}.origin summary{width:fit-content;color:var(--nav);cursor:pointer;font-weight:650}.origin ul{padding-left:22px;margin:9px 0}.origin li+li{margin-top:6px}
 .case{display:flex;align-items:baseline;gap:14px;padding:12px 16px;border-left:3px solid var(--nav);background:#e8eee7;font-size:1rem}
 .case b{white-space:nowrap;color:#204e45}.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:17px 0 10px}.tools p{font-size:.89rem;color:var(--muted)}
 .tools button{background:transparent;border:0;border-bottom:1px solid var(--nav);padding:3px 0;color:var(--nav);font-size:.85rem;line-height:1.35;font-family:inherit;font-weight:650;cursor:pointer;white-space:nowrap}
@@ -42,7 +43,18 @@ pre{margin:12px 0 0;padding:15px 19px;border-radius:6px;background:#162d32;color
 <body><main class="wrap">
 <nav aria-label="Материалы НИР"><b>НИР · Мягкое сопоставление графов</b><a href="bridge-matching-report.html">Полный отчёт ↗</a></nav>
 <header><h1>Как алгоритм выбирает доказательства</h1>
-<p>Чтобы ответить на вопрос в два шага, алгоритм ищет два предложения в разных статьях. На схеме — контрольная версия нашего алгоритма из последнего опыта на HotpotQA. В ней вторую статью выбирают свободно. Зелёным выделена наша правка.</p></header>
+<p>Чтобы ответить на вопрос в два шага, алгоритм ищет два предложения в разных статьях. Зелёным на схеме выделено правило, которое связывает эти предложения через один и тот же объект.</p></header>
+<section class="origin" aria-labelledby="origin-title">
+<h2 id="origin-title">Откуда взят исходный алгоритм?</h2>
+<p><b>Контрольную версию мы собрали сами для этой НИР. Статьи, из которой взят весь алгоритм на схеме, нет.</b> В коде эта версия называется <code>independent</code>. Например, если биография упоминает медаль Сандовера, балл за это упоминание может достаться паре со статьёй о другой награде. В нашей версии <code>joint</code> балл зависит от того, какую статью мы проверяем. Сравнение этих двух версий в блоке 7 показывает, что даёт именно эта правка. <a href="../docs/bridge-matching/protocol.md">Протокол опыта</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/98eb13e832798b15dca5c0873ea41c15fdefe99d/scripts/hotpotqa_bridge_matching.py#L137">Строка, где расходятся версии</a>.</p>
+<details><summary>Источники компонентов и близкая по задаче работа</summary>
+<ul>
+<li><b>Поиск по словам.</b> В блоке 4 мы используем BM25 для оценки совпадения слов вопроса со словами предложения. Формула описана у Robertson и Zaragoza (2009). <a href="https://doi.org/10.1561/1500000019" lang="en">The Probabilistic Relevance Framework: BM25 and Beyond</a>.</li>
+<li><b>Поиск по смыслу.</b> В том же блоке готовая модель MiniLM, обученная на задаче MS MARCO Passage Ranking, оценивает каждую пару «вопрос — текст». Коэффициенты объединения её оценок с BM25 зафиксированы в нашем протоколе. <a href="https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2">Карточка использованной модели</a>.</li>
+<li><b>Данные для проверки.</b> Из HotpotQA мы взяли вопросы, статьи и разметку подтверждающих предложений. Публикация Yang и соавторов (2018) служит источником данных. <a href="https://aclanthology.org/D18-1259/" lang="en">HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering</a>.</li>
+</ul>
+<p><b>Похожая постановка есть у Asai и соавторов (ICLR 2020).</b> Их модель учится последовательно выбирать абзацы Википедии с учётом уже выбранных. В нашем опыте статьи-кандидаты заданы заранее, и мы оцениваем пары предложений внутри этого набора. Приведённый ниже прирост измерен относительно нашего контроля. Сравнение с системой Asai в этот эксперимент не входило. <a href="https://arxiv.org/abs/1911.10470" lang="en">Learning to Retrieve Reasoning Paths over Wikipedia Graph for Question Answering</a>.</p>
+</details></section>
 <p class="case"><b>Сквозной пример</b><span>«С какого года вручают награду, которую Мик Грассо получил в 1990 году?»</span></p>
 <div class="tools"><p id="guide">Читайте по стрелкам. Нажмите на любой блок, чтобы раскрыть его Python-псевдокод и пример.</p><button id="jump" type="button">Перейти к нашей правке ↓</button></div>
 <section class="map" aria-label="Блок-схема алгоритма от входных данных до ответа" aria-describedby="guide">
