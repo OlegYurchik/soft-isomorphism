@@ -1,5 +1,6 @@
 """Measure explicit title coordination on a disjoint, question-blind extension."""
 
+import argparse
 import csv
 import json
 import re
@@ -84,5 +85,41 @@ def run():
         )
 
 
+def combine():
+    """Score the frozen conditional policy. Only unresolved questions have model calls."""
+    with (OUT / "coordination.tsv").open() as stream:
+        cases = {
+            r["id"]: r for r in csv.DictReader(stream, delimiter="\t") if r["cohort"] == "unseen"
+        }
+    unresolved = {key for key, row in cases.items() if not int(row["rule_fired"])}
+    with (OUT / "residual/cases.tsv").open() as stream:
+        residual = {(r["id"], r["arm"]): r for r in csv.DictReader(stream, delimiter="\t")}
+    if set(residual) != {
+        (qid, arm) for qid in unresolved for arm in ("longest", "direct", "roles")
+    }:
+        raise ValueError("Residual evaluation differs from questions without a coordinated pair")
+    if any(
+        int(residual[qid, "longest"]["pair"]) != int(cases[qid]["coordinated"])
+        for qid in unresolved
+    ):
+        raise ValueError("Shared fallback scores differ")
+    for arm in ("longest", "direct", "roles"):
+        correct = sum(int(r["coordinated"]) for qid, r in cases.items() if qid not in unresolved)
+        correct += sum(int(residual[qid, arm]["pair"]) for qid in unresolved)
+        print(
+            arm,
+            dict(
+                correct=correct,
+                n=len(cases),
+                selector_calls=0 if arm == "longest" else len(unresolved),
+            ),
+        )
+
+
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--combine", action="store_true")
+    if parser.parse_args().combine:
+        combine()
+    else:
+        run()

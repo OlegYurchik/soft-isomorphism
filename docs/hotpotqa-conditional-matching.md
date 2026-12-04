@@ -86,3 +86,5 @@ HF_HUB_OFFLINE=1 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false \
 ```
 
 Скрипт сверяет исходную пятёрку по порядку для всех 160 вопросов. В каталоге `data/evaluation/relation-holdout/` он сохраняет разбор 35 пропусков (`slot-misses.jsonl`), оценки по каждому вопросу (`slot-scores.jsonl`) и итоги (`slot-summary.json`). [Скрипт](../scripts/hotpotqa_evidence_slots.py).
+
+Продолжение проверки на новых вопросах с тремя непересекающимися названиями, включая прямой выбор Qwen, классификацию ролей и правило по союзу между названиями, приведено в [результатах проверки ролей объектов](hotpotqa-role-matching.md).

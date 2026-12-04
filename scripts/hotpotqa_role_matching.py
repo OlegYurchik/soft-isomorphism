@@ -294,10 +294,10 @@ def run(args):
         }
         for a, records in arms.items()
     }
-    for control in ("longest", "direct"):
-        delta = [a["pair"] - b["pair"] for a, b in zip(arms["roles"], arms[control], strict=True)]
+    for method, control in (("roles", "longest"), ("roles", "direct"), ("direct", "longest")):
+        delta = [a["pair"] - b["pair"] for a, b in zip(arms[method], arms[control], strict=True)]
         wins, losses = delta.count(1), delta.count(-1)
-        summary["roles_vs_" + control] = dict(
+        summary[f"{method}_vs_{control}"] = dict(
             wins=wins, losses=losses, ties=delta.count(0), p=exact_binary_pvalue(wins, losses)
         )
     summary["n"] = len(examples)

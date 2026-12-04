@@ -24,3 +24,18 @@ def test_role_edges_are_complete_unique_and_order_independent():
     assert parse_pair("direct", '{"pair":[3,2]}', MENTIONS) == expected
     for invalid in [edges[:2], [*edges[:2], edges[1]], [*edges[:2], {"id": 1, "role": "target"}]]:
         assert not parse_pair("roles", json.dumps({"edges": invalid}), MENTIONS)
+
+
+def test_coordination_demands_a_single_connective_and_a_unique_maximum():
+    from hotpotqa_coordinated_titles import coordinated_pair
+    from hotpotqa_evidence_slots import literal_mentions
+
+    def choose(question, titles):
+        return coordinated_pair(question, literal_mentions(question, titles))
+
+    assert choose(
+        'Compare "New York", or Paris in Texas?', ["New", "New York", "Paris", "Texas"]
+    ) == ["New York", "Paris"]
+    assert not choose("X and Y or Z", ["X", "Y", "Z"])
+    assert not choose("X and the cheaper Y", ["X", "Y"])
+    assert not choose("X ordered Y", ["X", "Y"])
