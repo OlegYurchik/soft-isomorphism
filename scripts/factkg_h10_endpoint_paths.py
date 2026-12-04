@@ -214,6 +214,7 @@ def match_row(
     expanded_node_penalty: float = EXPANDED_NODE_PENALTY,
     max_alignment_path_length: int = 2,
     contextual_proposals: bool = False,
+    fixed_images: dict[str, str] | None = None,
 ) -> dict:
     graph = row["graph"]
     arcs = directed_arcs(row.get("pool_triples", []))
@@ -254,6 +255,7 @@ def match_row(
             path_index,
             encoder.similarity,
             node_penalties=penalties,
+            fixed_images=fixed_images,
         )
         if graph["edges"]
         else []

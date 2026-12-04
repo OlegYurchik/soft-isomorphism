@@ -149,8 +149,13 @@ def soft_search(
     similarity: Callable[[str, str], float],
     *,
     node_penalties: dict[tuple[str, str], float] | None = None,
+    fixed_images: dict[str, str] | None = None,
 ) -> list[dict]:
     degree = {node["id"]: 0 for node in graph["nodes"]}
+    if fixed_images and any(
+        k not in degree or v not in domains.get(k, []) for k, v in fixed_images.items()
+    ):
+        raise ValueError("A fixed image must be an existing candidate of that query node")
     for edge in graph["edges"]:
         degree[edge["source"]] += 1
         degree[edge["target"]] += 1
@@ -159,9 +164,12 @@ def soft_search(
     beam: list[dict[str, str | None]] = [{}]
     for depth, node_id in enumerate(order):
         expanded = []
+        images = [*domains.get(node_id, []), None]
+        if fixed_images and node_id in fixed_images:
+            images = [fixed_images[node_id]]
         for state in beam:
             used = {value for value in state.values() if value is not None}
-            for image in [*domains.get(node_id, []), None]:
+            for image in images:
                 if image is not None and image in used:
                     continue
                 candidate = {**state, node_id: image}
