@@ -3,117 +3,176 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Одна награда для двух фактов · Как работает согласование</title>
+<title>Как алгоритм выбирает доказательства · Интерактивная блок-схема</title>
 <style>
-:root{color-scheme:light;--paper:#f8f6ef;--ink:#172e32;--muted:#4e6467;--line:#c8d1c9;--teal:#086956;--mint:#d6efe2;--rust:#893b25;--rose:#fae3d6;--serif:"PT Serif",Georgia,serif;--sans:Inter,"Source Sans 3",system-ui,sans-serif}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 var(--sans)}
-main,.top{width:min(1120px,calc(100% - 48px));margin:auto}a{color:var(--teal);text-underline-offset:.2em}
-a:focus-visible,summary:focus-visible{outline:3px solid #aa570e;outline-offset:3px}
-.top{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-bottom:1px solid var(--ink);gap:20px;font-size:.86rem}
-.top b{letter-spacing:.025em}.top a{text-decoration:none}.top a:hover{text-decoration:underline}
-header{padding:clamp(30px,5vw,66px) 0 28px}h1,h2,h3,p,figure{margin:0}
-h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.043em}
-h1{font-size:clamp(42px,6.6vw,86px);max-width:1000px}header p{max-width:850px;margin-top:18px;font-size:clamp(18px,2.1vw,24px);line-height:1.4}
-h2{font-size:clamp(31px,4vw,47px);margin-bottom:18px}
-h3{font-size:1.22rem;line-height:1.25}section{margin:36px 0 55px}
-.lab{margin-top:0;background:#fffdf8;border:1px solid #b3c2b9;border-radius:12px;box-shadow:0 6px 20px #17382c08;overflow:hidden}
-.lab-head,.play{padding:clamp(17px,3.3vw,37px)}.lab-head{background:#193e41;color:#fff;padding-bottom:24px}
-.lab-head p{font-size:.84rem;color:#cbe1da;margin-bottom:8px}.lab-head h2{font-size:clamp(26px,3.2vw,40px);margin:0;max-width:920px;line-height:1.15}
-fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;font-size:.89rem;font-weight:650;margin-bottom:7px}
-.switch{display:inline-flex;flex-wrap:wrap;gap:3px;border:1px solid var(--line);border-radius:8px;padding:3px;background:#edf0e9}
-.switch label{display:block;position:relative;cursor:pointer}.switch input{position:absolute;width:1px;height:1px;opacity:0}
-.switch span{display:block;padding:8px 14px;border-radius:5px;font-size:.95rem;font-weight:600;color:#394b4b}
-.switch input:checked+span{background:#224747;color:white}.switch input:focus-visible+span{outline:3px solid #c06b09;outline-offset:2px}
-.diagram{display:grid;grid-template-columns:1fr minmax(110px,.51fr) 1fr;align-items:center;margin:25px 0 20px;gap:0}
-.node{background:#f2f4ee;padding:18px 20px;border:1px solid #c3cdc5;border-radius:9px;min-height:145px;display:flex;flex-direction:column;justify-content:center;gap:7px}
-.node small,.edge small,.answer small{font-weight:650;line-height:1.3}.node small{font-size:.79rem;color:var(--muted)}
-.node strong{font:500 clamp(23px,2.5vw,34px)/1.07 var(--serif);letter-spacing:-.025em}.node p{font-size:.96rem}
-.edge{text-align:center;position:relative;color:var(--rust);padding:0 8px;align-self:center}
-.edge i{height:3px;display:block;margin:10px 0 0;background:repeating-linear-gradient(90deg,currentColor 0 7px,transparent 7px 12px);position:relative}.edge i:after{content:"";position:absolute;right:0;top:-5px;border-right:3px solid;border-top:3px solid;width:10px;height:10px;transform:rotate(45deg)}.edge small{font-size:.80rem}
-.target{background:var(--rose);border-color:#d8aa94}.answer{padding:15px 19px;border-left:4px solid var(--rust);background:#f6eee5;display:grid;align-items:start;grid-template-columns:minmax(95px,.55fr) 2fr;gap:16px}
-.answer small{display:block;color:var(--muted);font-size:.79rem}.answer strong{font:500 40px/1.1 var(--serif)}.answer p{font-size:1rem}
-.on{display:none}.lab:has(#joint:checked) .off{display:none}.lab:has(#joint:checked) .on{display:revert}
-.lab:has(#joint:checked) .edge{color:var(--teal)}.lab:has(#joint:checked) .edge i{background:currentColor}
-.lab:has(#joint:checked) .target{background:var(--mint);border-color:#83b29c}.lab:has(#joint:checked) .answer{border-color:var(--teal);background:#e8f4eb}
-details{border-top:1px solid var(--line);padding:12px 0 0;margin-top:18px}
-summary{cursor:pointer;font-weight:650;color:var(--teal);width:fit-content}details p{margin:12px 0}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}.pair article{border-top:2px solid #9faea6;padding-top:13px}.pair article:last-child{border-color:var(--teal)}
-.pair p,.reading p{margin-top:7px}.reading{max-width:84ch}.reading p+p{margin-top:12px}
-.scroll{overflow-x:auto;margin:15px 0}.scroll table{width:100%;border-collapse:collapse;font-size:.97rem}
-th,td{text-align:right;font-variant-numeric:tabular-nums;padding:11px 9px;border-bottom:1px solid var(--line)}
-thead th{font-weight:600;color:var(--muted);font-size:.89rem}th:first-child,td:first-child{text-align:left}
-tbody th{font-weight:500}.results tr.emph{font-weight:700;background:#e5f0e5}.results tr.emph th{font-weight:700}
-.notes{color:var(--muted);font-size:.93rem;margin-top:12px}.outcome{font-size:1.15rem;margin:14px 0}
-footer{padding:23px 0 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.92rem}
-@media(max-width:700px){main,.top{width:calc(100% - 28px)}section{margin:30px 0 40px}.pair{grid-template-columns:1fr;gap:18px}.diagram{grid-template-columns:1fr;margin:18px 0}.node{min-height:0;padding:15px}.edge{min-height:48px;display:flex;align-items:center;gap:10px;text-align:left;padding-left:28px}.edge i{margin:0;width:2px;height:36px;order:-1;background:repeating-linear-gradient(0deg,currentColor 0 7px,transparent 7px 12px)}.edge i:after{right:-4px;top:auto;bottom:1px;width:7px;height:7px;border-width:2px;transform:rotate(135deg)}.answer{grid-template-columns:1fr;gap:4px}.switch span{padding:8px 10px}.scroll table{font-size:.87rem}th,td{padding:9px 5px}}
-@media print{body{background:#fff;font-size:11pt}main,.top{width:100%}section{margin:20px 0}.lab{break-inside:avoid}.notes{color:#333}footer{display:none}}
+:root{color-scheme:light;--ink:#172e32;--muted:#4b6061;--nav:#145c50;--green:#00644d;--paper:#f8f6ef;--border:#b8c5bd;--line:#58726d;--gap:36px;font-family:Inter,"Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-padding-top:12px}body{margin:0;color:var(--ink);background:var(--paper);font-size:16px;line-height:1.55}
+.wrap{width:min(1190px,calc(100% - 52px));margin:auto}nav{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:51px;border-bottom:1px solid var(--ink);font-size:.87rem}
+a{color:var(--nav);text-decoration-thickness:1px;text-underline-offset:.2em}a:focus-visible,button:focus-visible,pre:focus-visible,summary:focus-visible{outline:3px solid #bb670d;outline-offset:3px}
+h1,h2,h3,h4,p{margin:0}h1,h2{font-family:"PT Serif",Georgia,serif;font-weight:500;line-height:1.06;letter-spacing:-.043em}
+header{padding:32px 0 17px}h1{font-size:clamp(36px,5.25vw,68px);max-width:1040px}header p{font-size:clamp(16px,1.58vw,21px);line-height:1.43;max-width:86ch;margin-top:12px}
+.case{display:flex;align-items:baseline;gap:14px;padding:12px 16px;border-left:3px solid var(--nav);background:#e8eee7;font-size:1rem}
+.case b{white-space:nowrap;color:#204e45}.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:17px 0 10px}.tools p{font-size:.89rem;color:var(--muted)}
+.tools button{background:transparent;border:0;border-bottom:1px solid var(--nav);padding:3px 0;color:var(--nav);font-size:.85rem;line-height:1.35;font-family:inherit;font-weight:650;cursor:pointer;white-space:nowrap}
+.map{background-color:#edf1eb;background-image:radial-gradient(#91a79b66 .8px,transparent .8px);background-size:13px 13px;border:1px solid var(--border);border-radius:12px;padding:22px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap);align-items:stretch}
+.node{position:relative;display:grid;grid-template-columns:2.55em 1fr auto;column-gap:10px;align-items:center;min-height:79px;grid-row:1;grid-column:var(--column);text-align:left;background:#fffefa;border:1px solid #96aba1;border-radius:8px;color:var(--ink);font:inherit;line-height:1.22;padding:11px 13px;cursor:pointer}
+.node:hover{border-color:#255d50;background:#f8fcf8}.node[aria-expanded=true]{border:2px solid #296450;padding:10px 12px}
+.number{display:grid;place-items:center;height:2.35em;width:2.35em;border:1px solid #d6e0d6;background:#eef2ec;color:#4e655d;font:600 .9rem/1 "IBM Plex Mono",monospace;border-radius:5px}
+.label{display:block;font-weight:700;font-size:clamp(.97rem,1.33vw,1.14rem)}.node small{display:block;color:var(--muted);font-size:.8rem;margin-top:5px}
+.plus{display:block;position:relative;width:14px;height:14px}.plus:before,.plus:after{content:"";position:absolute;background:currentColor;top:6px;left:1px;width:12px;height:2px}.plus:after{transform:rotate(90deg)}[aria-expanded=true] .plus:after{transform:rotate(0)}
+.row .node:not(:first-child):before{content:"→";position:absolute;right:calc(100% + 1px);width:calc(var(--gap) - 2px);top:50%;transform:translateY(-50%);text-align:center;line-height:1;color:var(--line);font-size:25px;pointer-events:none}
+.row.reverse .node:not(:first-child):before{content:"←";right:auto;left:calc(100% + 1px)}
+.down{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);height:22px;align-items:stretch}.down i{position:relative;justify-self:center;width:2px;background:var(--line);margin:2px 0 4px}.down.right i{grid-column:3}.down i:after{content:"";position:absolute;bottom:0;left:-3px;border-right:2px solid var(--line);border-bottom:2px solid var(--line);width:6px;height:6px;transform:rotate(45deg)}
+.solo .node{grid-column:1/-1}.change,.change:hover,.change[aria-expanded=true]{background:#075842;color:#fff;border:2px solid #004632;padding:11px 14px;min-height:80px}.change .number{color:#fff;background:#1f715b;border-color:#76a694}.change .label{font-size:1.2rem}.change small{color:#e1f4e8;font-size:.88rem}
+.change em{display:inline-block;margin:0 12px 2px 0;padding:4px 8px;border-radius:4px;color:#073f32;background:#b8ebc7;font:700 .76rem/1 system-ui,sans-serif;vertical-align:middle}
+.drawer{grid-column:1/-1;min-width:0;background:#fffefa;border:1px solid #9bb9a8;border-left:4px solid #407763;border-radius:6px;margin-top:8px;padding:17px 20px;box-shadow:0 3px 9px #29463c0b}
+.drawer[hidden]{display:none}.drawer p{max-width:93ch}.trace{margin-top:12px;color:#365249}.trace b{color:#144f3e;margin-right:4px}
+pre{margin:12px 0 0;padding:15px 19px;border-radius:6px;background:#162d32;color:#eff4ed;overflow-x:auto;font:400 .9rem/1.58 "IBM Plex Mono","DejaVu Sans Mono",monospace;tab-size:4}pre code{font:inherit}
+.kw{color:#b4d2ff}.num{color:#ffd298}.str{color:#c3e9ab}.comment{color:#b0c5bf}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:16px 0}.diff section{min-width:0;padding:13px;background:#f1eee8;border-radius:7px}.diff section+section{background:#e1f1e4}.diff h4{font-size:1rem;margin-bottom:5px}.diff p{font-size:.92rem}.diff pre{margin-top:9px}
+.compare-scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin:16px 0 0;font-size:.94rem}caption{text-align:left;color:var(--muted);padding-bottom:7px}th,td{text-align:right;padding:8px;border-bottom:1px solid #c9d4ca;font-variant-numeric:tabular-nums}th:first-child{text-align:left}tbody th{font-weight:550}
+.conclusion{padding:34px 0 0}h2{font-size:clamp(30px,3.8vw,46px);margin-bottom:13px}.conclusion>p{max-width:92ch}.outcomes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}.outcomes article{padding:16px 20px;border:1px solid var(--border);border-top:3px solid #257054;background:#fffdf7;border-radius:5px}.outcomes h3{font-size:1rem}.outcomes strong{display:block;font:500 clamp(32px,3.6vw,48px)/1.2 "PT Serif",Georgia,serif;font-variant-numeric:tabular-nums}.outcomes small{color:var(--muted);font-size:.88rem}
+.conclusion p+p{margin-top:10px}footer{display:flex;flex-wrap:wrap;gap:8px 20px;padding:18px 0 30px;margin-top:22px;border-top:1px solid var(--border);font-size:.89rem}
+@media(max-width:850px){:root{--gap:22px}.wrap{width:calc(100% - 26px)}.map{padding:12px}.node{grid-template-columns:1.8em 1fr auto;gap:5px;padding:9px 7px}.node[aria-expanded=true]{padding:8px 6px}.number{width:1.8em;height:2em}.label{font-size:.94rem}.change,.change[aria-expanded=true]{padding:11px}.row .node:not(:first-child):before{font-size:19px}}
+@media(max-width:700px){.case,.tools{align-items:flex-start}.case{display:block}.case b{display:block;margin-bottom:4px}.tools{flex-wrap:wrap}.map{padding:12px}.row{display:flex;flex-direction:column}.node{min-height:67px;padding:10px 12px;gap:10px;grid-template-columns:2.1em 1fr auto}.node[aria-expanded=true]{padding:9px 11px}.number{width:2.1em;height:2.1em}.label{font-size:1rem}.row .node:not(:first-child){margin-top:21px}.row .node:not(:first-child):before,.row.reverse .node:not(:first-child):before{content:"↓";left:calc(50% - 8px);right:auto;top:-21px;transform:none;width:16px;font-size:20px}.down{display:flex;justify-content:center;height:21px}.down i{height:15px}.change em{display:block;width:fit-content;margin-bottom:5px}.change .label{font-size:1.08rem}.drawer{padding:12px;overflow:hidden}.diff,.outcomes{grid-template-columns:1fr}.diff{gap:9px}.outcomes{gap:9px}.outcomes article{padding:12px 16px}.drawer pre{padding:12px;font-size:.79rem}.compare-scroll{font-size:.8rem}.top{min-height:44px}header{padding:22px 0 12px}}
+@media print{.tools,.plus{display:none}.map{background:white}.row,.diff{display:block}.node{display:block;width:100%;break-after:avoid}.number{display:inline-block}.row .node:before,.down{display:none}.drawer[hidden],.drawer{display:block;break-inside:avoid}.node{margin-top:14px}pre{white-space:pre-wrap}}
 </style>
 </head>
-<body>
-<nav class="top" aria-label="Навигация по материалам"><b>НИР · Поиск по графам</b><a href="bridge-matching-report.html">Полный отчёт ↗</a></nav>
-<main>
-<header>
-<h1>Одна награда для двух фактов</h1>
-<p>Мы изменили, как поисковый алгоритм оценивает пару предложений. Если первое называет награду, дополнительные баллы должна получить статья именно об этой награде. Ниже можно переключить правило и увидеть, как у модели меняется ответ.</p>
-</header>
+<body><main class="wrap">
+<nav aria-label="Материалы НИР"><b>НИР · Мягкое сопоставление графов</b><a href="bridge-matching-report.html">Полный отчёт ↗</a></nav>
+<header><h1>Как алгоритм выбирает доказательства</h1>
+<p>Чтобы ответить на вопрос в два шага, алгоритм ищет два предложения в разных статьях. На схеме — контрольная версия нашего алгоритма из последнего опыта на HotpotQA. В ней вторую статью выбирают свободно. Зелёным выделена наша правка.</p></header>
+<p class="case"><b>Сквозной пример</b><span>«С какого года вручают награду, которую Мик Грассо получил в 1990 году?»</span></p>
+<div class="tools"><p id="guide">Читайте по стрелкам. Нажмите на любой блок, чтобы раскрыть его Python-псевдокод и пример.</p><button id="jump" type="button">Перейти к нашей правке ↓</button></div>
+<section class="map" aria-label="Блок-схема алгоритма от входных данных до ответа" aria-describedby="guide">
+<div class="row"><button class="node" id="step-1" style="--column:1" type="button" aria-expanded="false" aria-controls="body-1"><span class="number">01</span><span class="node-name"><span class="label">Получить вопрос и статьи</span><small>Вход из HotpotQA</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-1" role="region" aria-labelledby="step-1" hidden><p>На входе вопрос и десять статей-кандидатов. У каждого предложения сохраняем текст, заголовок статьи и порядковый номер с нуля.</p><pre tabindex="0"><code>вопрос = пример.вопрос
+заголовки = [статья.название <span class="kw">for</span> статья <span class="kw">in</span> пример.статьи]
+предложения = [
+    Запись(статья.название, номер, текст)
+    <span class="kw">for</span> статья <span class="kw">in</span> пример.статьи
+    <span class="kw">for</span> номер, текст <span class="kw">in</span> enumerate(статья.предложения)
+]</code></pre><p class="trace"><b>В примере</b> 10 статей и 61 предложение. Эталонный год используется только при оценке результата.</p></div>
+<button class="node" id="step-2" style="--column:2" type="button" aria-expanded="false" aria-controls="body-2"><span class="number">02</span><span class="node-name"><span class="label">Найти названную статью</span><small>Откуда начнётся поиск</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-2" role="region" aria-labelledby="step-2" hidden><p>Ищем в вопросе полное название статьи целыми словами. Допускаем форму без уточнения в скобках, если она однозначна среди заголовков. В этой проверке заранее отобраны вопросы с одним совпадением.</p><pre tabindex="0"><code>совпадения = []
+<span class="kw">for</span> название <span class="kw">in</span> заголовки:
+    формы = [название]
+    основа = убрать_уточнение_в_скобках(название)
+    <span class="kw">if</span> основа_уникальна(основа, заголовки):
+        формы.append(основа)
+    <span class="kw">if</span> any(есть_целая_фраза(вопрос, имя) <span class="kw">for</span> имя <span class="kw">in</span> формы):
+        совпадения.append(название)
 
-<section class="lab" aria-labelledby="question">
-<div class="lab-head"><p>Вопрос из HotpotQA · перевод</p><h2 id="question">С какого года вручают награду, которую Мик Грассо получил в 1990 году?</h2></div>
-<div class="play">
-<fieldset><legend>Как выбрать второе предложение?</legend>
-<div class="switch">
-<label><input id="free" type="radio" name="rule" checked><span>Свободный выбор</span></label>
-<label><input id="joint" type="radio" name="rule"><span>Согласовать награду</span></label>
-</div></fieldset>
+<span class="kw">assert</span> len(совпадения) == <span class="num">1</span>    <span class="comment"># свойство выборки</span>
+первая_статья = совпадения[<span class="num">0</span>]</code></pre><p class="trace"><b>Нашли</b> «Mick Grasso». В его биографии 5 предложений, в девяти остальных статьях — 56.</p></div>
+<button class="node" id="step-3" style="--column:3" type="button" aria-expanded="false" aria-controls="body-3"><span class="number">03</span><span class="node-name"><span class="label">Разделить вопрос надвое</span><small>Первый вызов Qwen</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-3" role="region" aria-labelledby="step-3" hidden><p>Qwen получает исходный вопрос и название первой статьи. Она формулирует две подсказки для поиска: что проверить в этой статье и какую деталь искать во второй.</p><pre tabindex="0"><code>части = Qwen.разделить(вопрос, первая_статья)
+<span class="kw">if</span> две_непустые_строки(части):
+    о_первой = части[<span class="str">&quot;anchor&quot;</span>]
+    о_второй = части[<span class="str">&quot;other&quot;</span>]
+<span class="kw">else</span>:
+    о_первой = о_второй = вопрос</code></pre><p class="trace"><b>Qwen сформулировала</b> «Какую награду Мик Грассо выиграл в 1990 году?» и «С какого года вручают эту награду?» (перевод).</p></div></div><div class="down right" aria-hidden="true"><i></i></div><div class="row reverse"><button class="node" id="step-4" style="--column:3" type="button" aria-expanded="false" aria-controls="body-4"><span class="number">04</span><span class="node-name"><span class="label">Оценить предложения</span><small>Насколько текст подходит к вопросу</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-4" role="region" aria-labelledby="step-4" hidden><p>Для каждого предложения готовый ранжировщик MS MARCO MiniLM оценивает соответствие по смыслу, а BM25 — по словам. Каждый из трёх наборов оценок отдельно приводим к диапазону от 0 до 1 по всему примеру. При одинаковых значениях нормированная оценка равна нулю.</p><pre tabindex="0"><code>вес, полный, частный = {}, {}, {}
+по_словам = BM25(вопрос, предложения)
+<span class="kw">for</span> s <span class="kw">in</span> предложения:
+    подсказка = о_первой <span class="kw">if</span> s.статья == первая_статья <span class="kw">else</span> о_второй
+    текст = s.статья + <span class="str">&quot;. &quot;</span> + s.текст
+    полный[s] = ранжировщик(вопрос, текст)
+    частный[s] = ранжировщик(подсказка, текст)
 
-<div class="diagram" aria-label="Пара предложений, выбранная алгоритмом">
-<div class="node"><small>Биография · Mick Grasso</small><strong>Медаль Сандовера</strong><p>В 1990 году Грассо получил медаль Сандовера. Так в биографии появляется название для следующего шага.</p></div>
-<div class="edge"><small class="off">Другая награда</small><small class="on">Та же награда</small><i aria-hidden="true"></i></div>
-<div class="node target"><small>Выбранная статья</small><strong class="off">Футболист года в Азербайджане</strong><strong class="on">Медаль Сандовера</strong><p class="off">Награду вручают с 1991 года. Формулировка хорошо подходит к вопросу «с какого года?».</p><p class="on">Медаль ежегодно вручают с 1921 года. Здесь год относится к награде, названной в биографии.</p></div>
-</div>
-<div class="answer" aria-live="polite">
-<div><small>Ответ Qwen</small><strong class="off">1991</strong><strong class="on">1921</strong></div>
-<p class="off">Год взят из статьи о другой премии. В пяти предложениях, переданных модели, отсутствовало подтверждение из статьи о медали Сандовера. Эталонный ответ — <b>1921</b>.</p>
-<p class="on">В пятёрку вошли биография спортсмена и история медали. Там осталось и предложение о другой премии, но у модели теперь были оба факта для ответа <b>1921</b>.</p>
-</div>
+полный, частный, по_словам = map(нормировать, [полный, частный, по_словам])
+<span class="kw">for</span> s <span class="kw">in</span> предложения:
+    вес[s] = (<span class="num">0.50</span> * частный[s] + <span class="num">0.30</span> * полный[s]
+              + <span class="num">0.20</span> * по_словам[s] + <span class="num">0.10</span> * (s.номер == <span class="num">0</span>))</code></pre><p class="trace"><b>Почему этого мало</b> Предложение «награду вручают с 1991 года» хорошо отвечает на вопрос о годе вручения. На этом шаге ещё не проверяется, к какой премии относится год.</p></div>
+<button class="node" id="step-5" style="--column:2" type="button" aria-expanded="false" aria-controls="body-5"><span class="number">05</span><span class="node-name"><span class="label">Найти упоминания статей</span><small>Таблица весов для связей</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-5" role="region" aria-labelledby="step-5" hidden><p>Для каждого предложения и каждого заголовка вычисляем вес упоминания. Учитываем регистр, диакритику и пунктуацию при приведении текста к общей форме. Для составного названия возможно частичное совпадение по значимым словам.</p><pre tabindex="0"><code>упоминание = {}
+<span class="kw">for</span> s <span class="kw">in</span> предложения:
+    <span class="kw">for</span> название <span class="kw">in</span> заголовки:
+        формы = полное_имя_и_однозначная_основа(название)
+        слова = значимые_слова(основа_названия(название))
+        <span class="kw">if</span> есть_одна_из_целых_фраз(s.текст, формы):
+            значение = <span class="num">1.0</span>
+        <span class="kw">elif</span> len(слова) &gt;= <span class="num">2</span>:
+            общие = слова &amp; множество_слов(s.текст)
+            значение = <span class="num">0.75</span> * len(общие) / len(слова)
+        <span class="kw">else</span>:
+            значение = <span class="num">0.0</span>
+        упоминание[s, название] = значение</code></pre><p class="trace"><b>В биографии</b> Прямо названо «Sandover Medal» — вес 1. Для заголовка «Azerbaijani Footballer of the Year» у того же предложения вес 0.</p></div>
+<button class="node" id="step-6" style="--column:1" type="button" aria-expanded="false" aria-controls="body-6"><span class="number">06</span><span class="node-name"><span class="label">Составить пары</span><small>Что именно сравнивается</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-6" role="region" aria-labelledby="step-6" hidden><p>Берём одно предложение из первой статьи и одно — из любой другой. Обозначим их буквами a и b. Следующий блок применяется к каждой такой паре.</p><pre tabindex="0"><code>первые = [s <span class="kw">for</span> s <span class="kw">in</span> предложения <span class="kw">if</span> s.статья == первая_статья]
+вторые = [s <span class="kw">for</span> s <span class="kw">in</span> предложения <span class="kw">if</span> s.статья != первая_статья]
+пары = [(a, b) <span class="kw">for</span> a <span class="kw">in</span> первые <span class="kw">for</span> b <span class="kw">in</span> вторые]</code></pre><p class="trace"><b>В примере</b> 5 × 56 = 280 пар. Одно и то же предложение о Грассо можно соединить как со статьёй о медали, так и со статьёй о другой награде.</p></div></div><div class="down left" aria-hidden="true"><i></i></div><div class="row solo"><button class="node change" id="step-7" style="--column:1" type="button" aria-expanded="false" aria-controls="body-7"><span class="number">07</span><span class="node-name"><span class="label"><em>Наша правка</em>Проверить связь внутри пары</span><small>Балл за упоминание теперь зависит от статьи второго предложения.</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-7" role="region" aria-labelledby="step-7" hidden><p>Пусть <b>a</b> — строка биографии «Грассо выиграл медаль Сандовера», а <b>b</b> — строка из статьи о какой-либо награде. Какую прибавку дать этой паре?</p>
+<div class="diff"><section><h4>Исходный алгоритм</h4><p>Ищет самое сильное упоминание любой другой статьи в a. Результат одинаков для всех кандидатов b.</p><pre tabindex="0"><code><span class="kw">def</span> прямой_вес(a, b):
+    <span class="kw">return</span> max(
+        упоминание[a, название]
+        <span class="kw">for</span> название <span class="kw">in</span> заголовки
+        <span class="kw">if</span> название != первая_статья
+    )</code></pre></section>
+<section><h4>Наша правка</h4><p>Берёт заголовок именно той статьи, откуда взято b. При смене кандидата балл связи пересчитывается.</p><pre tabindex="0"><code><span class="kw">def</span> прямой_вес(a, b):
+    <span class="kw">return</span> упоминание[a, b.статья]</code></pre></section></div>
+<p>Обе версии также проверяют обратное направление. Если второе предложение ссылается на первую статью, эта ссылка тоже может поддержать пару.</p><pre tabindex="0"><code><span class="kw">def</span> связь(a, b):
+    назад = упоминание[b, первая_статья]
+    <span class="kw">return</span> max(прямой_вес(a, b), назад)</code></pre>
+<div class="compare-scroll"><table><caption>Одно предложение о Грассо и две возможные статьи продолжения. Баллы округлены.</caption>
+<thead><tr><th>Откуда взято второе предложение</th><th>Исходный итог</th><th>После правки</th></tr></thead><tbody>
+<tr><th>«Футболист года в Азербайджане» · 1991</th><td><b>1,40 + 1 = 2,40</b></td><td>1,40 + 0 = 1,40</td></tr>
+<tr><th>«Медаль Сандовера» · 1921</th><td>1,31 + 1 = 2,31</td><td><b>1,31 + 1 = 2,31</b></td></tr></tbody></table></div>
+<p class="trace"><b>Почему сменился ответ</b> Упоминание медали давало лишний балл паре со статьёй о другой премии. После правки эта пара всё ещё участвует в поиске, но теряет прибавку.</p></div></div><div class="down left" aria-hidden="true"><i></i></div><div class="row"><button class="node" id="step-8" style="--column:1" type="button" aria-expanded="false" aria-controls="body-8"><span class="number">08</span><span class="node-name"><span class="label">Выбрать лучшую пару</span><small>Сложить баллы и сравнить</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-8" role="region" aria-labelledby="step-8" hidden><p>К весам двух предложений прибавляем балл связи из блока 7. Побеждает наибольшая сумма. При равенстве сначала учитываются номер первого предложения, затем заголовок и номер второго.</p><pre tabindex="0"><code>балл = {}
+<span class="kw">for</span> a, b <span class="kw">in</span> пары:
+    балл[a, b] = <span class="num">0.70</span> * вес[a] + вес[b] + связь(a, b)
 
-<details><summary>Посмотреть, почему победила эта пара</summary>
-<p>Для двух показанных кандидатов первое предложение одно и то же. Во второй статье о футболисте года слова вопроса совпадают лучше, поэтому у этой пары выше исходный балл. Меняется только добавка за упоминание.</p>
-<div class="scroll"><table><caption>Баллы из сохранённого прогона, округлены до сотых</caption><thead><tr><th scope="col">Вторая статья</th><th scope="col">Исходный балл пары</th><th scope="col">При свободном выборе</th><th scope="col">При согласовании</th></tr></thead><tbody>
-<tr><th scope="row">Футболист года в Азербайджане</th><td>1,40</td><td><b>1,40 + 1 = 2,40</b></td><td>1,40 + 0 = 1,40</td></tr>
-<tr><th scope="row">Медаль Сандовера</th><td>1,31</td><td>1,31 + 1 = 2,31</td><td><b>1,31 + 1 = 2,31</b></td></tr>
-</tbody></table></div>
-<p>В исходном варианте обе пары получают единицу за одно упоминание медали в биографии. После изменения добавка сохраняется только у статьи о медали. Пара с другой премией всё ещё участвует в поиске и может выиграть при достаточно высокой релевантности.</p>
-<p class="notes">HotpotQA ID <code>5ab63a1a5542995eadeeff80</code>. Тексты на схеме пересказаны по-русски. Выбранные статьи, порядок пяти предложений и ответы обеих версий сохранены в <a href="../docs/bridge-matching/attempt-1-cases.tsv">таблице по вопросам</a>.</p>
-</details>
-</div></section>
+a, b = min(пары, key=<span class="kw">lambda</span> p: (
+    -балл[p], p[<span class="num">0</span>].номер, p[<span class="num">1</span>].статья, p[<span class="num">1</span>].номер
+))</code></pre><p class="trace"><b>Выбор</b> В исходной версии выигрывает предложение о премии «Футболист года в Азербайджане» (2,40). После правки выигрывает статья о медали Сандовера (2,31).</p></div>
+<button class="node" id="step-9" style="--column:2" type="button" aria-expanded="false" aria-controls="body-9"><span class="number">09</span><span class="node-name"><span class="label">Собрать пять предложений</span><small>Какие факты увидит модель</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-9" role="region" aria-labelledby="step-9" hidden><p>Оставляем победившую пару. По возможности добавляем ещё по одному сильному предложению из каждой выбранной статьи. Остальные места заполняем лучшими предложениями из общего списка, а затем восстанавливаем порядок по их весу.</p><pre tabindex="0"><code>рейтинг = sorted(предложения, key=<span class="kw">lambda</span> s: (-вес[s], s.статья, s.номер))
+выбраны = [a, b]
+<span class="kw">for</span> статья <span class="kw">in</span> [a.статья, b.статья]:
+    ещё = next((s <span class="kw">for</span> s <span class="kw">in</span> рейтинг <span class="kw">if</span> s.статья == статья <span class="kw">and</span> s <span class="kw">not</span> <span class="kw">in</span> выбраны), <span class="kw">None</span>)
+    <span class="kw">if</span> ещё <span class="kw">is</span> <span class="kw">not</span> <span class="kw">None</span>:
+        выбраны.append(ещё)
 
-<section><h2>Что именно мы добавили</h2>
-<div class="pair">
-<article><h3>Как работал контроль</h3><p>Алгоритм перебирает пары предложений. Первое находится в явно названной статье, второе — в одной из остальных. Для прямой связи он берёт лучшее упоминание <b>любого</b> другого заголовка в первом предложении. Поэтому один удачный переход может поднять балл сразу у нескольких разных пар.</p></article>
-<article><h3>Как работает наш вариант</h3><p>Теперь добавка зависит от <b>заголовка статьи второго предложения</b>. На языке графов это общая промежуточная вершина. В примере такой вершиной служит медаль: Грассо получил медаль → эту медаль вручают с 1921 года.</p></article>
-</div>
-<details><summary>В каком месте алгоритма меняется формула?</summary>
-<div class="reading"><p>Пусть первое предложение взято из статьи A, а второе — из статьи B. В исходном варианте прямой вес равен наибольшему весу упоминания любой статьи-кандидата в первом предложении. В новом варианте берём вес упоминания именно B в первом предложении. Обе версии также проверяют обратную связь — упоминание A во втором предложении — и используют большее из двух направлений.</p>
-<p>Вес равен 1 при точном упоминании названия. Для составного названия частичное совпадение даёт 0,75 × долю его значимых слов, найденных в предложении. Итоговый балл пары складывается из 0,70 × релевантность первого предложения, релевантности второго и веса связи. Побеждает пара с наибольшим баллом.</p>
-<p>Обе версии используют одну Qwen для разбиения вопроса, одни оценки готового ранжировщика и BM25. Из выбранных статей берутся два выигравших предложения и ещё по одному при наличии. Оставшиеся места заполняет общее ранжирование. Qwen получает ровно пять предложений для ответа. Проверка общей вершины не требует дополнительного обращения к модели. <a href="../scripts/hotpotqa_bridge_matching.py">Реализация выбора пары</a>.</p></div>
-</details></section>
-
-<section><h2>Что это дало на 400 вопросах</h2>
-<p class="reading">Успех поиска засчитывали, если среди пяти предложений находилось хотя бы одно размеченное подтверждение из каждой нужной статьи. После этого отдельно проверяли точность ответа модели.</p>
-<div class="scroll"><table class="results"><thead><tr><th scope="col">Результат</th><th scope="col">Первые 200</th><th scope="col">Новые 200</th><th scope="col">Всего из 400</th></tr></thead><tbody>
-<tr><th scope="row">Оба подтверждения · свободный выбор</th><td>129</td><td>139</td><td>268</td></tr>
-<tr class="emph"><th scope="row">Оба подтверждения · согласование</th><td>161</td><td>172</td><td>333</td></tr>
-<tr><th scope="row">Точный ответ · свободный выбор</th><td>140</td><td>136</td><td>276</td></tr>
-<tr class="emph"><th scope="row">Точный ответ · согласование</th><td>158</td><td>156</td><td>314</td></tr>
-</tbody></table></div>
-<p class="outcome"><b>На 65 вопросов больше с обоими подтверждениями и на 38 больше с точным ответом.</b></p>
-<p class="notes">В первой группе правило исправило поиск для 33 вопросов и ухудшило для одного, во второй — исправило 34 и ухудшило для одного. Прирост воспроизвёлся на вопросах с другими статьями: +16 и +16,5 процентного пункта. <a href="../docs/bridge-matching/attempt-1-summary.json">Парные оценки</a>.</p></section>
-
-<section><h2>В чём исследовательский вклад</h2><div class="reading">
-<p>Связные графовые шаблоны уже используются в поиске. SimGRAG строит шаблон запроса и ищет похожий подграф в графе знаний. SAFE согласует структуру запроса с графом знаний и использует граф схемы для ускорения поиска. <a href="https://aclanthology.org/2025.findings-acl.163/">SimGRAG</a> · <a href="https://aclanthology.org/2025.emnlp-main.883/">SAFE</a>.</p>
-<p><b>Наш вклад — конкретное правило для отбора текстовых доказательств и измерение его эффекта.</b> Вершины здесь — статьи, а переход можно проверить по конкретному предложению. При тех же моделях и оценках мы изменили, какой статье засчитывается упоминание. Числа выше показывают выигрыш относительно контрольной версии нашей системы. Прямого сравнения с SimGRAG и SAFE на этих вопросах мы не проводили.</p>
-<p>Отдельно проверили две границы результата. При согласовании только по точным названиям получилось столько же успешных поисков — <b>333 из 400</b>. Самостоятельная польза частичных совпадений пока не установлена. Прямой выбор Qwen по полному контексту нашёл обе опоры в <b>384 из 400</b>, но потратил в <b>9,47 раза</b> больше токенов на этапе выбора предложений. Перенос правила на внешний граф знаний остаётся отдельной проверкой.</p>
-</div></section>
-<footer><a href="bridge-matching-report.html">Полный отчёт с графиком и ошибками</a><a href="../docs/bridge-matching/protocol.md">Протокол эксперимента</a><a href="../docs/bridge-matching/reproduction.md">Как воспроизвести результат</a></footer>
-</main></body></html>
+пять = (выбраны + [s <span class="kw">for</span> s <span class="kw">in</span> рейтинг <span class="kw">if</span> s <span class="kw">not</span> <span class="kw">in</span> выбраны])[:<span class="num">5</span>]
+контекст = [s <span class="kw">for</span> s <span class="kw">in</span> рейтинг <span class="kw">if</span> s <span class="kw">in</span> пять]</code></pre><p class="trace"><b>После правки</b> В пятёрке осталась строка с 1991 годом из статьи о другой премии. В неё также вошла строка с 1921 годом из статьи о медали. Теперь у модели есть факты, чтобы различить эти даты.</p></div>
+<button class="node" id="step-10" style="--column:3" type="button" aria-expanded="false" aria-controls="body-10"><span class="number">10</span><span class="node-name"><span class="label">Дать короткий ответ</span><small>Второй вызов Qwen</small></span><span class="plus" aria-hidden="true"></span></button>
+<div class="drawer" id="body-10" role="region" aria-labelledby="step-10" hidden><p>Передаём читателю исходный вопрос и пять отобранных предложений в порядке их веса. Просим отвечать только по этим данным. Этот шаг одинаков в обеих версиях.</p><pre tabindex="0"><code>ответ = Qwen.ответить(
+    вопрос=вопрос,
+    доказательства=контекст,
+    инструкция=<span class="str">&quot;Используй только эти предложения. Дай короткий ответ.&quot;</span>
+)
+<span class="kw">return</span> ответ</code></pre><p class="trace"><b>Результат по сохранённым ответам</b> Исходная версия — «1991». Версия с нашей правкой — «1921». Эталон HotpotQA — «1921».</p></div></div>
+</section>
+<section class="conclusion"><h2>Что изменилось в результате</h2>
+<p>В примере было достаточно поменять статью, которой начисляется балл за упоминание медали. Теперь модель видит, что Грассо получил медаль Сандовера, и находит год первого вручения в статье об этой же медали. Ответ модели изменился с <b>1991</b> на <b>1921</b>.</p>
+<div class="outcomes"><article><h3>Оба подтверждения среди пяти предложений</h3><strong>268 → 333</strong><small>Из 400 вопросов. Прирост на двух отдельных выборках составил 16 и 16,5 процентного пункта.</small></article>
+<article><h3>Точный ответ модели</h3><strong>276 → 314</strong><small>Из тех же 400 вопросов. В первой группе стало на 18 точных ответов больше, во второй — на 20.</small></article></div>
+<p><b>Вклад этой правки</b> — проверка того, что упоминание ведёт к статье второго предложения. При одинаковых моделях, оценках текста и лимите в пять предложений такое согласование дало 65 дополнительных вопросов с обоими подтверждениями. Вариант с точными названиями при том же согласовании тоже дал 333 из 400. Отдельная польза частичных совпадений в этой проверке не обнаружена.</p>
+<p>При передаче всех предложений напрямую Qwen нашла обе опоры в 384 случаях из 400. На выбор предложений ей потребовалось в 9,47 раза больше токенов. Эти измерения относятся к HotpotQA с одним распознанным заголовком.</p>
+</section>
+<footer><a href="bridge-matching-report.html">Результаты по всем методам</a><a href="../docs/bridge-matching/attempt-1-cases.tsv">Оценки по каждому вопросу</a><a href="../scripts/hotpotqa_bridge_matching.py">Код поиска</a><a href="../docs/bridge-matching/protocol.md">Протокол</a></footer>
+</main>
+<script>
+const nodes = Array.from(document.querySelectorAll('.node'));
+function setOpen(button, open) {
+  button.setAttribute('aria-expanded', String(open));
+  document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+}
+for (const button of nodes) {
+  button.addEventListener('click', () => {
+    const opening = button.getAttribute('aria-expanded') === 'false';
+    for (const neighbor of button.closest('.row').querySelectorAll('.node')) setOpen(neighbor, false);
+    setOpen(button, opening);
+    // Expanding a lower block on a phone can collapse a taller block above it.
+    if (opening && button.getBoundingClientRect().top < 0) button.scrollIntoView({block:'start'});
+  });
+}
+document.getElementById('jump').addEventListener('click', () => {
+  const button = document.getElementById('step-7');
+  setOpen(button, true);
+  button.focus({preventScroll:true});
+  button.scrollIntoView({block:'start'});
+});
+</script></body></html>
