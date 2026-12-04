@@ -198,6 +198,15 @@
       <p><a href="../docs/benchmarks/h11-semantic-proof/results.md">Результаты и разбор ошибок</a> · <a href="../docs/benchmarks/h11-semantic-proof/comparison-review.tsv">Бланк независимой проверки</a></p>
     </section>
 
+    <section class="shell" id="role-evidence" aria-labelledby="role-title">
+      <div class="section-head"><div class="kicker">FactKG · проверка недостающего условия</div><h2 id="role-title">Помогает ли четвёртый факт о профессии?</h2>
+      <p>У Адама Холлоуэя в графе действительно нашлась должность члена парламента. В новой выборке из 12 истинных утверждений дополнительный поиск по роли не дал устойчивого выигрыша.</p></div>
+      <div class="audit-table-wrap" tabindex="0" role="region" aria-label="Зависимость оценки от порядка тех же фактов"><table class="audit-table"><caption>Сколько доказательств из 12 Qwen принял целиком</caption><thead><tr><th scope="col">Что получил оценщик</th><th scope="col">Исходный порядок</th><th scope="col">Обратный порядок</th></tr></thead>
+      <tbody><tr><th scope="row">Исходные три факта</th><td>10</td><td>7</td></tr><tr><th scope="row">Четвёртый факт по всему утверждению</th><td>9</td><td>8</td></tr><tr><th scope="row">Четвёртый факт по роли с приоритетом должности и профессии</th><td>8</td><td>9</td></tr></tbody></table></div>
+      <p>При точном повторе все 35 решений по разным непустым наборам сохранились. Перестановка рёбер изменила 9 решений. Чтобы независимо сравнить два основных метода на предыдущей серии, достаточно оценить 44 набора по 22 утверждениям с разными выдачами.</p>
+      <p><a href="../docs/benchmarks/h11-role-evidence/results.md">Данные и разбор</a> · <a href="../docs/benchmarks/h11-semantic-proof/local-vs-words-review.tsv">Бланк на 44 набора</a></p>
+    </section>
+
     <section class="shell">
       <div class="section-head"><div class="kicker">06 · Вывод</div><h2>Что результат доказывает — и чего пока не доказывает</h2></div>
       <div class="boundary"><article class="can"><h3>Можно утверждать</h3><p>На FactKG independent dev-500 и fixed test-500 H11 значимо улучшила B1. H10-fallback восстановил больше ответов, чем H8/H9 controls, при fallback rate ниже 40%.</p></article><article class="cannot"><h3>Пока нельзя утверждать</h3><p>Что H11 превосходит SimGRAG, переносится на другой benchmark или является универсальным методом для любого KG-RAG. Эти проверки ещё предстоят.</p></article></div>

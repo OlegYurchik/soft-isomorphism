@@ -180,6 +180,16 @@ def inputs():
     pool = {}
     links_by_id = {}
     for r in rows:
+        base = r["arms"]["base"]
+        sizes = {len(r["arms"][a]) for a in ARMS[1:]}
+        if (
+            digest(r["claim"]) != r["id"]
+            or len(sizes) != 1
+            or not sizes.issubset({len(base), len(base) + 1})
+            or any(r["arms"][a][: len(base)] != base for a in ARMS[1:])
+            or any(len(set(map(tuple, fs))) != len(fs) for fs in r["arms"].values())
+        ):
+            raise ValueError("Unpaired facts, budget or claim")
         refs = {}
         for a in ARMS:
             item = packet_item(r["claim"], r["arms"][a])

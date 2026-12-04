@@ -275,6 +275,13 @@ def score():
     report["local"]["targeted_review"] = {"claims": len(verification), "evidence_sets": len(needed)}
     write_review(OUT / "independent-review.tsv", [v for v in pool.values() if v["facts"]])
     write_review(OUT / "comparison-review.tsv", [pool[k] for k in needed])
+    primary_keys = {
+        r[a]
+        for r in verification
+        if r["local_context"] != r["words"]
+        for a in ("local_context", "words")
+    }
+    write_review(OUT / "local-vs-words-review.tsv", [pool[k] for k in primary_keys])
     (OUT / "summary.json").write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     print(json.dumps(report, indent=2))
 
