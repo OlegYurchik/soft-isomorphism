@@ -227,14 +227,64 @@ def score():
     print(json.dumps(report, indent=2))
 
 
+def order_check(run):
+    _, refs, pool = inputs()
+    jobs = {}
+    permuted = {}
+    for key, item in pool.items():
+        if not item["facts"]:
+            continue
+        jobs[key] = item
+        facts = item["facts"][::-1]
+        other = digest(json.dumps([item["claim"], facts], ensure_ascii=False))
+        permuted[key] = other
+        jobs[other] = dict(key=other, claim=item["claim"], facts=facts)
+    path = OUT / "order-check.jsonl"
+    if run:
+        with path.open("a") as stream:
+            grade(jobs, stream)
+
+    def votes(path, expected):
+        rows = read_jsonl(path)
+        out = {r["key"]: r["label"] == "S" for r in rows}
+        if (
+            len(out) != len(rows)
+            or out.keys() != expected.keys()
+            or any(r["version"] != digest(SYSTEM + MODEL) for r in rows)
+        ):
+            raise ValueError("Incomplete order check")
+        return out
+
+    original = votes(OUT / "qwen.jsonl", pool)
+    fresh = votes(path, jobs)
+    audit = dict(
+        unique_nonempty=len(permuted),
+        repeat_flips=sum(original[k] != fresh[k] for k in permuted),
+        order_flips=sum(fresh[k] != fresh[v] for k, v in permuted.items()),
+        arms={},
+    )
+    for a in ARMS:
+        issued = [r[a] for r in refs.values() if r[a] in permuted]
+        audit["arms"][a] = dict(
+            issued=len(issued),
+            original=sum(original[k] for k in issued),
+            repeat=sum(fresh[k] for k in issued),
+            reversed=sum(fresh[permuted[k]] for k in issued),
+        )
+    (OUT / "order-summary.json").write_text(json.dumps(audit, indent=2) + "\n")
+    print(json.dumps(audit, indent=2))
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("step", choices=("retrieve", "judge", "score"))
+    cli.add_argument("step", choices=("retrieve", "judge", "score", "order", "order-score"))
     step = cli.parse_args().step
     if step == "retrieve":
         retrieve()
     elif step == "judge":
         with (OUT / "qwen.jsonl").open("a") as stream:
             grade(inputs()[2], stream)
+    elif step in ("order", "order-score"):
+        order_check(step == "order")
     else:
         score()
