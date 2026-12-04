@@ -1,0 +1,126 @@
+{
+  "n": 300,
+  "valid_extractions": 296,
+  "extraction_finishes": {
+    "stop": 299,
+    "length": 1
+  },
+  "b1": {
+    "correct": 178,
+    "wrong": 14,
+    "unknown": 108,
+    "answered_accuracy": 0.9270833333333334,
+    "total_tokens": 302835
+  },
+  "h11_vs_b1": {
+    "wins": 27,
+    "losses": 0,
+    "p": 1.4901161193847656e-08
+  },
+  "binary_true_default": {
+    "b1_correct": 240,
+    "h11_correct": 245,
+    "wins": 16,
+    "losses": 11,
+    "p": 0.44206833839416504
+  },
+  "baseline_true_refutations": 16,
+  "baseline_false_refutations": 11,
+  "arms": {
+    "H11": {
+      "correct": 205,
+      "wrong": 25,
+      "unknown": 70,
+      "answered_accuracy": 0.8913043478260869,
+      "prevented": 0,
+      "lost": 0,
+      "refutations_retained": 16,
+      "random_expected_prevented": 0.0,
+      "random_p": 1.0,
+      "calls": 0,
+      "extra_input": 0,
+      "extra_output": 0,
+      "total_tokens": 317449,
+      "reasons": {},
+      "proposed_refutations": {},
+      "finish_reasons": {},
+      "passed": false
+    },
+    "veto_all": {
+      "correct": 189,
+      "wrong": 14,
+      "unknown": 97,
+      "answered_accuracy": 0.9310344827586207,
+      "prevented": 11,
+      "lost": 16,
+      "refutations_retained": 0,
+      "random_expected_prevented": 11.0,
+      "random_p": 1.0,
+      "calls": 0,
+      "extra_input": 0,
+      "extra_output": 0,
+      "total_tokens": 317449,
+      "reasons": {},
+      "proposed_refutations": {},
+      "finish_reasons": {},
+      "passed": false
+    },
+    "plain": {
+      "correct": 193,
+      "wrong": 15,
+      "unknown": 92,
+      "answered_accuracy": 0.9278846153846154,
+      "prevented": 10,
+      "lost": 12,
+      "refutations_retained": 4,
+      "random_expected_prevented": 8.962962962962964,
+      "random_p": 0.30209339774557165,
+      "calls": 27,
+      "extra_input": 6446,
+      "extra_output": 277,
+      "total_tokens": 324172,
+      "reasons": {
+        "plain_refutation": 5,
+        "model_abstained": 22
+      },
+      "proposed_refutations": {
+        "wrong": 1,
+        "correct": 4
+      },
+      "finish_reasons": {
+        "stop": 27
+      },
+      "passed": false
+    },
+    "grounded": {
+      "correct": 189,
+      "wrong": 14,
+      "unknown": 97,
+      "answered_accuracy": 0.9310344827586207,
+      "prevented": 11,
+      "lost": 16,
+      "refutations_retained": 0,
+      "random_expected_prevented": 11.0,
+      "random_p": 1.0,
+      "calls": 27,
+      "extra_input": 12710,
+      "extra_output": 696,
+      "total_tokens": 330855,
+      "reasons": {
+        "model_abstained": 23,
+        "missing_conflict_or_link": 4
+      },
+      "proposed_refutations": {
+        "correct": 4
+      },
+      "finish_reasons": {
+        "stop": 27
+      },
+      "passed": false
+    }
+  },
+  "structured_vs_plain": {
+    "only_plain_kept_wrong": 1,
+    "only_plain_kept_correct": 4
+  }
+}

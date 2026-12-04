@@ -2,18 +2,21 @@
 
 import argparse
 import json
+import pickle
 import re
 from collections import defaultdict
 
 from factkg_e1_pilot import read_jsonl, write_jsonl
 from factkg_e4_experiment import OnnxRelationEncoder, relation_text
 from factkg_h11_contradiction import (
+    FACTKG,
     FRESH,
     HOLDOUT,
     OUT,
     TYPE_PREDICATES,
     aliases,
     by_id,
+    digest,
     mentioned,
     predicate_key,
     right_tail,
@@ -67,7 +70,14 @@ def analyse(pool, match, similarity):
     graph = pool["graph"]
     labels = {n["id"]: n["label"] for n in graph["nodes"]}
     evidence_vertices = {t[key] for t in match["evidence"] for key in ("source", "target")}
-    trace = {"name_rival": False, "typed_rival": False, "linked_rival": False, "witnesses": []}
+    trace = {
+        "name_rival": False,
+        "typed_rival": False,
+        "named_neighbour": False,
+        "linked_rival": False,
+        "best_neighbour": None,
+        "witnesses": [],
+    }
     for node, label in labels.items():
         old = match["mapping"].get(node)
         if (
@@ -104,6 +114,13 @@ def analyse(pool, match, similarity):
                     if forward != outgoing or name not in aliases(target):
                         continue
                     cosine = similarity(relation_text(relation), relation_text(t["relation"]))
+                    if candidate != old:
+                        trace["named_neighbour"] = True
+                        best = trace["best_neighbour"]
+                        if best is None or cosine > best["cosine"]:
+                            trace["best_neighbour"] = dict(
+                                candidate=candidate, query_relation=relation, fact=t, cosine=cosine
+                            )
                     if cosine >= 0.60 and (
                         candidate not in witnesses or cosine > witnesses[candidate]["cosine"]
                     ):
@@ -168,7 +185,7 @@ def score(split):
         lost=lost,
         stages={
             k: sum(r[k] for r in trace.values())
-            for k in ("name_rival", "typed_rival", "linked_rival")
+            for k in ("name_rival", "typed_rival", "named_neighbour", "linked_rival")
         },
         veto_count=len(removed),
         extra_generative_tokens=0,
@@ -184,9 +201,55 @@ def score(split):
     (OUT / f"{split}-rival-summary.json").write_text(json.dumps(summary, indent=2) + "\n")
 
 
+def entity_coverage(split):
+    """Post-hoc evaluation only. Gold entity IDs never enter retrieval or model prompts."""
+    run = HOLDOUT if split == "holdout" else FRESH
+    with (FACTKG / "factkg_test.pickle").open("rb") as stream:
+        annotations = {digest(q): set(v["Entity_set"]) for q, v in pickle.load(stream).items()}
+    rows = read_jsonl(OUT / f"{split}-cases.jsonl")
+    cases = {r["id"]: r for r in rows if "facts" in r}
+    records = []
+    with (run / "pools/candidate-pools.jsonl").open() as stream:
+        for line in stream:
+            pool = json.loads(line)
+            i = pool["id"]
+            if i not in cases:
+                continue
+            r = cases[i]
+            gold_entities = annotations[i]
+            stages = {}
+            for name, facts in (
+                ("pool", pool["pool_triples"]),
+                ("original", r["facts"][: r["original_facts"]]),
+                ("panel", r["facts"]),
+            ):
+                found = {t[key] for t in facts for key in ("source", "target")}
+                stages[name] = sorted(gold_entities & found)
+            records.append(dict(id=i, gold=r["gold"], entities=sorted(gold_entities), **stages))
+    if {r["id"] for r in records} != cases.keys() or len(records) != len(cases):
+        raise ValueError("Incomplete coverage audit")
+    write_jsonl(OUT / f"{split}-entity-coverage.jsonl", records)
+    if split == "holdout":
+        # A shared set of annotated entities can indicate a paraphrase or another fact about them.
+        with (FACTKG / "factkg_dev.pickle").open("rb") as stream:
+            annotations.update(
+                {digest(q): set(v["Entity_set"]) for q, v in pickle.load(stream).items()}
+            )
+        old = read_jsonl(OUT.parent / "h11-cost-gate/cases.jsonl")
+        previous = {frozenset(annotations[r["id"]]) for r in old}
+        development = {frozenset(annotations[r["id"]]) for r in old if r["split"] == "external"}
+        groups = [frozenset(annotations[r["id"]]) for r in rows]
+        overlap = dict(
+            distinct_entity_sets=len(set(groups)),
+            claims_with_prior_entity_set=sum(g in previous for g in groups),
+            claims_with_development_100_entity_set=sum(g in development for g in groups),
+        )
+        (OUT / "holdout-entity-overlap.json").write_text(json.dumps(overlap, indent=2) + "\n")
+
+
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("step", choices=("find", "score"))
+    cli.add_argument("step", choices=("find", "score", "entity-coverage"))
     cli.add_argument("--split", choices=("holdout", "development"), default="holdout")
     args = cli.parse_args()
-    {"find": find, "score": score}[args.step](args.split)
+    {"find": find, "score": score, "entity-coverage": entity_coverage}[args.step](args.split)

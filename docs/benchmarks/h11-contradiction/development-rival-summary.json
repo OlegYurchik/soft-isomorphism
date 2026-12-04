@@ -1,0 +1,20 @@
+{
+  "correct": 66,
+  "wrong": 11,
+  "unknown": 23,
+  "answered_accuracy": 0.8571428571428571,
+  "n": 100,
+  "eligible": 9,
+  "prevented": 0,
+  "lost": 0,
+  "stages": {
+    "name_rival": 8,
+    "typed_rival": 2,
+    "named_neighbour": 2,
+    "linked_rival": 0
+  },
+  "veto_count": 0,
+  "extra_generative_tokens": 0,
+  "random_p": 1.0,
+  "passed": false
+}

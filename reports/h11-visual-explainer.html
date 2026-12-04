@@ -17,6 +17,10 @@
     @media(max-width:900px){.hero-grid,.demo,.results{grid-template-columns:1fr}.hero{min-height:auto}.pipeline{grid-template-columns:1fr}.pipe-node{min-height:190px;border-right:0;border-bottom:1px solid var(--line)}.flow-line,.flow-dot{display:none}.contrast{grid-template-columns:1fr}.plus{height:55px}.section-head{grid-template-columns:1fr}.section-head p{grid-column:1}.economy{grid-template-columns:1fr}.boundary{grid-template-columns:1fr}}
     @media(max-width:560px){.shell{width:min(100% - 20px,1180px)}section{padding:56px 0}.hero{padding-top:48px}h1{font-size:3.4rem}.score-pair{grid-template-columns:1fr}.footer{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+    .audit-table-wrap{max-width:100%;overflow-x:auto;margin:20px 0}
+    .audit-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:var(--card)}
+    .audit-table th,.audit-table td{padding:.75rem 1rem;text-align:right;border-bottom:1px solid var(--line)}
+    .audit-table th:first-child{text-align:left}.audit-table thead th{color:var(--teal);font-size:.9rem}.audit-table caption{text-align:left;font-weight:700;margin-bottom:.6rem}
     @media print{body{background:#fff}.hero{min-height:auto}.stage,.method,.score-panel,.ablation-panel{box-shadow:none}.play,.scroll-cue{display:none}section{break-inside:avoid}}
   </style>
 </head>
@@ -95,7 +99,32 @@
     <section class="shell" id="external-factkg">
       <div class="section-head"><h2>Проверка на 93 новых утверждениях FactKG</h2><p>Исходный алгоритм правильно проверил 53 утверждения, H11 — 61. Доплата за повторную проверку составила 4 392 токена (+4,68%). Число ошибок выросло с 6 до 11. Все пять новых ошибок были ложными опровержениями.</p></div>
       <p>Если в обоих методах вместо «неизвестно» подставить ответ «истина», выбранный на разработческой выборке, получится 73 правильных ответа у B1 и 72 у H11. Преимущество H11 относится к случаям, когда система может воздержаться от ответа.</p>
-      <p>Порог стоимости графа не предотвратил ни одной ошибки. Жёсткая фиксация точного названия на выборке разработки лишила метод 12 верных решений в сумме. А в одном из новых примеров модель опровергла факт о песне <i>Mermaid</i> с помощью сведений о самолёте CZAW Mermaid. Следующая гипотеза — проверять тип объекта и указанное в утверждении отношение перед отрицательным ответом. <a href="../docs/h11-followup-protocol.md">Протокол, расходы и сравнение с опубликованными ответами GPT-4o</a>.</p>
+      <p>Порог стоимости графа не предотвратил ни одной ошибки. Жёсткая фиксация точного названия на выборке разработки лишила метод 12 верных решений в сумме. А в одном из новых примеров модель опровергла факт о песне <i>Mermaid</i> с помощью сведений о самолёте CZAW Mermaid. Этот случай стал основанием для отдельного опыта на 300 новых утверждениях. <a href="#contradiction-300">Результаты проверки объекта и связи</a>. <a href="../docs/h11-followup-protocol.md">Протокол, расходы и сравнение с опубликованными ответами GPT-4o</a>.</p>
+    </section>
+
+    <section class="shell" id="contradiction-300" aria-labelledby="audit-title">
+      <div class="section-head"><div class="kicker">FactKG · 300 утверждений</div><h2 id="audit-title">Когда H11 говорит «ложь», помогает ли ещё одна проверка?</h2>
+      <p>На 108 отказах исходного поиска H11 нашёл 27 правильных ответов и дал 11 ошибочных. Все новые ошибки возникли при опровержении истинного утверждения. Мы проверили, можно ли распознать такие случаи по фактам о том же объекте.</p></div>
+      <div class="audit-table-wrap" tabindex="0" role="region" aria-label="Сравнение методов на всех 300 утверждениях">
+        <table class="audit-table">
+          <caption>Результаты на одних и тех же утверждениях. Отказ получает ноль в общей точности.</caption>
+          <thead><tr><th scope="col">Метод</th><th scope="col">Верно</th><th scope="col">Ошибок</th><th scope="col">Отказов</th><th scope="col">Токены всего</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Поиск по словам (B1)</th><td>178</td><td>14</td><td>108</td><td>302 835</td></tr>
+            <tr><th scope="row">Повторный поиск по графу (H11)</th><td>205</td><td>25</td><td>70</td><td>317 449</td></tr>
+            <tr><th scope="row">H11 + обычное повторное чтение</th><td>193</td><td>15</td><td>92</td><td>324 172</td></tr>
+            <tr><th scope="row">H11 + проверка объекта и связи</th><td>189</td><td>14</td><td>97</td><td>330 855</td></tr>
+            <tr><th scope="row">H11 + поиск одноимённого объекта</th><td>205</td><td>25</td><td>70</td><td>317 449</td></tr>
+            <tr><th scope="row">H11 + отмена всех повторных опровержений</th><td>189</td><td>14</td><td>97</td><td>317 449</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><b>Что дала проверка.</b> Когда потребовалось указать объект, связь и спорное свойство, были сняты все 11 ошибочных опровержений и все 16 правильных. Это тот же результат, что у отмены всех опровержений, за дополнительные 13 406 токенов. Обычное повторное чтение сняло 10 ошибок и сохранило 4 правильных опровержения. Для успеха требовалось сохранить хотя бы 13.</p>
+      <div class="boundary">
+        <article class="can"><h3>Почему стоит сохранить H11</h3><p>Если можно отвечать «неизвестно», H11 дал на 27 правильных ответов больше B1 (+9,0 процентного пункта) за 14 614 дополнительных токенов (+4,83%). Если требуется бинарный ответ и оставшиеся отказы заполняются словом «истина», результат 245 против 240. Это различие статистически не подтверждено.</p></article>
+        <article class="cannot"><h3>Где теряются сведения</h3><p>В 10 из 11 ошибочных опровержений исходные кандидаты содержали хотя бы одну сущность или значение из разметки. До модели такие сведения дошли лишь в 4 случаях. Например, для утверждения об астронавте поиск выбрал факты о насекомом <i>Astronauta</i>. В исходном пуле были место рождения и дата выхода в отставку из утверждения.</p></article>
+      </div>
+      <p>Следующий вопрос — можно ли находить безымянный объект по нескольким связанным признакам ещё до передачи фактов модели. Эффект такого изменения пока не измерен. <a href="../docs/benchmarks/h11-contradiction/results.md">Данные, критерии, сравнение и разбор ошибок</a> · <a href="../docs/benchmarks/h11-contradiction/protocol.md">Протокол и воспроизведение</a>.</p>
     </section>
 
     <section class="shell">
@@ -104,7 +133,7 @@
     </section>
   </main>
 
-  <footer class="footer shell"><span>Soft graph matching research · H11 visual explainer · 18.11.2026</span><div class="links"><a href="nir-progress-report.html">Полный отчёт</a><a href="../docs/unknown-fallback-experiment.md">Протокол H11</a><a href="../scripts/factkg_h11_unknown_fallback.py">Код reader</a></div></footer>
+  <footer class="footer shell"><span>Soft graph matching research · H11 visual explainer · 04.12.2026</span><div class="links"><a href="nir-progress-report.html">Полный отчёт</a><a href="../docs/unknown-fallback-experiment.md">Протокол H11</a><a href="../scripts/factkg_h11_unknown_fallback.py">Код reader</a></div></footer>
 
   <script>
     const datasets={dev:{b1:'59,0%',h11:'66,8%',delta:'+7,8 п.п.',pair:'39 H11-only correct · 0 B1-only · p=3,64e−12',u1:164,u2:112,h8:11,h9:16,h10:39},test:{b1:'58,6%',h11:'65,0%',delta:'+6,4 п.п.',pair:'32 H11-only correct · 0 B1-only · p=4,66e−10',u1:153,u2:106,h8:5,h9:9,h10:32}};

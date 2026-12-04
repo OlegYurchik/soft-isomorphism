@@ -21,3 +21,34 @@
 После просмотра результатов на прежней внешней сотне, до оценки нового среза, добавили вторую реализацию той же идеи. Строгий проверяющий снял все девять отрицательных ответов на сотне, включая четыре правильных. Проверяем обратное правило: сохранять исходный ответ, пока в пуле фактов не найден конкретный конкурирующий объект. Это дополнительный опыт, первичный критерий не меняется.
 
 Для каждой извлечённой из утверждения именованной вершины берём её выбранный H11 образ и кандидатов из доступного пула до 2 000 троек. Нужен другой единственный кандидат, у которого (1) полное имя или имя до скобок буквально совпадает с названием в утверждении, (2) тип из уточнения в скобках либо явного типового ребра встречается не далее шести слов от имени в утверждении, (3) соседняя вершина утверждения названа в тексте и существует прямая связь кандидата с одноимённым объектом. Направление связи согласуется с графом утверждения, предикаты сравниваются замороженным MiniLM из H11 при косинусном сходстве не меньше 0,60. Если сам выбранный H11 объект тоже имеет такую опору, два объяснения остаются неоднозначными и вмешательства нет. Для этого опыта фиксируем словарь названий типов из распространённых категорий FactKG в исходном коде. У этого правила ограничено покрытие типов и способов именования. В полном отчёте отдельно приводим число случаев с альтернативным именем, с подтверждённым типом и с подходящей связью. Дополнительных генеративных запросов здесь нет. Критерии успеха по ошибкам и правильным опровержениям те же, что для первичного опыта.
+
+## Воспроизведение
+
+Для пересчёта по сохранённым прогнозам из корня репозитория запустите следующие команды. В файле `*-cases.jsonl` каждая строка содержит результаты B1 и H11, эталон, стоимость и, для проверяемых опровержений, исходный текст с фактами. В `*-reader.jsonl` сохранены ответы модели и расход токенов. Команда `score` проверяет соответствие ответов запросам по их контрольным суммам. Оба расчёта работают без вызовов модели.
+
+```sh
+export PYTHONPATH=src:scripts
+for split in development holdout; do
+  python scripts/factkg_h11_contradiction.py score --split "$split"
+  python scripts/factkg_h11_rival.py score --split "$split"
+done
+```
+
+Полный запуск требует [данных и индекса FactKG](../../h11-followup-protocol.md#воспроизведение), локального кодировщика отношений и доступа к модели ИТМО. Команда `prepare` заново вычисляет список по официальным разбиениям и сверяет его с сохранённым списком 300 утверждений. При повторном запросе к сервису ответы модели могут различаться. Для полностью нового прогона используйте отдельную копию репозитория и перенесите её сохранённые файлы holdout-*.jsonl и holdout-*.json в архив. Скрипт проверяет контрольные суммы и не объединяет ответы на разные запросы.
+
+```sh
+export PYTHONPATH=src:scripts
+run_dir=data/evaluation/h11-contradiction-300
+uv run --extra e4 python scripts/factkg_h11_contradiction.py prepare
+uv run --extra e4 python scripts/factkg_e1_pilot.py extract --data-dir "$run_dir/input" --work-dir "$run_dir/extract" --split test --limit 300 --server-url https://api.duckduck.cloud --model iairlab/qwen3.8-27b --kilo-auth-provider itmo_lab --json-mode object --extract-views 1 --open-relations --extract-max-tokens 512 --workers 6
+uv run --extra e4 python scripts/factkg_prepare_candidate_pools.py --extract-file "$run_dir/extract/extract.jsonl" --out-dir "$run_dir/pools"
+uv run --extra e4 python scripts/factkg_h11_unknown_fallback.py --phase b1 --candidate-file "$run_dir/pools/candidate-pools.jsonl" --split test --out-dir "$run_dir/reader"
+uv run --extra e4 python scripts/factkg_h10_component_ablation.py --variants full --candidate-file "$run_dir/pools/candidate-pools.jsonl" --b1-predictions "$run_dir/reader/b1-predictions.jsonl" --out-dir "$run_dir/match"
+uv run --extra e4 python scripts/factkg_h10_ablation_reader.py --retrieval-dir "$run_dir/match" --b1-predictions "$run_dir/reader/b1-predictions.jsonl" --out-dir "$run_dir/reader" --variants full --split test
+uv run --extra e4 python scripts/factkg_h11_contradiction.py pack
+uv run --extra e4 python scripts/factkg_h11_contradiction.py fetch
+uv run --extra e4 python scripts/factkg_h11_contradiction.py score
+uv run --extra e4 python scripts/factkg_h11_rival.py find
+uv run --extra e4 python scripts/factkg_h11_rival.py score
+uv run --extra e4 python scripts/factkg_h11_rival.py entity-coverage
+```

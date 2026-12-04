@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 from factkg_e1_pilot import api_key_for, call_model, digest, read_jsonl, write_jsonl
-from factkg_h11_cost_gate import DATA, FRESH, MODEL, by_id, collect, tally
+from factkg_h11_cost_gate import DATA, FRESH, MODEL, by_id, collect, paired, tally
 
 OUT = Path("docs/benchmarks/h11-contradiction")
 HOLDOUT = DATA / "h11-contradiction-300"
@@ -165,8 +165,15 @@ def prepare():
     ids = json.loads(MANIFEST.read_text())
     with (FACTKG / "factkg_test.pickle").open("rb") as stream:
         texts = {digest(q): q for q in pickle.load(stream)}
-    if len(set(ids)) != 300 or len(ids) != 300:
-        raise ValueError("Invalid 300-claim manifest")
+    excluded = {r["id"] for r in read_jsonl(Path("docs/benchmarks/h11-cost-gate/cases.jsonl"))}
+    for split in ("train", "dev"):
+        with (FACTKG / f"factkg_{split}.pickle").open("rb") as stream:
+            excluded.update(digest(q) for q in pickle.load(stream))
+    expected = sorted(
+        texts.keys() - excluded, key=lambda i: digest("h11-contradiction-v1\n" + texts[i])
+    )
+    if len(ids) != 300 or ids != expected[:300]:
+        raise ValueError("Manifest does not reproduce the frozen disjoint sample")
     (HOLDOUT / "input").mkdir(parents=True, exist_ok=True)
     (HOLDOUT / "extract").mkdir(exist_ok=True)
     (HOLDOUT / "input/factkg_test.pickle").write_bytes(pickle.dumps({texts[i]: {} for i in ids}))
@@ -182,12 +189,17 @@ def pack(split):
         if ids != set(json.loads(MANIFEST.read_text())) or ids & old:
             raise ValueError("Unpaired or reused evaluation claims")
     match = by_id(run / "match/full.jsonl")
+    graphs = by_id(run / "extract/extract.jsonl")
     required = {r["id"] for r in cases if r["b1"] == "UNKNOWN" and r["fallback"] == "FALSE"}
     with (run / "pools/candidate-pools.jsonl").open() as stream:
         pools = {p["id"]: p for p in map(json.loads, stream) if p["id"] in required}
     for r in cases:
+        extraction = graphs[r["id"]]
+        r["valid_extraction"] = bool(extraction["valid_views"])
+        r["extraction_finish"] = extraction["usage"][0]["tokens"].get("finish_reason", "unknown")
         r["h11"] = r["fallback"] if r["b1"] == "UNKNOWN" else r["b1"]
-        r["h11_tokens"] = r.pop("base_tokens") + r.pop("extra_tokens")
+        r["b1_tokens"] = r.pop("base_tokens")
+        r["h11_tokens"] = r["b1_tokens"] + r.pop("extra_tokens")
         del r["cost"], r["fallback"]
         if r["id"] in required:
             p = pools[r["id"]]
@@ -249,6 +261,9 @@ def fetch(split):
     path = OUT / f"{split}-reader.jsonl"
     cached = audit_cache(path)
     tasks = [(r, arm) for r in rows if "facts" in r for arm in FAMILY]
+    prompts = {(r["id"], a): fingerprint(a, r) for r, a in tasks}
+    if any(record["prompt_sha"] != prompts.get(key) for key, record in cached.items()):
+        raise ValueError("A previous response belongs to a different prompt or evidence panel")
     missing = [(r, a) for r, a in tasks if (r["id"], a) not in cached]
     if missing:
         key = api_key_for(argparse.Namespace(kilo_auth_provider="itmo_lab"))
@@ -277,9 +292,14 @@ def right_tail(n, errors, vetoes, prevented):
 
 
 def score(split):
-    rows = read_jsonl(OUT / f"{split}-cases.jsonl")
+    cases = by_id(OUT / f"{split}-cases.jsonl")
+    if split == "holdout" and cases.keys() != set(json.loads(MANIFEST.read_text())):
+        raise ValueError("Holdout differs from the frozen manifest")
+    rows = list(cases.values())
     cache = audit_cache(OUT / f"{split}-reader.jsonl")
-    pending = {r["id"] for r in rows if "facts" in r}
+    pending = {r["id"] for r in rows if r["b1"] == "UNKNOWN" and r["h11"] == "FALSE"}
+    if pending != {r["id"] for r in rows if "facts" in r}:
+        raise ValueError("Verifier panels differ from the eligible H11 refutations")
     if cache.keys() != {(i, a) for i in pending for a in FAMILY}:
         raise ValueError("Incomplete paired verification")
     gold = [r["gold"] for r in rows]
@@ -292,6 +312,8 @@ def score(split):
         predictions = []
         kept = {}
         reasons = Counter()
+        proposed_refutations = Counter()
+        finishes = Counter()
         ins = outs = 0
         for r in rows:
             v = r["h11"]
@@ -302,6 +324,7 @@ def score(split):
                     if record["prompt_sha"] != fingerprint(arm, r):
                         raise ValueError("Prompt changed, old result cannot be reused")
                     usage = record["usage"]
+                    finishes[usage.get("finish_reason", "unknown")] += 1
                     ins += usage["prompt_tokens"]
                     outs += usage["completion_tokens"]
                     if usage["total_tokens"] != usage["prompt_tokens"] + usage["completion_tokens"]:
@@ -310,6 +333,8 @@ def score(split):
                         reply = json.loads(record["raw"])
                     except ValueError:
                         reply = None
+                    if isinstance(reply, dict) and reply.get("decision") == "REFUTE":
+                        proposed_refutations["correct" if r["gold"] == "FALSE" else "wrong"] += 1
                     keep, why = checked_reply(arm, reply, r["claim"], r["facts"])
                     reasons[why] += 1
                 kept[r["id"]] = keep
@@ -333,6 +358,8 @@ def score(split):
             extra_output=outs,
             total_tokens=baseline + ins + outs,
             reasons=dict(reasons),
+            proposed_refutations=dict(proposed_refutations),
+            finish_reasons=dict(finishes),
             passed=bool(
                 errors
                 and valid
@@ -348,8 +375,21 @@ def score(split):
         if i in pending and accepted["plain"][i] != accepted["grounded"][i]:
             which = "only_plain_kept" if accepted["plain"][i] else "only_grounded_kept"
             disagreements[which + "_" + ("correct" if r["gold"] == "FALSE" else "wrong")] += 1
+    b1 = [r["b1"] for r in rows]
+    h11 = [r["h11"] for r in rows]
+    # TRUE was chosen on the earlier development split, before this experiment.
+    binary_b1, binary_h11 = ([v if v != "UNKNOWN" else "TRUE" for v in arm] for arm in (b1, h11))
     summary = dict(
         n=len(rows),
+        valid_extractions=sum(r["valid_extraction"] for r in rows),
+        extraction_finishes=dict(Counter(r["extraction_finish"] for r in rows)),
+        b1=dict(**tally(b1, gold), total_tokens=sum(r["b1_tokens"] for r in rows)),
+        h11_vs_b1=paired(h11, b1, gold),
+        binary_true_default=dict(
+            b1_correct=tally(binary_b1, gold)["correct"],
+            h11_correct=tally(binary_h11, gold)["correct"],
+            **paired(binary_h11, binary_b1, gold),
+        ),
         baseline_true_refutations=valid,
         baseline_false_refutations=errors,
         arms=stats,
