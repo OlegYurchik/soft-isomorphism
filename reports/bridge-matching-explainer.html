@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Одна награда для двух фактов · Как работает согласование</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#172e32;--muted:#4e6467;--line:#c8d1c9;--teal:#086956;--mint:#d6efe2;--rust:#893b25;--rose:#fae3d6;--serif:"PT Serif",Georgia,serif;--sans:Inter,"Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 var(--sans)}
+main,.top{width:min(1120px,calc(100% - 48px));margin:auto}a{color:var(--teal);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid #aa570e;outline-offset:3px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-bottom:1px solid var(--ink);gap:20px;font-size:.86rem}
+.top b{letter-spacing:.025em}.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+header{padding:clamp(30px,5vw,66px) 0 28px}h1,h2,h3,p,figure{margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.043em}
+h1{font-size:clamp(42px,6.6vw,86px);max-width:1000px}header p{max-width:850px;margin-top:18px;font-size:clamp(18px,2.1vw,24px);line-height:1.4}
+h2{font-size:clamp(31px,4vw,47px);margin-bottom:18px}
+h3{font-size:1.22rem;line-height:1.25}section{margin:36px 0 55px}
+.lab{margin-top:0;background:#fffdf8;border:1px solid #b3c2b9;border-radius:12px;box-shadow:0 6px 20px #17382c08;overflow:hidden}
+.lab-head,.play{padding:clamp(17px,3.3vw,37px)}.lab-head{background:#193e41;color:#fff;padding-bottom:24px}
+.lab-head p{font-size:.84rem;color:#cbe1da;margin-bottom:8px}.lab-head h2{font-size:clamp(26px,3.2vw,40px);margin:0;max-width:920px;line-height:1.15}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;font-size:.89rem;font-weight:650;margin-bottom:7px}
+.switch{display:inline-flex;flex-wrap:wrap;gap:3px;border:1px solid var(--line);border-radius:8px;padding:3px;background:#edf0e9}
+.switch label{display:block;position:relative;cursor:pointer}.switch input{position:absolute;width:1px;height:1px;opacity:0}
+.switch span{display:block;padding:8px 14px;border-radius:5px;font-size:.95rem;font-weight:600;color:#394b4b}
+.switch input:checked+span{background:#224747;color:white}.switch input:focus-visible+span{outline:3px solid #c06b09;outline-offset:2px}
+.diagram{display:grid;grid-template-columns:1fr minmax(110px,.51fr) 1fr;align-items:center;margin:25px 0 20px;gap:0}
+.node{background:#f2f4ee;padding:18px 20px;border:1px solid #c3cdc5;border-radius:9px;min-height:145px;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.node small,.edge small,.answer small{font-weight:650;line-height:1.3}.node small{font-size:.79rem;color:var(--muted)}
+.node strong{font:500 clamp(23px,2.5vw,34px)/1.07 var(--serif);letter-spacing:-.025em}.node p{font-size:.96rem}
+.edge{text-align:center;position:relative;color:var(--rust);padding:0 8px;align-self:center}
+.edge i{height:3px;display:block;margin:10px 0 0;background:repeating-linear-gradient(90deg,currentColor 0 7px,transparent 7px 12px);position:relative}.edge i:after{content:"";position:absolute;right:0;top:-5px;border-right:3px solid;border-top:3px solid;width:10px;height:10px;transform:rotate(45deg)}.edge small{font-size:.80rem}
+.target{background:var(--rose);border-color:#d8aa94}.answer{padding:15px 19px;border-left:4px solid var(--rust);background:#f6eee5;display:grid;align-items:start;grid-template-columns:minmax(95px,.55fr) 2fr;gap:16px}
+.answer small{display:block;color:var(--muted);font-size:.79rem}.answer strong{font:500 40px/1.1 var(--serif)}.answer p{font-size:1rem}
+.on{display:none}.lab:has(#joint:checked) .off{display:none}.lab:has(#joint:checked) .on{display:revert}
+.lab:has(#joint:checked) .edge{color:var(--teal)}.lab:has(#joint:checked) .edge i{background:currentColor}
+.lab:has(#joint:checked) .target{background:var(--mint);border-color:#83b29c}.lab:has(#joint:checked) .answer{border-color:var(--teal);background:#e8f4eb}
+details{border-top:1px solid var(--line);padding:12px 0 0;margin-top:18px}
+summary{cursor:pointer;font-weight:650;color:var(--teal);width:fit-content}details p{margin:12px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}.pair article{border-top:2px solid #9faea6;padding-top:13px}.pair article:last-child{border-color:var(--teal)}
+.pair p,.reading p{margin-top:7px}.reading{max-width:84ch}.reading p+p{margin-top:12px}
+.scroll{overflow-x:auto;margin:15px 0}.scroll table{width:100%;border-collapse:collapse;font-size:.97rem}
+th,td{text-align:right;font-variant-numeric:tabular-nums;padding:11px 9px;border-bottom:1px solid var(--line)}
+thead th{font-weight:600;color:var(--muted);font-size:.89rem}th:first-child,td:first-child{text-align:left}
+tbody th{font-weight:500}.results tr.emph{font-weight:700;background:#e5f0e5}.results tr.emph th{font-weight:700}
+.notes{color:var(--muted);font-size:.93rem;margin-top:12px}.outcome{font-size:1.15rem;margin:14px 0}
+footer{padding:23px 0 40px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 24px;font-size:.92rem}
+@media(max-width:700px){main,.top{width:calc(100% - 28px)}section{margin:30px 0 40px}.pair{grid-template-columns:1fr;gap:18px}.diagram{grid-template-columns:1fr;margin:18px 0}.node{min-height:0;padding:15px}.edge{min-height:48px;display:flex;align-items:center;gap:10px;text-align:left;padding-left:28px}.edge i{margin:0;width:2px;height:36px;order:-1;background:repeating-linear-gradient(0deg,currentColor 0 7px,transparent 7px 12px)}.edge i:after{right:-4px;top:auto;bottom:1px;width:7px;height:7px;border-width:2px;transform:rotate(135deg)}.answer{grid-template-columns:1fr;gap:4px}.switch span{padding:8px 10px}.scroll table{font-size:.87rem}th,td{padding:9px 5px}}
+@media print{body{background:#fff;font-size:11pt}main,.top{width:100%}section{margin:20px 0}.lab{break-inside:avoid}.notes{color:#333}footer{display:none}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Навигация по материалам"><b>НИР · Поиск по графам</b><a href="bridge-matching-report.html">Полный отчёт ↗</a></nav>
+<main>
+<header>
+<h1>Одна награда для двух фактов</h1>
+<p>Мы изменили, как поисковый алгоритм оценивает пару предложений. Если первое называет награду, дополнительные баллы должна получить статья именно об этой награде. Ниже можно переключить правило и увидеть, как у модели меняется ответ.</p>
+</header>
+
+<section class="lab" aria-labelledby="question">
+<div class="lab-head"><p>Вопрос из HotpotQA · перевод</p><h2 id="question">С какого года вручают награду, которую Мик Грассо получил в 1990 году?</h2></div>
+<div class="play">
+<fieldset><legend>Как выбрать второе предложение?</legend>
+<div class="switch">
+<label><input id="free" type="radio" name="rule" checked><span>Свободный выбор</span></label>
+<label><input id="joint" type="radio" name="rule"><span>Согласовать награду</span></label>
+</div></fieldset>
+
+<div class="diagram" aria-label="Пара предложений, выбранная алгоритмом">
+<div class="node"><small>Биография · Mick Grasso</small><strong>Медаль Сандовера</strong><p>В 1990 году Грассо получил медаль Сандовера. Так в биографии появляется название для следующего шага.</p></div>
+<div class="edge"><small class="off">Другая награда</small><small class="on">Та же награда</small><i aria-hidden="true"></i></div>
+<div class="node target"><small>Выбранная статья</small><strong class="off">Футболист года в Азербайджане</strong><strong class="on">Медаль Сандовера</strong><p class="off">Награду вручают с 1991 года. Формулировка хорошо подходит к вопросу «с какого года?».</p><p class="on">Медаль ежегодно вручают с 1921 года. Здесь год относится к награде, названной в биографии.</p></div>
+</div>
+<div class="answer" aria-live="polite">
+<div><small>Ответ Qwen</small><strong class="off">1991</strong><strong class="on">1921</strong></div>
+<p class="off">Год взят из статьи о другой премии. В пяти предложениях, переданных модели, отсутствовало подтверждение из статьи о медали Сандовера. Эталонный ответ — <b>1921</b>.</p>
+<p class="on">В пятёрку вошли биография спортсмена и история медали. Там осталось и предложение о другой премии, но у модели теперь были оба факта для ответа <b>1921</b>.</p>
+</div>
+
+<details><summary>Посмотреть, почему победила эта пара</summary>
+<p>Для двух показанных кандидатов первое предложение одно и то же. Во второй статье о футболисте года слова вопроса совпадают лучше, поэтому у этой пары выше исходный балл. Меняется только добавка за упоминание.</p>
+<div class="scroll"><table><caption>Баллы из сохранённого прогона, округлены до сотых</caption><thead><tr><th scope="col">Вторая статья</th><th scope="col">Исходный балл пары</th><th scope="col">При свободном выборе</th><th scope="col">При согласовании</th></tr></thead><tbody>
+<tr><th scope="row">Футболист года в Азербайджане</th><td>1,40</td><td><b>1,40 + 1 = 2,40</b></td><td>1,40 + 0 = 1,40</td></tr>
+<tr><th scope="row">Медаль Сандовера</th><td>1,31</td><td>1,31 + 1 = 2,31</td><td><b>1,31 + 1 = 2,31</b></td></tr>
+</tbody></table></div>
+<p>В исходном варианте обе пары получают единицу за одно упоминание медали в биографии. После изменения добавка сохраняется только у статьи о медали. Пара с другой премией всё ещё участвует в поиске и может выиграть при достаточно высокой релевантности.</p>
+<p class="notes">HotpotQA ID <code>5ab63a1a5542995eadeeff80</code>. Тексты на схеме пересказаны по-русски. Выбранные статьи, порядок пяти предложений и ответы обеих версий сохранены в <a href="../docs/bridge-matching/attempt-1-cases.tsv">таблице по вопросам</a>.</p>
+</details>
+</div></section>
+
+<section><h2>Что именно мы добавили</h2>
+<div class="pair">
+<article><h3>Как работал контроль</h3><p>Алгоритм перебирает пары предложений. Первое находится в явно названной статье, второе — в одной из остальных. Для прямой связи он берёт лучшее упоминание <b>любого</b> другого заголовка в первом предложении. Поэтому один удачный переход может поднять балл сразу у нескольких разных пар.</p></article>
+<article><h3>Как работает наш вариант</h3><p>Теперь добавка зависит от <b>заголовка статьи второго предложения</b>. На языке графов это общая промежуточная вершина. В примере такой вершиной служит медаль: Грассо получил медаль → эту медаль вручают с 1921 года.</p></article>
+</div>
+<details><summary>В каком месте алгоритма меняется формула?</summary>
+<div class="reading"><p>Пусть первое предложение взято из статьи A, а второе — из статьи B. В исходном варианте прямой вес равен наибольшему весу упоминания любой статьи-кандидата в первом предложении. В новом варианте берём вес упоминания именно B в первом предложении. Обе версии также проверяют обратную связь — упоминание A во втором предложении — и используют большее из двух направлений.</p>
+<p>Вес равен 1 при точном упоминании названия. Для составного названия частичное совпадение даёт 0,75 × долю его значимых слов, найденных в предложении. Итоговый балл пары складывается из 0,70 × релевантность первого предложения, релевантности второго и веса связи. Побеждает пара с наибольшим баллом.</p>
+<p>Обе версии используют одну Qwen для разбиения вопроса, одни оценки готового ранжировщика и BM25. Из выбранных статей берутся два выигравших предложения и ещё по одному при наличии. Оставшиеся места заполняет общее ранжирование. Qwen получает ровно пять предложений для ответа. Проверка общей вершины не требует дополнительного обращения к модели. <a href="../scripts/hotpotqa_bridge_matching.py">Реализация выбора пары</a>.</p></div>
+</details></section>
+
+<section><h2>Что это дало на 400 вопросах</h2>
+<p class="reading">Успех поиска засчитывали, если среди пяти предложений находилось хотя бы одно размеченное подтверждение из каждой нужной статьи. После этого отдельно проверяли точность ответа модели.</p>
+<div class="scroll"><table class="results"><thead><tr><th scope="col">Результат</th><th scope="col">Первые 200</th><th scope="col">Новые 200</th><th scope="col">Всего из 400</th></tr></thead><tbody>
+<tr><th scope="row">Оба подтверждения · свободный выбор</th><td>129</td><td>139</td><td>268</td></tr>
+<tr class="emph"><th scope="row">Оба подтверждения · согласование</th><td>161</td><td>172</td><td>333</td></tr>
+<tr><th scope="row">Точный ответ · свободный выбор</th><td>140</td><td>136</td><td>276</td></tr>
+<tr class="emph"><th scope="row">Точный ответ · согласование</th><td>158</td><td>156</td><td>314</td></tr>
+</tbody></table></div>
+<p class="outcome"><b>На 65 вопросов больше с обоими подтверждениями и на 38 больше с точным ответом.</b></p>
+<p class="notes">В первой группе правило исправило поиск для 33 вопросов и ухудшило для одного, во второй — исправило 34 и ухудшило для одного. Прирост воспроизвёлся на вопросах с другими статьями: +16 и +16,5 процентного пункта. <a href="../docs/bridge-matching/attempt-1-summary.json">Парные оценки</a>.</p></section>
+
+<section><h2>В чём исследовательский вклад</h2><div class="reading">
+<p>Связные графовые шаблоны уже используются в поиске. SimGRAG строит шаблон запроса и ищет похожий подграф в графе знаний. SAFE согласует структуру запроса с графом знаний и использует граф схемы для ускорения поиска. <a href="https://aclanthology.org/2025.findings-acl.163/">SimGRAG</a> · <a href="https://aclanthology.org/2025.emnlp-main.883/">SAFE</a>.</p>
+<p><b>Наш вклад — конкретное правило для отбора текстовых доказательств и измерение его эффекта.</b> Вершины здесь — статьи, а переход можно проверить по конкретному предложению. При тех же моделях и оценках мы изменили, какой статье засчитывается упоминание. Числа выше показывают выигрыш относительно контрольной версии нашей системы. Прямого сравнения с SimGRAG и SAFE на этих вопросах мы не проводили.</p>
+<p>Отдельно проверили две границы результата. При согласовании только по точным названиям получилось столько же успешных поисков — <b>333 из 400</b>. Самостоятельная польза частичных совпадений пока не установлена. Прямой выбор Qwen по полному контексту нашёл обе опоры в <b>384 из 400</b>, но потратил в <b>9,47 раза</b> больше токенов на этапе выбора предложений. Перенос правила на внешний граф знаний остаётся отдельной проверкой.</p>
+</div></section>
+<footer><a href="bridge-matching-report.html">Полный отчёт с графиком и ошибками</a><a href="../docs/bridge-matching/protocol.md">Протокол эксперимента</a><a href="../docs/bridge-matching/reproduction.md">Как воспроизвести результат</a></footer>
+</main></body></html>
