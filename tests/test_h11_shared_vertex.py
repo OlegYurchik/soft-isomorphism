@@ -72,3 +72,36 @@ def test_repeated_values_and_unmentioned_dates_are_not_two_independent_supports(
     pool["graph"]["nodes"][2]["label"] = "tokyo"
     pool["graph"]["edges"][1]["relation"] = "birth place"
     assert not rerank(pool, old, kg, Scores())[1]["two_relations"]
+
+
+def test_evaluator_checks_annotated_path_direction_and_only_spends_fallback_tokens_once():
+    from factkg_h11_shared_score import summarize
+
+    rows = [
+        dict(b1="FALSE", gold="FALSE", extract_usage=[6, 2], b1_usage=[8, 1]),
+        dict(
+            b1="UNKNOWN",
+            gold="TRUE",
+            extract_usage=[5, 2],
+            b1_usage=[7, 1],
+            annotation={"Tokyo": [["~birthPlace"]]},
+            trace={"shared_candidate": True},
+            arms={
+                "full": dict(
+                    facts=[dict(source="Tokyo", relation="birthPlace", target="Person")],
+                    verdict="UNKNOWN",
+                    usage=[4, 1],
+                ),
+                "independent": dict(
+                    facts=[dict(source="Person", relation="birthPlace", target="Tokyo")],
+                    verdict="TRUE",
+                    usage=[3, 1],
+                ),
+            },
+        ),
+    ]
+    baseline, a = summarize(rows, "full")
+    control, b = summarize(rows, "independent_on_shared")
+    assert baseline == ["FALSE", "UNKNOWN"] and control == ["FALSE", "TRUE"]
+    assert a["paths_covered"] == 0 and b["paths_covered"] == b["paths_total"] == 1
+    assert a["total_tokens"] == 37 and b["total_tokens"] == 36

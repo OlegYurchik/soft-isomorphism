@@ -30,3 +30,5 @@ PYTHONPATH=src:scripts python scripts/factkg_h11_shared_score.py score
 bash docs/benchmarks/h11-shared-vertex/run.sh baseline
 bash docs/benchmarks/h11-shared-vertex/run.sh compare
 ```
+
+Отдельно пропускаем через зафиксированный поиск прежний пример с астронавтом и Британским Гонконгом. Он послужил источником гипотезы и входит только в иллюстрацию. Для него сохраняем выбранные рёбра, в оценку 180 текстов и в статистические тесты он не входит.

@@ -11,7 +11,7 @@ from pathlib import Path
 from factkg_e1_pilot import direct_id_variants, norm, write_jsonl
 from factkg_e4_experiment import SIMILARITY_THRESHOLD, OnnxRelationEncoder, relation_text
 from factkg_h11_cost_gate import by_id
-from factkg_h11_shared_sample import KINDS, WORK
+from factkg_h11_shared_sample import KINDS, OUT, WORK
 
 PRONOUNS = {"?", "he", "she", "they", "it", "someone", "somebody", "something"}
 CLASSES = set(KINDS.split("|")) | {
@@ -244,6 +244,11 @@ def retrieve():
         if {r["id"] for r in rows} != full.keys() or len(rows) != len(full):
             raise ValueError("Incomplete retrieval")
         write_jsonl(WORK / f"match/{a}.jsonl", rows)
+    example = json.loads((OUT / "development-example.json").read_text())
+    arms, trace = rerank(example, example["h11_facts"], kg, encoder)
+    (OUT / "development-example-retrieval.json").write_text(
+        json.dumps(dict(id=example["id"], trace=trace, arms=arms), indent=2) + "\n"
+    )
     print(json.dumps({"fallbacks": len(full), "elapsed_seconds": time.monotonic() - started}))
 
 
