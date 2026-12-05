@@ -98,6 +98,7 @@ def cohort(kg):
     blocked_people = set()
     blocked_ids = set()
     skipped = Counter()
+    candidate_pairs = []
     files = [OUT / f"{name}-cases.jsonl" for name in ("dev", "train", "normalized", "local")]
     for file in [*files, ROLES / "cases.jsonl"]:
         for r in read_jsonl(file):
@@ -115,10 +116,16 @@ def cohort(kg):
         with (FACTKG / f"factkg_{split}.pickle").open("rb") as f:
             source = pickle.load(f)
         for text, r in source.items():
-            if not role(text) or not r["Label"][0] or digest(text) in blocked_ids:
+            if not r["Label"][0] or digest(text) in blocked_ids:
                 continue
             ev = r.get("Evidence", {})
             if len(ev) not in (2, 3) or set(ev) != set(r["Entity_set"]):
+                continue
+            if split == "dev" and len(ev) == 2:
+                a, b = sorted(ev)
+                if has_two_relation_path(ev[a], ev[b]):
+                    candidate_pairs.append((a, b))
+            if not role(text):
                 continue
             spec = {}
             for anchor, routes in ev.items():
@@ -138,13 +145,27 @@ def cohort(kg):
                 person = people.pop()
                 if person not in blocked_people:
                     groups["additional"][person].append((text, split))
-    return groups, skipped
+    inventory = dict(
+        positive_dev_texts=len(candidate_pairs), endpoint_pairs=len(set(candidate_pairs))
+    )
+    return groups, skipped, inventory
+
+
+def has_two_relation_path(forward, backward):
+    """Count a path only if its inverse appears in the other anchor's annotation."""
+    for path in forward:
+        if len(path) != 2 or path[0].lstrip("~") == path[1].lstrip("~"):
+            continue
+        reverse = [p[1:] if p.startswith("~") else "~" + p for p in reversed(path)]
+        if reverse in backward:
+            return True
+    return False
 
 
 def main():
     with KG.open("rb") as stream:
         kg = pickle.load(stream)
-    groups, skipped = cohort(kg)
+    groups, skipped, inventory = cohort(kg)
     rows = []
     summary = {}
     for group, people in groups.items():
@@ -177,6 +198,7 @@ def main():
             alternative_sport_found=sum(bool(set(r["paths"]) - {r["role"]}) for r in current),
         )
     summary["excluded"] = dict(skipped)
+    summary["followup_inventory"] = inventory
     write_jsonl(RESULTS / "cases.jsonl", rows)
     (RESULTS / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2))
