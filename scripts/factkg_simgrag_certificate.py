@@ -111,7 +111,7 @@ def literal(phrase, prop):
         "had",
         "actually",
     }
-    return words == set(name.split())
+    return words == set(name.split()) - {"is", "was", "the", "a", "an", "of", "by", "in"}
 
 
 def certificate(kg, names, parsed, allowed):
