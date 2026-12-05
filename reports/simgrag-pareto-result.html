@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Когда одного ребра достаточно · SimGRAG на FactKG</title>
+<style>
+*{box-sizing:border-box}html{background:#f4f4ed;color:#172e31;font:17px/1.53 system-ui,sans-serif}body{margin:0}main{max-width:1020px;margin:auto;padding:36px 36px 55px}header{border-top:5px solid #126650;padding:20px 0 0}.meta,time{font-size:.85rem;color:#43605b}h1,h2,h3{line-height:1.12;text-wrap:balance}h1{font-family:Georgia,serif;font-size:clamp(2.65rem,6.6vw,4.6rem);font-weight:500;max-width:850px;margin:17px 0}h2{font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 18px;font-family:Georgia,serif;font-weight:500}h3{font-size:1.09rem;margin:0 0 7px}.lead{max-width:840px;font-size:1.16rem}section{margin-top:42px;border-top:1px solid #bbc9c1;padding-top:22px}p{margin:9px 0 13px}a{color:#075b54;text-underline-offset:.19em}a:focus-visible,summary:focus-visible{outline:3px solid #b65327;outline-offset:3px}.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:17px 0}.steps article{background:#fff;border:1px solid #c6d1ca;border-top:4px solid #667c79;padding:17px 19px}.steps .yes{border-top-color:#166952;background:#ecf5eb}code{font-size:.85em;background:#e6ebe3;padding:.08em .25em;border-radius:3px}.example{background:#e8eee7;padding:15px 20px;border-left:3px solid #176450}.scroll{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;font-size:.92em;width:100%;text-align:left;background:#fff}td,th{padding:10px 12px;border-bottom:1px solid #d5ded8;vertical-align:top}thead th{background:#e2e9e1;vertical-align:bottom;font-size:.86em}tbody th{max-width:200px}td{font-variant-numeric:tabular-nums}figure{background:white;border:1px solid #c6d1ca;margin:16px 0;padding:16px 18px 12px}figure svg{width:100%;height:auto;display:block}figcaption,.note{font-size:.91em;color:#3e5754}.fighead{font-size:.94rem;font-weight:650}summary{cursor:pointer;font-weight:620;padding:11px 0}details{border-bottom:1px solid #c6d1ca}.links{display:flex;flex-wrap:wrap;gap:8px 18px}.fact{min-width:215px}footer{margin-top:32px}.num{white-space:nowrap}strong{font-weight:680}@media(max-width:640px){main{padding:20px 14px 40px}.steps{grid-template-columns:1fr}td,th{padding:8px}figure{padding:7px}.lead{font-size:1.04rem}}@media print{html{background:white;font-size:11pt}main{max-width:none;padding:0}section{margin-top:18px}.steps,figure,tr{break-inside:avoid}}
+</style></head><body><main>
+<header><div class="meta">Научно-исследовательская работа · FactKG · <time datetime="2026-12-05">5 декабря 2026</time></div>
+<h1>Когда одного ребра достаточно</h1>
+<p class="lead">SimGRAG тратит два обращения к языковой модели даже на утверждение «У Джеймса Ласселлса есть ребёнок». Мы проверили, можно ли сразу вернуть ребро, которое доказывает всю фразу. На 3 000 утверждений правило сработало семь раз и сэкономило <strong>25 708 токенов</strong>. Оба метода дали семь полных доказательств на этих случаях.</p></header>
+<section><h2>Что изменили в алгоритме</h2>
+<p>SimGRAG переводит фразу в граф-шаблон с помощью языковой модели. Затем ищет похожие по смыслу вершины и отношения с нужной структурой. Модель читает найденные тройки и выносит вердикт. Мы добавили одну проверку перед построением шаблона.</p>
+<div class="steps"><article class="yes"><h3>Вся фраза подтверждается одним ребром</h3><p>Разобрать фразу по фиксированным правилам. Однозначно связать с графом каждое названное имя, проверить вид и направление связи. Если результат найден, вернуть «истина» и само ребро. Число обращений к языковой модели — ноль.</p></article><article><h3>Хотя бы одно условие осталось открытым</h3><p>Передать исходный текст обычному SimGRAG. Например, для фразы «У Джеймса есть ребёнок, который родился в Испании» одного ребра о родстве мало. Отсутствие ребра также запускает обычный поиск.</p></article></div>
+<p class="example"><strong>Реальный пример.</strong> В FactKG фраза «I know that James Lascelles has a child!» утверждает только существование ребёнка. В графе есть <span lang="en">James Lascelles → <code>child</code> → Sophie Lascelles</span>. Этот факт закрывает всё утверждение.</p></section>
+<section><h2>Где получился выигрыш по Парето</h2><p>Сравниваем три величины: число истинных утверждений с полным доказательством, число ошибочных подтверждений на ложных утверждениях и расход токенов на поиск и ответ. В основном тесте первые две величины совпали, а расход снизился.</p>
+<figure><div class="fighead">Полные доказательства на семи случаях, где правило сработало</div><svg role="img" aria-label="Семь полных доказательств у обоих методов. С правилом — ноль токенов, у SimGRAG — 25 708." xmlns:xlink="http://www.w3.org/1999/xlink" width="633.6pt" height="273.6pt" viewBox="0 0 633.6 273.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 273.6
+L 633.6 273.6
+L 633.6 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 53.856 218.88
+L 614.592 218.88
+L 614.592 27.36
+L 53.856 27.36
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mb291ec571e" d="M 0 0
+L 0 3.5
+" style="stroke: #3e555a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb291ec571e" x="83.962631" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #3e555a" x="83.962631" y="234.997187" transform="rotate(-0 83.962631 234.997187)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mb291ec571e" x="178.045852" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #3e555a" x="178.045852" y="234.997187" transform="rotate(-0 178.045852 234.997187)">5 000</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mb291ec571e" x="272.129074" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #3e555a" x="272.129074" y="234.997187" transform="rotate(-0 272.129074 234.997187)">10 000</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mb291ec571e" x="366.212295" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #3e555a" x="366.212295" y="234.997187" transform="rotate(-0 366.212295 234.997187)">15 000</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mb291ec571e" x="460.295517" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #3e555a" x="460.295517" y="234.997187" transform="rotate(-0 460.295517 234.997187)">20 000</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb291ec571e" x="554.378738" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #3e555a" x="554.378738" y="234.997187" transform="rotate(-0 554.378738 234.997187)">25 000</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #253c45" x="334.224" y="255.997187" transform="rotate(-0 334.224 255.997187)">Токены языковой модели, суммарно за семь утверждений</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 53.856 218.88
+L 614.592 218.88
+" clip-path="url(#pb9b060ec4c)" style="fill: none; stroke: #d8e2df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="m3a6afa8590" d="M 0 0
+L -3.5 0
+" style="stroke: #3e555a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3a6afa8590" x="53.856" y="218.88" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #3e555a" x="46.856" y="223.438594" transform="rotate(-0 46.856 223.438594)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 53.856 171
+L 614.592 171
+" clip-path="url(#pb9b060ec4c)" style="fill: none; stroke: #d8e2df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m3a6afa8590" x="53.856" y="171" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #3e555a" x="46.856" y="175.558594" transform="rotate(-0 46.856 175.558594)">2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 53.856 123.12
+L 614.592 123.12
+" clip-path="url(#pb9b060ec4c)" style="fill: none; stroke: #d8e2df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m3a6afa8590" x="53.856" y="123.12" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #3e555a" x="46.856" y="127.678594" transform="rotate(-0 46.856 127.678594)">4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 53.856 75.24
+L 614.592 75.24
+" clip-path="url(#pb9b060ec4c)" style="fill: none; stroke: #d8e2df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m3a6afa8590" x="53.856" y="75.24" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #3e555a" x="46.856" y="79.798594" transform="rotate(-0 46.856 79.798594)">6</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 53.856 51.3
+L 614.592 51.3
+" clip-path="url(#pb9b060ec4c)" style="fill: none; stroke: #d8e2df; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m3a6afa8590" x="53.856" y="51.3" style="fill: #3e555a; stroke: #3e555a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #3e555a" x="46.856" y="55.858594" transform="rotate(-0 46.856 55.858594)">7</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.856 218.88
+L 53.856 27.36
+" style="fill: none; stroke: #95aaa7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 53.856 218.88
+L 614.592 218.88
+" style="fill: none; stroke: #95aaa7; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 558.175402 51.3
+Q 325.831075 51.3 95.387405 51.3
+" style="fill: none; stroke: #4e6970; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 100.187405 53.7
+L 95.387405 51.3
+L 100.187405 48.9
+" style="fill: none; stroke: #4e6970; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #05624e" transform="translate(91.962631 77.618359)">С правилом</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #05624e" transform="translate(91.962631 92.020703)">0 токенов</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #964620" transform="translate(496.215297 77.619297)">SimGRAG</text>
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; fill: #964620" transform="translate(455.767797 92.021641)">25 708 токенов</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m652b7b3583" d="M 0 5.244044
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044
+z
+" style="stroke: #05624e"/>
+    </defs>
+    <g clip-path="url(#pb9b060ec4c)">
+     <use xlink:href="#m652b7b3583" x="83.962631" y="51.3" style="fill: #05624e; stroke: #05624e"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m284f77600b" d="M 0 5.244044
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044
+z
+" style="stroke: #964620"/>
+    </defs>
+    <g clip-path="url(#pb9b060ec4c)">
+     <use xlink:href="#m284f77600b" x="567.700922" y="51.3" style="fill: #964620; stroke: #964620"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb9b060ec4c">
+   <rect x="53.856" y="27.36" width="560.736" height="191.52"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption>Левее — меньше токенов. Точки расположены на одной высоте. Дополнительных ошибочных подтверждений — 0. На остальных 2 993 текстах обе системы обращаются к одному и тому же SimGRAG.</figcaption></figure>
+<div class="scroll"><table><thead><tr><th>Серия FactKG</th><th>Всего текстов</th><th>Срабатываний</th><th>Полные доказательства на срабатываниях<br>SimGRAG / с правилом</th><th>Новых ложных подтверждений</th><th>Сэкономлено токенов</th></tr></thead><tbody><tr><th scope='row'>Разработка</th><td>1 400</td><td>6</td><td>6 / 6</td><td>0</td><td>22 007</td></tr><tr><th scope='row'>Основная проверка</th><td>3 000</td><td>7</td><td>7 / 7</td><td>0</td><td>25 708</td></tr><tr><th scope='row'>Та же серия без примеров из запросов авторов</th><td>2 989</td><td>6</td><td>6 / 6</td><td>0</td><td>22 073</td></tr><tr><th scope='row'>Независимый повтор</th><td>1 019</td><td>8</td><td>8 / 8</td><td>0</td><td>29 343</td></tr></tbody></table></div>
+<p class="note">Строка без авторских примеров входит в основную серию. Удалены 11 совпадений, одно из которых активировало правило. Для независимого повтора заранее зафиксировали 1 019 других утверждений из того же корпуса, исключили прежние наборы опорных сущностей и все тексты из примеров авторов. Правила сохранили.</p>
+<p>На семи основных случаях построение шаблона потребовало 10 909 токенов, а чтение графов и ответ — ещё 14 799. На остальных текстах разница равна нулю при общем вызове SimGRAG. В среднем по основной серии экономия составила <strong>8,57 токена на входное утверждение</strong>. Полный расход и абсолютную точность для всех 3 000 текстов отдельно не измеряли.</p></section>
+<section><h2>Какой вклад дало мягкое сопоставление</h2>
+<p>В двух проверочных сериях буквальное сравнение слов с именем отношения уже покрывает <strong>14 из 15</strong> срабатываний. Один дополнительный случай дал заранее составленный словарь. Фраза «The Hobbit was published by George Allen &amp; Unwin» соответствует ребру <span lang="en">The Hobbit → <code>publisher</code> → George Allen &amp; Unwin</span>. SimGRAG также вернул это доказательство. На этом утверждении словарь дополнительно сэкономил 3 677 токенов относительно буквального правила.</p>
+<p>Практический результат НИР — ранний ответ на редких простых утверждениях. Охват составил 0,23% на основной серии и 0,79% на повторе. Улучшение смыслового сопоставления сложных подграфов и прирост точности остаются открытыми вопросами.</p></section>
+<section><h2>Что именно запускали и проверяли</h2>
+<p>Контроль использовал авторский код поиска SimGRAG, три лучших совпадения и авторские запросы к модели с 12 примерами. В общей локальной конфигурации применяли Qwen3.8-27B ИТМО и DBpedia Light. Кандидатов для авторского поиска собирали в локальных окрестностях, по шаблону самого SimGRAG, без меток FactKG. В статье использованы полный граф и другая языковая модель.</p>
+<p>Оба варианта запускали на каждом срабатывании. Замороженный оценщик Qwen видел только утверждение и направленные факты. Для каждого нового доказательства дополнительно сверены метка FactKG и наличие ребра в графе. Остальные тексты передаются той же функции с исходным входом, поэтому для парной разницы повторный запуск не нужен. Ручной независимой разметки нет. Стоимость означает входные и выходные токены при использовании системы. Подготовка индекса, время, энергия и оценочные запросы в неё не входят.</p>
+<details><summary>Посмотреть все 7 случаев основной проверки</summary><div class="scroll"><table><thead><tr><th>Текст FactKG</th><th>Свидетельство из графа</th><th>Связь</th><th>Экономия, ток.</th></tr></thead><tbody><tr><td lang="en">Well, Lääne County had a capital.</td><td class="fact">Lääne County → <code>capital</code> → Lihula</td><td>Буквально</td><td>3 671</td></tr><tr><td lang="en">I know that James Lascelles has a child!</td><td class="fact">James Lascelles → <code>child</code> → Sophie Lascelles</td><td>Буквально</td><td>3 672</td></tr><tr><td lang="en">Mahad Mohamed Salad had a religion.</td><td class="fact">Mahad Mohamed Salad → <code>religion</code> → Islam</td><td>Буквально</td><td>3 660</td></tr><tr><td lang="en">Yes, Kawasaki Ninja 600R has a parent company.</td><td class="fact">Kawasaki Ninja 600R → <code>parentCompany</code> → Kawasaki Heavy Industries</td><td>Буквально</td><td>3 701</td></tr><tr><td lang="en">Well Lamberto V. Avellana had a spouse!</td><td class="fact">Lamberto V. Avellana → <code>spouse</code> → Daisy Avellana</td><td>Буквально</td><td>3 693</td></tr><tr><td lang="en">Israeli Australian had a religion.</td><td class="fact">Israeli Australian → <code>religion</code> → Judaism</td><td>Буквально</td><td>3 635</td></tr><tr><td lang="en">Well N. Chandrababu Naidu had a religion!</td><td class="fact">N. Chandrababu Naidu → <code>religion</code> → Hinduism</td><td>Буквально</td><td>3 676</td></tr></tbody></table></div></details>
+<details><summary>Посмотреть все 8 случаев независимого повтора</summary><div class="scroll"><table><thead><tr><th>Текст FactKG</th><th>Свидетельство из графа</th><th>Связь</th><th>Экономия, ток.</th></tr></thead><tbody><tr><td lang="en">I understand that John McNally IV had a spouse.</td><td class="fact">John McNally IV → <code>spouse</code> → &quot;Virginia McNally&quot;</td><td>Буквально</td><td>3 673</td></tr><tr><td lang="en">Khmer Air Force had a garrison.</td><td class="fact">Khmer Air Force → <code>garrison</code> → Phnom Penh</td><td>Буквально</td><td>3 672</td></tr><tr><td lang="en">I know that Köthen (district) had a capital!</td><td class="fact">Köthen (district) → <code>capital</code> → Köthen (Anhalt)</td><td>Буквально</td><td>3 671</td></tr><tr><td lang="en">Yes, the Hobbit was published by George Allen &amp; Unwin.</td><td class="fact">The Hobbit → <code>publisher</code> → George Allen &amp; Unwin</td><td>Словарь</td><td>3 677</td></tr><tr><td lang="en">Yes, Gamal Abdel Nasser has a child.</td><td class="fact">Gamal Abdel Nasser → <code>child</code> → Khalid Abdel Nasser</td><td>Буквально</td><td>3 673</td></tr><tr><td lang="en">I know that Hikanatoi had a garrison.</td><td class="fact">Hikanatoi → <code>garrison</code> → Bithynia</td><td>Буквально</td><td>3 655</td></tr><tr><td lang="en">Yeah Lisbeth Zwerger has a spouse.</td><td class="fact">Lisbeth Zwerger → <code>spouse</code> → &quot;John Rowe&quot;</td><td>Буквально</td><td>3 667</td></tr><tr><td lang="en">La India María had a nickname.</td><td class="fact">La India María → <code>nickname</code> → &quot;La India María&quot;</td><td>Буквально</td><td>3 655</td></tr></tbody></table></div></details></section>
+<section><h2>Материалы для проверки</h2><div class="links"><a href="../docs/benchmarks/simgrag-pareto/results.md">Полный отчёт и воспроизведение</a><a href="../docs/benchmarks/simgrag-pareto/protocol.md">Первоначальная гипотеза и критерии</a><a href="../docs/benchmarks/simgrag-pareto/summary.json">Итоговые числа</a><a href="../docs/benchmarks/simgrag-pareto/paired.jsonl">Ответы SimGRAG и токены</a><a href="../scripts/factkg_simgrag_certificate.py">Реализация правила</a><a href="https://aclanthology.org/2025.findings-acl.163/">Публикация SimGRAG</a></div></section>
+</main></body></html>
