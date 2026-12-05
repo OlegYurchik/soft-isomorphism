@@ -1,0 +1,361 @@
+id	arm	selected	fallback	literal_gold_pair	pair	both	support_f1	answer_em	answer_f1	selector_tokens	reader_tokens
+5ae3869e5542992f92d82308	longest	"[""The Makropulos Affair"", ""From the House of the Dead""]"	0	0	0	1	0.5714285714285715	0.0	0.0	0	355
+5ae3869e5542992f92d82308	direct	"[""The Makropulos Affair"", ""From the House of the Dead""]"	0	0	0	1	0.5714285714285715	0.0	0.0	139	355
+5ae3869e5542992f92d82308	roles	"[""The Makropulos Affair"", ""From the House of the Dead""]"	0	0	0	1	0.5714285714285715	0.0	0.0	259	355
+5ab462095542991751b4d755	longest	"[""Snowboard Magazine"", ""Storm Mountain (Alberta)""]"	0	1	0	0	0.5	1.0	1.0	0	288
+5ab462095542991751b4d755	direct	"[""XXL (magazine)"", ""Snowboard Magazine""]"	0	1	1	1	0.7499999999999999	1.0	1.0	130	326
+5ab462095542991751b4d755	roles	"[""XXL (magazine)"", ""Snowboard Magazine""]"	0	1	1	1	0.7499999999999999	1.0	1.0	200	326
+5ae50aff55429960a22e0254	longest	"[""Paper Clips Project"", ""Paper Clips (film)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	0	338
+5ae50aff55429960a22e0254	direct	"[""Seal Island (film)"", ""Paper Clips (film)""]"	0	1	0	1	0.5714285714285715	1.0	1.0	134	331
+5ae50aff55429960a22e0254	roles	"[""Seal Island (film)"", ""Paper Clips (film)""]"	0	1	0	1	0.5714285714285715	1.0	1.0	254	331
+5addb0f25542995b365fab5f	longest	"[""Sick Puppies"", ""Empire of the Sun (band)""]"	0	1	1	1	0.888888888888889	1.0	1.0	0	350
+5addb0f25542995b365fab5f	direct	"[""Sick Puppies"", ""Empire of the Sun (band)""]"	0	1	1	1	0.888888888888889	1.0	1.0	158	350
+5addb0f25542995b365fab5f	roles	"[""Sick Puppies"", ""Empire of the Sun (band)""]"	0	1	1	1	0.888888888888889	1.0	1.0	278	350
+5a75fd06554299109176e5e6	longest	"[""Elizabeth Chadwick"", ""Medieval reenactment""]"	0	1	0	0	0.5	1.0	1.0	0	328
+5a75fd06554299109176e5e6	direct	"[""Miguel Delibes"", ""Elizabeth Chadwick""]"	0	1	1	1	0.7499999999999999	1.0	1.0	146	342
+5a75fd06554299109176e5e6	roles	"[""Miguel Delibes"", ""Elizabeth Chadwick""]"	0	1	1	1	0.7499999999999999	1.0	1.0	290	342
+5ab7dd735542992aa3b8c861	longest	"[""Raine Maida"", ""Brandon Boyd""]"	0	1	1	1	0.5714285714285715	0.0	0.8	0	361
+5ab7dd735542992aa3b8c861	direct	"[""Raine Maida"", ""Brandon Boyd""]"	0	1	1	1	0.5714285714285715	0.0	0.8	129	361
+5ab7dd735542992aa3b8c861	roles	"[""Raine Maida"", ""Brandon Boyd""]"	0	1	1	1	0.5714285714285715	0.0	0.8	201	361
+5abed7a05542994516f4544f	longest	"[""Liberty Bowl Memorial Stadium"", ""Christian Brothers University""]"	0	1	0	1	0.5	1.0	1.0	0	338
+5abed7a05542994516f4544f	direct	"[""San Diego State University"", ""Christian Brothers University""]"	0	1	1	1	0.7499999999999999	1.0	1.0	129	326
+5abed7a05542994516f4544f	roles	"[""San Diego State University"", ""Christian Brothers University""]"	0	1	1	1	0.7499999999999999	1.0	1.0	201	326
+5a74ef605542996c70cfae43	longest	"[""Janggi"", ""Chinese chess (disambiguation)""]"	0	1	0	1	0.6666666666666665	1.0	1.0	0	350
+5a74ef605542996c70cfae43	direct	"[""Janggi"", ""Isola (board game)""]"	0	1	1	1	0.888888888888889	1.0	1.0	146	368
+5a74ef605542996c70cfae43	roles	"[""Janggi"", ""Isola (board game)""]"	0	1	1	1	0.888888888888889	1.0	1.0	216	368
+5a8eca075542995085b3748c	longest	"[""Aquafina"", ""Canada Dry""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	346
+5a8eca075542995085b3748c	direct	"[""Wink (soft drink)"", ""Aquafina""]"	0	1	1	1	0.5714285714285715	1.0	1.0	122	338
+5a8eca075542995085b3748c	roles	"[""Wink (soft drink)"", ""Aquafina""]"	0	1	1	1	0.5714285714285715	1.0	1.0	244	338
+5a732d725542992359bc3261	longest	"[""Culto A La Vida"", ""Tequila Slammer""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	308
+5a732d725542992359bc3261	direct	"[""Havana Club"", ""Culto A La Vida""]"	0	1	0	1	0.5714285714285715	1.0	1.0	134	329
+5a732d725542992359bc3261	roles	"[""Culto A La Vida"", ""Tequila Slammer""]"	1	1	1	1	0.5714285714285715	1.0	1.0	254	308
+5a8c63c0554299240d9c214d	longest	"[""Brigitte (magazine)"", ""Magazine""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	324
+5a8c63c0554299240d9c214d	direct	"[""Brigitte (magazine)"", ""Essence (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	118	328
+5a8c63c0554299240d9c214d	roles	"[""Brigitte (magazine)"", ""Essence (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	238	328
+5a735cf255429901807dafff	longest	"[""Washington University in St. Louis"", ""California Institute of Technology""]"	1	1	1	1	0.7499999999999999	1.0	1.0	0	414
+5a735cf255429901807dafff	direct	"[""California Institute of Technology"", ""Washington University in St. Louis""]"	0	1	1	1	0.7499999999999999	1.0	1.0	148	414
+5a735cf255429901807dafff	roles	"[""California Institute of Technology"", ""Washington University in St. Louis""]"	0	1	1	1	0.7499999999999999	1.0	1.0	220	414
+5a73bba255429978a71e9098	longest	"[""Little Five Points"", ""Fellini's Pizza""]"	0	1	0	0	0.5	1.0	1.0	0	324
+5a73bba255429978a71e9098	direct	"[""Fellini's Pizza"", ""Sammy's Pizza""]"	0	1	1	1	0.7499999999999999	1.0	1.0	131	298
+5a73bba255429978a71e9098	roles	"[""Fellini's Pizza"", ""Sammy's Pizza""]"	0	1	1	1	0.7499999999999999	1.0	1.0	201	298
+5a7fbc9b5542994857a767ec	longest	"[""Polytechnic University of the Philippines"", ""York College of Pennsylvania""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	417
+5a7fbc9b5542994857a767ec	direct	"[""Polytechnic University of the Philippines"", ""York College of Pennsylvania""]"	0	1	1	1	0.5714285714285715	1.0	1.0	179	417
+5a7fbc9b5542994857a767ec	roles	"[""Polytechnic University of the Philippines"", ""York College of Pennsylvania""]"	0	1	1	1	0.5714285714285715	1.0	1.0	249	417
+5a71458e5542994082a3e738	longest	"[""Chestnut Hill, Massachusetts"", ""Stanford University""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	343
+5a71458e5542994082a3e738	direct	"[""Boston College"", ""Stanford University""]"	0	1	1	1	0.5714285714285715	1.0	1.0	140	335
+5a71458e5542994082a3e738	roles	"[""Boston College"", ""Stanford University""]"	0	1	1	1	0.5714285714285715	1.0	1.0	284	335
+5a82969f55429954d2e2eb6f	longest	"[""Ville Valo"", ""James Christian""]"	0	1	1	1	0.5714285714285715	0.0	0.8	0	314
+5a82969f55429954d2e2eb6f	direct	"[""HIM (Finnish band)"", ""Ville Valo""]"	0	1	0	1	0.5714285714285715	0.0	0.8	131	382
+5a82969f55429954d2e2eb6f	roles	"[""Ville Valo"", ""James Christian""]"	1	1	1	1	0.5714285714285715	0.0	0.8	201	314
+5a8ae5db55429950cd6afbca	longest	"[""Boys' Life"", ""Irving, Texas""]"	0	1	0	0	0.28571428571428575	0.0	0.0	0	283
+5a8ae5db55429950cd6afbca	direct	"[""Boys' Life"", ""Paper (magazine)""]"	0	1	1	1	0.5714285714285715	0.0	0.8	127	292
+5a8ae5db55429950cd6afbca	roles	"[""Boys' Life"", ""Paper (magazine)""]"	0	1	1	1	0.5714285714285715	0.0	0.8	199	292
+5abba4a5554299642a094af2	longest	"[""P. J. Castellaneta"", ""San Diego Film Festival""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	335
+5abba4a5554299642a094af2	direct	"[""P. J. Castellaneta"", ""Drew Renaud""]"	0	1	1	1	0.5714285714285715	1.0	1.0	134	335
+5abba4a5554299642a094af2	roles	"[""P. J. Castellaneta"", ""Drew Renaud""]"	0	1	1	1	0.5714285714285715	1.0	1.0	254	335
+5a8c61335542996e8ac88a92	longest	"[""New York (magazine)"", ""Clay Felker""]"	0	1	0	0	0.0	1.0	1.0	0	394
+5a8c61335542996e8ac88a92	direct	"[""Ms. (magazine)"", ""Verve (magazine)""]"	0	1	1	1	0.5	1.0	1.0	145	342
+5a8c61335542996e8ac88a92	roles	"[""Ms. (magazine)"", ""Verve (magazine)""]"	0	1	1	1	0.5	1.0	1.0	289	342
+5a77205c5542993569682cda	longest	"[""Red Velvet (band)"", ""Tom Hingley""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	316
+5a77205c5542993569682cda	direct	"[""Tom Hingley"", ""Wendy (singer)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	131	303
+5a77205c5542993569682cda	roles	"[""Red Velvet (band)"", ""Tom Hingley""]"	1	1	0	0	0.28571428571428575	1.0	1.0	203	316
+5a837b5b554299123d8c2138	longest	"[""Coatepeque Caldera"", ""Słowiński National Park""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	337
+5a837b5b554299123d8c2138	direct	"[""Łebsko Lake"", ""Coatepeque Caldera""]"	0	1	1	1	0.5714285714285715	1.0	1.0	141	326
+5a837b5b554299123d8c2138	roles	"[""Łebsko Lake"", ""Coatepeque Caldera""]"	0	1	1	1	0.5714285714285715	1.0	1.0	261	326
+5a729db75542991f9a20c535	longest	"[""Galgo Español"", ""Estrela Mountain Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	333
+5a729db75542991f9a20c535	direct	"[""Galgo Español"", ""Estrela Mountain Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	127	333
+5a729db75542991f9a20c535	roles	"[""Galgo Español"", ""Estrela Mountain Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	249	333
+5ae0579d55429945ae959323	longest	"[""Robert Thornby"", ""Shinya Tsukamoto""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	379
+5ae0579d55429945ae959323	direct	"[""Robert Thornby"", ""Shinya Tsukamoto""]"	0	1	1	1	0.7499999999999999	1.0	1.0	128	379
+5ae0579d55429945ae959323	roles	"[""Robert Thornby"", ""Shinya Tsukamoto""]"	1	1	1	1	0.7499999999999999	1.0	1.0	198	379
+5ac218fa5542992f1f2b37f8	longest	"[""Hundred Days Offensive"", ""Meuse-Argonne Offensive""]"	0	1	0	0	0.4444444444444445	1.0	1.0	0	388
+5ac218fa5542992f1f2b37f8	direct	"[""Meuse-Argonne Offensive"", ""Battle of Guam (1944)""]"	0	1	1	1	0.6666666666666665	1.0	1.0	138	414
+5ac218fa5542992f1f2b37f8	roles	"[""Meuse-Argonne Offensive"", ""Battle of Guam (1944)""]"	0	1	1	1	0.6666666666666665	1.0	1.0	258	414
+5a7a39285542990198eaf0f3	longest	"[""Altered Images"", ""Chris Daughtry""]"	0	1	0	1	0.5	0.0	0.4	0	414
+5a7a39285542990198eaf0f3	direct	"[""Clare Grogan"", ""Chris Daughtry""]"	0	1	1	1	0.7499999999999999	0.0	0.4	141	412
+5a7a39285542990198eaf0f3	roles	"[""Altered Images"", ""Chris Daughtry""]"	1	1	0	1	0.5	0.0	0.4	213	414
+5a88b2655542994846c1cebd	longest	"[""Canterbury v. Spence"", ""Obergefell v. Hodges""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	431
+5a88b2655542994846c1cebd	direct	"[""Canterbury v. Spence"", ""Obergefell v. Hodges""]"	0	1	1	1	0.7499999999999999	1.0	1.0	145	431
+5a88b2655542994846c1cebd	roles	"[""Canterbury v. Spence"", ""Obergefell v. Hodges""]"	0	1	1	1	0.7499999999999999	1.0	1.0	215	431
+5ab24fbe554299449642c86d	longest	"[""California State University"", ""California State University, Northridge""]"	0	1	0	0	0.4444444444444445	1.0	1.0	0	460
+5ab24fbe554299449642c86d	direct	"[""Naval Postgraduate School"", ""California State University, Northridge""]"	0	1	1	1	0.888888888888889	1.0	1.0	137	427
+5ab24fbe554299449642c86d	roles	"[""Naval Postgraduate School"", ""California State University, Northridge""]"	0	1	1	1	0.888888888888889	1.0	1.0	209	427
+5a7cbfc1554299452d57b9f7	longest	"[""Foreign policy"", ""Foreign Affairs""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	357
+5a7cbfc1554299452d57b9f7	direct	"[""The Freeman"", ""Foreign Affairs""]"	0	1	1	1	0.5714285714285715	1.0	1.0	131	370
+5a7cbfc1554299452d57b9f7	roles	"[""The Freeman"", ""Foreign Affairs""]"	0	1	1	1	0.5714285714285715	1.0	1.0	201	370
+5ab66e5655429954757d32b5	longest	"[""Propaganda film"", ""Triumph of the Will""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	336
+5ab66e5655429954757d32b5	direct	"[""Triumph of the Will"", ""Food, Inc.""]"	0	1	1	1	0.5714285714285715	1.0	1.0	124	366
+5ab66e5655429954757d32b5	roles	"[""Triumph of the Will"", ""Food, Inc.""]"	0	1	1	1	0.5714285714285715	1.0	1.0	196	366
+5a84697a5542992ef85e23eb	longest	"[""Jesus Jones"", ""Justin Currie""]"	0	1	0	1	0.5	1.0	1.0	0	387
+5a84697a5542992ef85e23eb	direct	"[""Jesus Jones"", ""Del Amitri""]"	0	1	1	1	0.7499999999999999	1.0	1.0	127	348
+5a84697a5542992ef85e23eb	roles	"[""Jesus Jones"", ""Del Amitri""]"	0	1	1	1	0.7499999999999999	1.0	1.0	249	348
+5ae4c6ba5542996836b02d23	longest	"[""Tae Kwon Do Times"", ""Southwest Art""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	320
+5ae4c6ba5542996836b02d23	direct	"[""Tae Kwon Do Times"", ""Southwest Art""]"	0	1	1	1	0.7499999999999999	1.0	1.0	128	320
+5ae4c6ba5542996836b02d23	roles	"[""Tae Kwon Do Times"", ""Southwest Art""]"	0	1	1	1	0.7499999999999999	1.0	1.0	248	320
+5aded6c7554299728e26c7d5	longest	"[""Barbie Thumbelina"", ""The Secret of Kells""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	333
+5aded6c7554299728e26c7d5	direct	"[""Barbie Thumbelina"", ""The Secret of Kells""]"	0	1	1	1	0.7499999999999999	1.0	1.0	139	333
+5aded6c7554299728e26c7d5	roles	"[""Barbie Thumbelina"", ""The Secret of Kells""]"	0	1	1	1	0.7499999999999999	1.0	1.0	283	333
+5a8072025542996402f6a521	longest	"[""Grapefruit juice"", ""Japanese slipper""]"	0	0	0	1	0.5714285714285715	1.0	1.0	0	281
+5a8072025542996402f6a521	direct	"[""Japanese slipper"", ""Sea breeze""]"	0	0	0	1	0.5714285714285715	1.0	1.0	129	306
+5a8072025542996402f6a521	roles	"[""Japanese slipper"", ""Sea breeze""]"	0	0	0	1	0.5714285714285715	1.0	1.0	199	306
+5abe3c8e55429976d4830a92	longest	"[""The Man Without Qualities"", ""Robert Musil""]"	0	1	0	0	0.5	1.0	1.0	0	388
+5abe3c8e55429976d4830a92	direct	"[""Robert Musil"", ""Boris Vian""]"	0	1	1	1	0.7499999999999999	1.0	1.0	134	374
+5abe3c8e55429976d4830a92	roles	"[""The Man Without Qualities"", ""Robert Musil""]"	1	1	0	0	0.5	1.0	1.0	204	388
+5a820f025542990a1d231f30	longest	"[""Red Lake Mine"", ""Kanichee Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	318
+5a820f025542990a1d231f30	direct	"[""Red Lake Mine"", ""Kanichee Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	141	318
+5a820f025542990a1d231f30	roles	"[""Red Lake Mine"", ""Kanichee Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	261	318
+5a7446ca55429979e28828ca	longest	"[""Disney Fairies"", ""Tinker Bell and the Lost Treasure""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	376
+5a7446ca55429979e28828ca	direct	"[""Astro Boy (film)"", ""Tinker Bell and the Lost Treasure""]"	0	1	1	1	0.5714285714285715	1.0	1.0	152	391
+5a7446ca55429979e28828ca	roles	"[""Astro Boy (film)"", ""Tinker Bell and the Lost Treasure""]"	0	1	1	1	0.5714285714285715	1.0	1.0	222	391
+5a79c0b35542994f819ef090	longest	"[""Red Hot Chili Peppers"", ""David Vanian""]"	0	1	0	1	0.5714285714285715	0.0	0.5	0	367
+5a79c0b35542994f819ef090	direct	"[""Chad Smith"", ""David Vanian""]"	0	1	1	1	0.5714285714285715	0.0	0.5	130	374
+5a79c0b35542994f819ef090	roles	"[""Chad Smith"", ""David Vanian""]"	0	1	1	1	0.5714285714285715	0.0	0.5	202	374
+5a7ff6805542994857a76872	longest	"[""Poet laureate"", ""Karl Shapiro""]"	0	1	0	0	0.5	0.0	0.8	0	401
+5a7ff6805542994857a76872	direct	"[""Woody Allen"", ""Karl Shapiro""]"	0	1	1	1	0.7499999999999999	0.0	0.8	137	345
+5a7ff6805542994857a76872	roles	"[""Woody Allen"", ""Karl Shapiro""]"	0	1	1	1	0.7499999999999999	0.0	0.8	257	345
+5ab1d863554299722f9b4c94	longest	"[""Central America"", ""Phaedranassa""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	341
+5ab1d863554299722f9b4c94	direct	"[""Onoclea"", ""Phaedranassa""]"	0	1	1	1	0.5714285714285715	1.0	1.0	127	325
+5ab1d863554299722f9b4c94	roles	"[""Onoclea"", ""Phaedranassa""]"	0	1	1	1	0.5714285714285715	1.0	1.0	247	325
+5a7eb9b95542994959419a6a	longest	"[""Dukey Flyswatter"", ""Speedy Keen""]"	0	1	1	1	0.5714285714285715	0.0	0.0	0	398
+5a7eb9b95542994959419a6a	direct	"[""Dukey Flyswatter"", ""Speedy Keen""]"	0	1	1	1	0.5714285714285715	0.0	0.0	142	398
+5a7eb9b95542994959419a6a	roles	"[""Dukey Flyswatter"", ""Speedy Keen""]"	0	1	1	1	0.5714285714285715	0.0	0.0	212	398
+5a7bbe76554299042af8f7d3	longest	"[""Lina Wertmüller"", ""Seven Beauties""]"	0	1	0	0	0.5	1.0	1.0	0	379
+5a7bbe76554299042af8f7d3	direct	"[""Manny Coto"", ""Lina Wertmüller""]"	0	1	1	1	0.7499999999999999	1.0	1.0	142	388
+5a7bbe76554299042af8f7d3	roles	"[""Manny Coto"", ""Lina Wertmüller""]"	0	1	1	1	0.7499999999999999	1.0	1.0	264	388
+5ae3fa5f5542991a06ce9a43	longest	"[""L. Ron Hubbard"", ""Scientology""]"	0	1	0	1	0.7499999999999999	1.0	1.0	0	389
+5ae3fa5f5542991a06ce9a43	direct	"[""Ezra Pound"", ""L. Ron Hubbard""]"	0	1	1	1	0.7499999999999999	1.0	1.0	131	391
+5ae3fa5f5542991a06ce9a43	roles	"[""L. Ron Hubbard"", ""Scientology""]"	1	1	0	1	0.7499999999999999	1.0	1.0	251	389
+5a83557b554299123d8c20f1	longest	"[""The Last Flight of Noah's Ark"", ""Dumbo (2019 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	324
+5a83557b554299123d8c20f1	direct	"[""The Last Flight of Noah's Ark"", ""Dumbo (2019 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	142	324
+5a83557b554299123d8c20f1	roles	"[""The Last Flight of Noah's Ark"", ""Dumbo (2019 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	284	324
+5a8a04355542992d82986e4f	longest	"[""Pitchfork (band)"", ""Kelly Keagy""]"	1	1	0	1	0.6666666666666665	1.0	1.0	0	384
+5a8a04355542992d82986e4f	direct	"[""Kelly Keagy"", ""John Reis""]"	0	1	1	1	0.888888888888889	1.0	1.0	126	357
+5a8a04355542992d82986e4f	roles	"[""Kelly Keagy"", ""John Reis""]"	0	1	1	1	0.888888888888889	1.0	1.0	248	357
+5ab7e31c5542992aa3b8c876	longest	"[""Le roi malgré lui"", ""Opéra-Comique""]"	0	1	0	1	0.5	1.0	1.0	0	511
+5ab7e31c5542992aa3b8c876	direct	"[""Le roi malgré lui"", ""Manon""]"	0	1	1	1	0.7499999999999999	1.0	1.0	142	429
+5ab7e31c5542992aa3b8c876	roles	"[""Le roi malgré lui"", ""Manon""]"	0	1	1	1	0.7499999999999999	1.0	1.0	214	429
+5a809ab05542996402f6a596	longest	"[""Arthur's Magazine"", ""Woman's Home Companion""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	337
+5a809ab05542996402f6a596	direct	"[""Arthur's Magazine"", ""Woman's Home Companion""]"	0	1	1	1	0.5714285714285715	1.0	1.0	136	337
+5a809ab05542996402f6a596	roles	"[""Arthur's Magazine"", ""Woman's Home Companion""]"	0	1	1	1	0.5714285714285715	1.0	1.0	206	337
+5a81e62b5542995ce29dcc6c	longest	"[""Peter Weir"", ""The Plumber (1979 film)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	0	319
+5a81e62b5542995ce29dcc6c	direct	"[""Peter Weir"", ""Michael Snow""]"	0	1	1	1	0.5714285714285715	1.0	1.0	125	353
+5a81e62b5542995ce29dcc6c	roles	"[""Peter Weir"", ""Michael Snow""]"	0	1	1	1	0.5714285714285715	1.0	1.0	245	353
+5adf8f57554299025d62a2bd	longest	"[""Malpighia"", ""Juicy Fruits""]"	1	1	0	0	0.6666666666666665	1.0	1.0	0	347
+5adf8f57554299025d62a2bd	direct	"[""Euphorbia"", ""Malpighia""]"	0	1	1	1	0.888888888888889	1.0	1.0	127	336
+5adf8f57554299025d62a2bd	roles	"[""Euphorbia"", ""Malpighia""]"	0	1	1	1	0.888888888888889	1.0	1.0	197	336
+5add12485542994ed6169c5f	longest	"[""The Lady's Realm"", ""Tea Moderna (magazine)""]"	1	1	1	1	0.7499999999999999	1.0	1.0	0	350
+5add12485542994ed6169c5f	direct	"[""The Lady's Realm"", ""Tea Moderna (magazine)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	127	350
+5add12485542994ed6169c5f	roles	"[""The Lady's Realm"", ""Tea Moderna (magazine)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	249	350
+5a771b7755429937353601d3	longest	"[""The Malloreon"", ""David Eddings""]"	0	1	0	0	0.5	1.0	1.0	0	437
+5a771b7755429937353601d3	direct	"[""David Eddings"", ""John Crowley""]"	0	1	1	1	0.7499999999999999	1.0	1.0	180	415
+5a771b7755429937353601d3	roles	"[""The Malloreon"", ""David Eddings""]"	1	1	0	0	0.5	1.0	1.0	258	437
+5a8cb16f554299585d9e3723	longest	"[""Between the Buried and Me"", ""Tommy Giles Rogers, Jr.""]"	0	1	0	0	0.28571428571428575	0.0	0.0	0	387
+5a8cb16f554299585d9e3723	direct	"[""Tommy Giles Rogers, Jr."", ""Limahl""]"	0	1	1	1	0.5714285714285715	0.0	0.0	132	399
+5a8cb16f554299585d9e3723	roles	"[""Between the Buried and Me"", ""Tommy Giles Rogers, Jr.""]"	1	1	0	0	0.28571428571428575	0.0	0.0	204	387
+5a90518255429933b8a204e1	longest	"[""Robert Erskine Childers"", ""The Riddle of the Sands""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	416
+5a90518255429933b8a204e1	direct	"[""Mervyn Peake"", ""Robert Erskine Childers""]"	0	1	1	0	0.28571428571428575	1.0	1.0	145	438
+5a90518255429933b8a204e1	roles	"[""Mervyn Peake"", ""Robert Erskine Childers""]"	0	1	1	0	0.28571428571428575	1.0	1.0	265	438
+5a877a995542994846c1cd8e	longest	"[""Snowball Express"", ""Hot Lead and Cold Feet""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	362
+5a877a995542994846c1cd8e	direct	"[""Snowball Express"", ""Hot Lead and Cold Feet""]"	0	1	1	1	0.5714285714285715	1.0	1.0	137	362
+5a877a995542994846c1cd8e	roles	"[""Snowball Express"", ""Hot Lead and Cold Feet""]"	0	1	1	1	0.5714285714285715	1.0	1.0	281	362
+5ae1190355429901ffe4ad85	longest	"[""Mulled wine"", ""Smoking Bishop""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	279
+5ae1190355429901ffe4ad85	direct	"[""Wassail"", ""Smoking Bishop""]"	0	1	0	0	0.28571428571428575	1.0	1.0	138	329
+5ae1190355429901ffe4ad85	roles	"[""Mulled wine"", ""Smoking Bishop""]"	1	1	0	0	0.28571428571428575	1.0	1.0	280	279
+5ae240bd5542996483e64943	longest	"[""Shirley Manson"", ""Carol Decker""]"	0	1	1	1	0.7499999999999999	0.0	0.8	0	314
+5ae240bd5542996483e64943	direct	"[""Shirley Manson"", ""Carol Decker""]"	0	1	1	1	0.7499999999999999	0.0	0.8	128	314
+5ae240bd5542996483e64943	roles	"[""Shirley Manson"", ""Carol Decker""]"	1	1	1	1	0.7499999999999999	0.0	0.8	198	314
+5ae05a9255429945ae95933f	longest	"[""Megalithic Symphony"", ""World Party""]"	0	1	0	0	0.25	1.0	1.0	0	310
+5ae05a9255429945ae95933f	direct	"[""Awolnation"", ""World Party""]"	0	1	1	1	0.7499999999999999	1.0	1.0	127	374
+5ae05a9255429945ae95933f	roles	"[""Megalithic Symphony"", ""World Party""]"	1	1	0	0	0.25	1.0	1.0	197	310
+5a732b5855429901807dafa2	longest	"[""The Last Flight of Noah's Ark"", ""The Living Desert""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	330
+5a732b5855429901807dafa2	direct	"[""The Last Flight of Noah's Ark"", ""The Living Desert""]"	0	1	1	1	0.5714285714285715	1.0	1.0	142	330
+5a732b5855429901807dafa2	roles	"[""The Last Flight of Noah's Ark"", ""The Living Desert""]"	0	1	1	1	0.5714285714285715	1.0	1.0	286	330
+5ab878475542990e739ec912	longest	"[""Saverio Manetti"", ""Rhododendron""]"	0	1	0	1	0.5	1.0	1.0	0	397
+5ab878475542990e739ec912	direct	"[""Manettia"", ""Rhododendron""]"	0	1	1	1	0.7499999999999999	1.0	1.0	129	342
+5ab878475542990e739ec912	roles	"[""Manettia"", ""Rhododendron""]"	0	1	1	1	0.7499999999999999	1.0	1.0	251	342
+5ac12dfb5542994ab5c67cb4	longest	"[""Wall Street Tower"", ""Metropolitan Life Insurance Company Tower""]"	0	1	1	0	0.5	1.0	1.0	0	362
+5ac12dfb5542994ab5c67cb4	direct	"[""Wall Street Tower"", ""Metropolitan Life Insurance Company Tower""]"	0	1	1	0	0.5	1.0	1.0	134	362
+5ac12dfb5542994ab5c67cb4	roles	"[""Wall Street Tower"", ""Metropolitan Life Insurance Company Tower""]"	0	1	1	0	0.5	1.0	1.0	204	362
+5adec0d05542995534e8c6ff	longest	"[""The Cat from Outer Space"", ""Darby O'Gill and the Little People""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	458
+5adec0d05542995534e8c6ff	direct	"[""The Cat from Outer Space"", ""Darby O'Gill and the Little People""]"	0	1	1	1	0.5714285714285715	1.0	1.0	157	458
+5adec0d05542995534e8c6ff	roles	"[""The Cat from Outer Space"", ""Darby O'Gill and the Little People""]"	0	1	1	1	0.5714285714285715	1.0	1.0	323	458
+5a77625055429972597f1512	longest	"[""Nonprofit organization"", ""Consumer Reports""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	346
+5a77625055429972597f1512	direct	"[""Consumer Reports"", ""American Way (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	124	299
+5a77625055429972597f1512	roles	"[""Consumer Reports"", ""American Way (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	196	299
+5a8b38c255429950cd6afc81	longest	"[""Shiloh Shepherd dog"", ""American Hairless Terrier""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	340
+5a8b38c255429950cd6afc81	direct	"[""Rare breed (dog)"", ""Rat Terrier""]"	0	1	0	0	0.28571428571428575	1.0	1.0	150	386
+5a8b38c255429950cd6afc81	roles	"[""Shiloh Shepherd dog"", ""American Hairless Terrier""]"	1	1	1	1	0.5714285714285715	1.0	1.0	292	340
+5ae2fc0055429928c4239587	longest	"[""Vehbi Koç Foundation"", ""Sadberk Hanım Museum""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	404
+5ae2fc0055429928c4239587	direct	"[""Emirgan Park"", ""Sadberk Hanım Museum""]"	0	1	1	1	0.5714285714285715	1.0	1.0	144	365
+5ae2fc0055429928c4239587	roles	"[""Emirgan Park"", ""Sadberk Hanım Museum""]"	0	1	1	1	0.5714285714285715	1.0	1.0	288	365
+5a81c5275542990a1d231e9b	longest	"[""The Ting Tings"", ""Jules De Martino""]"	0	1	0	0	0.25	0.0	0.8	0	332
+5a81c5275542990a1d231e9b	direct	"[""Katie White"", ""The Ting Tings""]"	0	1	0	0	0.5	0.0	0.8	141	333
+5a81c5275542990a1d231e9b	roles	"[""The Ting Tings"", ""Jules De Martino""]"	1	1	0	0	0.25	0.0	0.8	285	332
+5a8afa2155429950cd6afc35	longest	"[""Cape Province"", ""Calycanthus""]"	0	1	0	1	0.5	1.0	1.0	0	356
+5a8afa2155429950cd6afc35	direct	"[""Calycanthus"", ""Coleonema""]"	0	1	1	1	0.7499999999999999	1.0	1.0	134	324
+5a8afa2155429950cd6afc35	roles	"[""Calycanthus"", ""Coleonema""]"	0	1	1	1	0.7499999999999999	1.0	1.0	254	324
+5a82947655429954d2e2eb6d	longest	"[""Subarctic"", ""Parochetus""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	367
+5a82947655429954d2e2eb6d	direct	"[""Angelica"", ""Parochetus""]"	0	1	1	1	0.5714285714285715	1.0	1.0	123	398
+5a82947655429954d2e2eb6d	roles	"[""Angelica"", ""Parochetus""]"	0	1	1	1	0.5714285714285715	1.0	1.0	245	398
+5addd9285542997dc7907051	longest	"[""J. Searle Dawley"", ""In the Mood for Love""]"	0	1	0	1	0.5	1.0	1.0	0	345
+5addd9285542997dc7907051	direct	"[""Wong Kar-wai"", ""J. Searle Dawley""]"	0	1	1	1	0.7499999999999999	1.0	1.0	143	468
+5addd9285542997dc7907051	roles	"[""Wong Kar-wai"", ""J. Searle Dawley""]"	0	1	1	1	0.7499999999999999	1.0	1.0	265	468
+5abef7405542993fe9a41db8	longest	"[""Curacao Punch"", ""Bijou (cocktail)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	0	322
+5abef7405542993fe9a41db8	direct	"[""Curacao Punch"", ""Breakfast martini""]"	0	1	1	1	0.5714285714285715	1.0	1.0	139	338
+5abef7405542993fe9a41db8	roles	"[""Curacao Punch"", ""Breakfast martini""]"	0	1	1	1	0.5714285714285715	1.0	1.0	259	338
+5a893c0055429951533612ef	longest	"[""William Malone (director)"", ""Scared to Death (1981 film)""]"	1	1	0	1	0.5714285714285715	1.0	1.0	0	432
+5a893c0055429951533612ef	direct	"[""Scared to Death (1981 film)"", ""William Malone (director)""]"	0	1	0	1	0.5714285714285715	1.0	1.0	136	432
+5a893c0055429951533612ef	roles	"[""William Malone (director)"", ""Scared to Death (1981 film)""]"	1	1	0	1	0.5714285714285715	1.0	1.0	206	432
+5ae4fb5c55429908b63264c8	longest	"[""Let's Active"", ""East Coast (train operating company)""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	351
+5ae4fb5c55429908b63264c8	direct	"[""Fishbone"", ""Let's Active""]"	0	1	1	1	0.5714285714285715	1.0	1.0	122	333
+5ae4fb5c55429908b63264c8	roles	"[""Fishbone"", ""Let's Active""]"	0	1	1	1	0.5714285714285715	1.0	1.0	192	333
+5a8d625a554299441c6b9fce	longest	"[""Columbia Metropolitan Airport"", ""Hilo International Airport""]"	0	1	1	1	0.888888888888889	1.0	1.0	0	322
+5a8d625a554299441c6b9fce	direct	"[""Columbia Metropolitan Airport"", ""Hilo International Airport""]"	0	1	1	1	0.888888888888889	1.0	1.0	129	322
+5a8d625a554299441c6b9fce	roles	"[""Columbia Metropolitan Airport"", ""Hilo International Airport""]"	0	1	1	1	0.888888888888889	1.0	1.0	249	322
+5a80903c5542996402f6a55d	longest	"[""Val Guest"", ""Asia Argento""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	390
+5a80903c5542996402f6a55d	direct	"[""Val Guest"", ""Asia Argento""]"	0	1	1	1	0.7499999999999999	1.0	1.0	148	390
+5a80903c5542996402f6a55d	roles	"[""Val Guest"", ""Asia Argento""]"	0	1	1	1	0.7499999999999999	1.0	1.0	218	390
+5ab4636d5542991751b4d757	longest	"[""Summer Magic"", ""Mother Carey's Chickens (film)""]"	1	1	0	0	0.5	1.0	1.0	0	365
+5ab4636d5542991751b4d757	direct	"[""Secrets of Life"", ""Summer Magic""]"	0	1	1	1	0.7499999999999999	1.0	1.0	129	338
+5ab4636d5542991751b4d757	roles	"[""Secrets of Life"", ""Summer Magic""]"	0	1	1	1	0.7499999999999999	1.0	1.0	199	338
+5a72c9725542994cef4bc407	longest	"[""French Air Force"", ""Jean-Pierre Haigneré""]"	0	1	0	1	0.5714285714285715	0.0	0.6666666666666666	0	363
+5a72c9725542994cef4bc407	direct	"[""Jean-Pierre Haigneré"", ""Patrick Baudry""]"	0	1	1	1	0.5714285714285715	0.0	0.6666666666666666	136	391
+5a72c9725542994cef4bc407	roles	"[""Jean-Pierre Haigneré"", ""Patrick Baudry""]"	0	1	1	1	0.5714285714285715	0.0	0.6666666666666666	206	391
+5abae3635542996cc5e49ede	longest	"[""The Family (Puzo novel)"", ""Mario Puzo""]"	1	1	0	0	0.5	0.0	0.8	0	304
+5abae3635542996cc5e49ede	direct	"[""Mario Puzo"", ""Bruce Jay Friedman""]"	0	1	1	1	0.7499999999999999	0.0	0.8	130	305
+5abae3635542996cc5e49ede	roles	"[""Mario Puzo"", ""Bruce Jay Friedman""]"	0	1	1	1	0.7499999999999999	0.0	0.8	252	305
+5a84babe5542991dd0999dbc	longest	"[""John Griffith Wray"", ""George F. Marion""]"	1	1	0	0	0.5	1.0	1.0	0	447
+5a84babe5542991dd0999dbc	direct	"[""Selvaraghavan"", ""John Griffith Wray""]"	0	1	1	1	0.7499999999999999	1.0	1.0	142	414
+5a84babe5542991dd0999dbc	roles	"[""Selvaraghavan"", ""John Griffith Wray""]"	0	1	1	1	0.7499999999999999	1.0	1.0	262	414
+5a72bc725542992359bc318e	longest	"[""Dave Coskunian"", ""Constantine Orbelian""]"	1	1	1	1	0.5714285714285715	1.0	1.0	0	366
+5a72bc725542992359bc318e	direct	"[""Dave Coskunian"", ""Constantine Orbelian""]"	0	1	1	1	0.5714285714285715	1.0	1.0	122	366
+5a72bc725542992359bc318e	roles	"[""Dave Coskunian"", ""Constantine Orbelian""]"	0	1	1	1	0.5714285714285715	1.0	1.0	244	366
+5ab5338455429942dd416022	longest	"[""Hyolyn"", ""Sistar19""]"	1	1	0	0	0.5	1.0	1.0	0	318
+5ab5338455429942dd416022	direct	"[""Alex Kapranos"", ""Hyolyn""]"	0	1	1	1	0.7499999999999999	1.0	1.0	125	318
+5ab5338455429942dd416022	roles	"[""Alex Kapranos"", ""Hyolyn""]"	0	1	1	1	0.7499999999999999	1.0	1.0	195	318
+5a78b0f25542990784727739	longest	"[""James Dewar (musician)"", ""Luca Prodan""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	387
+5a78b0f25542990784727739	direct	"[""James Dewar (musician)"", ""Luca Prodan""]"	0	1	1	1	0.5714285714285715	1.0	1.0	138	387
+5a78b0f25542990784727739	roles	"[""James Dewar (musician)"", ""Luca Prodan""]"	0	1	1	1	0.5714285714285715	1.0	1.0	258	387
+5ac514485542996feb3fe9f0	longest	"[""Rennae Stubbs"", ""Alicia Molik""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	342
+5ac514485542996feb3fe9f0	direct	"[""Rennae Stubbs"", ""Alicia Molik""]"	0	1	1	1	0.7499999999999999	1.0	1.0	127	342
+5ac514485542996feb3fe9f0	roles	"[""Rennae Stubbs"", ""Alicia Molik""]"	0	1	1	1	0.7499999999999999	1.0	1.0	249	342
+5ac55c415542993e66e82348	longest	"[""National Book Critics Circle"", ""Lucy Maud Montgomery""]"	0	1	0	0	0.25	0.0	0.6666666666666666	0	378
+5ac55c415542993e66e82348	direct	"[""Lucy Maud Montgomery"", ""William H. Gass""]"	0	1	1	1	0.7499999999999999	0.0	0.6666666666666666	133	418
+5ac55c415542993e66e82348	roles	"[""Lucy Maud Montgomery"", ""William H. Gass""]"	0	1	1	1	0.7499999999999999	0.0	0.6666666666666666	253	418
+5a8d32ae5542994ba4e3dc1d	longest	"[""Eleven Kinds of Loneliness"", ""Richard Yates (novelist)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	0	415
+5a8d32ae5542994ba4e3dc1d	direct	"[""Richard Yates (novelist)"", ""Italo Calvino""]"	0	1	1	1	0.5714285714285715	1.0	1.0	150	414
+5a8d32ae5542994ba4e3dc1d	roles	"[""Eleven Kinds of Loneliness"", ""Richard Yates (novelist)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	272	415
+5ac2376d55429964131be2ca	longest	"[""Bill Kaulitz"", ""Cristina Scabbia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	394
+5ac2376d55429964131be2ca	direct	"[""Tokio Hotel"", ""Bill Kaulitz""]"	0	1	0	0	0.5	1.0	1.0	130	369
+5ac2376d55429964131be2ca	roles	"[""Bill Kaulitz"", ""Cristina Scabbia""]"	1	1	1	1	0.7499999999999999	1.0	1.0	250	394
+5ab29c2c554299706120966e	longest	"[""Veruca Salt"", ""Louise Post""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	346
+5ab29c2c554299706120966e	direct	"[""Tilo Wolff"", ""Veruca Salt""]"	0	1	0	1	0.5714285714285715	1.0	1.0	119	353
+5ab29c2c554299706120966e	roles	"[""Veruca Salt"", ""Louise Post""]"	1	1	0	0	0.28571428571428575	1.0	1.0	241	346
+5a72ba835542992359bc318c	longest	"[""Summer Wars"", ""Henry Selick""]"	0	0	0	1	0.5	1.0	1.0	0	372
+5a72ba835542992359bc318c	direct	"[""Coraline"", ""Summer Wars""]"	0	0	0	1	0.5	1.0	1.0	122	352
+5a72ba835542992359bc318c	roles	"[""Coraline"", ""Summer Wars""]"	0	0	0	1	0.5	1.0	1.0	194	352
+5a74f4225542996c70cfae51	longest	"[""Blind Pilot"", ""The Connells""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	304
+5a74f4225542996c70cfae51	direct	"[""Blind Pilot"", ""The Connells""]"	0	1	1	1	0.7499999999999999	1.0	1.0	133	304
+5a74f4225542996c70cfae51	roles	"[""Blind Pilot"", ""The Connells""]"	0	1	1	1	0.7499999999999999	1.0	1.0	205	304
+5a745e5955429979e2882927	longest	"[""Ahmad ibn Hanbal"", ""Ibn Taymiyyah""]"	0	1	0	0	0.5	0.0	0.5714285714285715	0	542
+5a745e5955429979e2882927	direct	"[""Ibn Taymiyyah"", ""Ibn Yunus""]"	0	1	1	1	0.7499999999999999	0.0	0.5714285714285715	150	572
+5a745e5955429979e2882927	roles	"[""Ibn Taymiyyah"", ""Ibn Yunus""]"	0	1	1	1	0.7499999999999999	0.0	0.5714285714285715	294	572
+5ae0313955429942ec259c47	longest	"[""James Broughton"", ""Radical Faeries""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	318
+5ae0313955429942ec259c47	direct	"[""Sam Wanamaker"", ""James Broughton""]"	0	1	1	1	0.5714285714285715	1.0	1.0	131	396
+5ae0313955429942ec259c47	roles	"[""Sam Wanamaker"", ""James Broughton""]"	0	1	1	1	0.5714285714285715	1.0	1.0	201	396
+5a8c72815542995e66a475f4	longest	"[""Jarvis Cocker"", ""La Quinceañera (film)""]"	0	1	0	1	0.7499999999999999	0.0	0.8	0	348
+5a8c72815542995e66a475f4	direct	"[""The Big Melt"", ""La Quinceañera (film)""]"	0	1	1	1	0.7499999999999999	0.0	0.8	148	326
+5a8c72815542995e66a475f4	roles	"[""The Big Melt"", ""La Quinceañera (film)""]"	0	1	1	1	0.7499999999999999	0.0	0.8	290	326
+5abd53a055429933744ab772	longest	"[""Jo Kwon"", ""Paulette Carlson""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	408
+5abd53a055429933744ab772	direct	"[""2AM (band)"", ""Jo Kwon""]"	0	1	0	0	0.28571428571428575	1.0	1.0	128	373
+5abd53a055429933744ab772	roles	"[""Jo Kwon"", ""Paulette Carlson""]"	1	1	1	1	0.5714285714285715	1.0	1.0	198	408
+5ae0baf755429924de1b7161	longest	"[""Against Me!"", ""Punk rock""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	276
+5ae0baf755429924de1b7161	direct	"[""Against Me!"", ""Scanners (band)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	118	249
+5ae0baf755429924de1b7161	roles	"[""Against Me!"", ""Scanners (band)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	238	249
+5adef9e65542993a75d263ca	longest	"[""Garry Marshall"", ""Claude Autant-Lara""]"	0	1	1	1	0.5714285714285715	0.0	0.8	0	455
+5adef9e65542993a75d263ca	direct	"[""Garry Marshall"", ""Claude Autant-Lara""]"	0	1	1	1	0.5714285714285715	0.0	0.8	124	455
+5adef9e65542993a75d263ca	roles	"[""Garry Marshall"", ""Claude Autant-Lara""]"	1	1	1	1	0.5714285714285715	0.0	0.8	244	455
+5abeeb415542994516f4547f	longest	"[""Voronoi diagram"", ""Georgy Voronoy""]"	0	1	0	0	0.5	0.0	0.8	0	362
+5abeeb415542994516f4547f	direct	"[""Georgy Voronoy"", ""Yuri Linnik""]"	0	1	1	1	0.7499999999999999	0.0	0.8	134	374
+5abeeb415542994516f4547f	roles	"[""Voronoi diagram"", ""Georgy Voronoy""]"	1	1	0	0	0.5	0.0	0.8	204	362
+5ab3b59055429976abd1bcaf	longest	"[""Miracle Legion"", ""National Velvet""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	346
+5ab3b59055429976abd1bcaf	direct	"[""Miracle Legion"", ""National Velvet""]"	0	1	1	1	0.5714285714285715	1.0	1.0	130	346
+5ab3b59055429976abd1bcaf	roles	"[""Miracle Legion"", ""National Velvet""]"	0	1	1	1	0.5714285714285715	1.0	1.0	250	346
+5ab7aea255429928e1fe388e	longest	"[""Language magazine"", ""The Lady's Realm""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	391
+5ab7aea255429928e1fe388e	direct	"[""Damernas Värld"", ""The Lady's Realm""]"	0	1	1	1	0.5714285714285715	1.0	1.0	134	339
+5ab7aea255429928e1fe388e	roles	"[""Damernas Värld"", ""The Lady's Realm""]"	0	1	1	1	0.5714285714285715	1.0	1.0	256	339
+5adefa945542993a75d263cd	longest	"[""Rick Davies"", ""Anders Nyström""]"	0	1	1	1	0.5714285714285715	0.0	0.8	0	376
+5adefa945542993a75d263cd	direct	"[""Rick Davies"", ""Anders Nyström""]"	0	1	1	1	0.5714285714285715	0.0	0.8	122	376
+5adefa945542993a75d263cd	roles	"[""Rick Davies"", ""Anders Nyström""]"	1	1	1	1	0.5714285714285715	0.0	0.8	194	376
+5a8ca91a554299240d9c21c1	longest	"[""Carlos Saldanha"", ""Maya Deren""]"	1	1	1	1	0.7499999999999999	1.0	1.0	0	415
+5a8ca91a554299240d9c21c1	direct	"[""Carlos Saldanha"", ""Maya Deren""]"	0	1	1	1	0.7499999999999999	1.0	1.0	148	415
+5a8ca91a554299240d9c21c1	roles	"[""Carlos Saldanha"", ""Maya Deren""]"	1	1	1	1	0.7499999999999999	1.0	1.0	268	415
+5a8a32635542996c9b8d5e41	longest	"[""Probability theory"", ""Lev Schnirelmann""]"	0	1	0	1	0.5714285714285715	0.0	0.8	0	365
+5a8a32635542996c9b8d5e41	direct	"[""Lev Schnirelmann"", ""Yuri Linnik""]"	0	1	1	1	0.5714285714285715	0.0	0.8	128	413
+5a8a32635542996c9b8d5e41	roles	"[""Lev Schnirelmann"", ""Yuri Linnik""]"	0	1	1	1	0.5714285714285715	0.0	0.8	198	413
+5a8077605542996402f6a53c	longest	"[""Walt Disney Pictures"", ""Snowball Express""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	354
+5a8077605542996402f6a53c	direct	"[""Snowball Express"", ""Up (2009 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	149	355
+5a8077605542996402f6a53c	roles	"[""Snowball Express"", ""Up (2009 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	219	355
+5a80070c5542992e7d278de5	longest	"[""Sandy Cioffi"", ""Trembling Before G-d""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	331
+5a80070c5542992e7d278de5	direct	"[""Trembling Before G-d"", ""Sweet Crude""]"	0	1	1	1	0.5714285714285715	1.0	1.0	139	351
+5a80070c5542992e7d278de5	roles	"[""Trembling Before G-d"", ""Sweet Crude""]"	0	1	1	1	0.5714285714285715	1.0	1.0	209	351
+5ab2e4a45542992953946897	longest	"[""Tunisian Victory"", ""Triumph of the Will""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	376
+5ab2e4a45542992953946897	direct	"[""Tunisian Victory"", ""Triumph of the Will""]"	0	1	1	1	0.5714285714285715	1.0	1.0	124	376
+5ab2e4a45542992953946897	roles	"[""Tunisian Victory"", ""Triumph of the Will""]"	0	1	1	1	0.5714285714285715	1.0	1.0	196	376
+5a7f62b055429969796c1a22	longest	"[""Twin Tin Bots"", ""Philippe Keyaerts""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	306
+5a7f62b055429969796c1a22	direct	"[""Java (board game)"", ""Twin Tin Bots""]"	0	1	1	1	0.5714285714285715	1.0	1.0	134	323
+5a7f62b055429969796c1a22	roles	"[""Java (board game)"", ""Twin Tin Bots""]"	0	1	1	1	0.5714285714285715	1.0	1.0	206	323
+5abe3f0655429976d4830aa7	longest	"[""Eugene O'Neill"", ""Tennessee Williams""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	392
+5abe3f0655429976d4830aa7	direct	"[""Tennessee Williams"", ""Anita Shreve""]"	0	1	1	1	0.5714285714285715	1.0	1.0	143	351
+5abe3f0655429976d4830aa7	roles	"[""Eugene O'Neill"", ""Tennessee Williams""]"	1	1	0	0	0.28571428571428575	1.0	1.0	215	392
+5abe9f715542994516f453e2	longest	"[""Pavement (band)"", ""Stephen Malkmus""]"	0	1	0	0	0.22222222222222224	1.0	1.0	0	337
+5abe9f715542994516f453e2	direct	"[""Pavement (band)"", ""Wilco""]"	0	1	1	1	0.4444444444444445	1.0	1.0	126	329
+5abe9f715542994516f453e2	roles	"[""Pavement (band)"", ""Wilco""]"	0	1	1	1	0.4444444444444445	1.0	1.0	246	329
+5a9034f155429933b8a20497	longest	"[""In These Times"", ""Goldmine (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	304
+5a9034f155429933b8a20497	direct	"[""In These Times"", ""Goldmine (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	124	304
+5a9034f155429933b8a20497	roles	"[""In These Times"", ""Goldmine (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	246	304
+5a8aeaa755429950cd6afbdd	longest	"[""Little Big Man"", ""Rosario Castellanos""]"	0	1	0	0	0.25	0.0	0.8	0	379
+5a8aeaa755429950cd6afbdd	direct	"[""Rosario Castellanos"", ""Thomas Berger (novelist)""]"	0	1	1	1	0.7499999999999999	0.0	0.8	130	374
+5a8aeaa755429950cd6afbdd	roles	"[""Little Big Man"", ""Rosario Castellanos""]"	1	1	0	0	0.25	0.0	0.8	200	379
+5a77c9725542995d831812d3	longest	"[""A Thousand Acres"", ""T. E. Lawrence""]"	0	1	0	0	0.25	1.0	1.0	0	358
+5a77c9725542995d831812d3	direct	"[""T. E. Lawrence"", ""Jane Smiley""]"	0	1	1	1	0.7499999999999999	1.0	1.0	126	334
+5a77c9725542995d831812d3	roles	"[""A Thousand Acres"", ""T. E. Lawrence""]"	1	1	0	0	0.25	1.0	1.0	196	358
+5a7e209155429965cec5ea85	longest	"[""Patty Jenkins"", ""Vilgot Sjöman""]"	0	1	1	1	0.7499999999999999	0.0	0.6666666666666666	0	427
+5a7e209155429965cec5ea85	direct	"[""Patty Jenkins"", ""Vilgot Sjöman""]"	0	1	1	1	0.7499999999999999	0.0	0.6666666666666666	144	427
+5a7e209155429965cec5ea85	roles	"[""Patty Jenkins"", ""Vilgot Sjöman""]"	0	1	1	1	0.7499999999999999	0.0	0.6666666666666666	214	427
+5a7f51705542994857a766ec	longest	"[""Serve and volley"", ""Owen Davidson""]"	0	1	0	1	0.5	1.0	1.0	0	351
+5a7f51705542994857a766ec	direct	"[""Owen Davidson"", ""Jana Novotná""]"	0	1	1	1	0.7499999999999999	1.0	1.0	136	345
+5a7f51705542994857a766ec	roles	"[""Owen Davidson"", ""Jana Novotná""]"	0	1	1	1	0.7499999999999999	1.0	1.0	206	345
+5a746db255429979e288294e	longest	"[""Thomas Jefferson (Cleveland)"", ""University of Virginia""]"	0	1	0	0	0.5	1.0	1.0	0	345
+5a746db255429979e288294e	direct	"[""Pomona College"", ""University of Virginia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	136	340
+5a746db255429979e288294e	roles	"[""Pomona College"", ""University of Virginia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	206	340
+5ae1fa38554299234fd04380	longest	"[""Bridgewater State Hospital"", ""Titicut Follies""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	371
+5ae1fa38554299234fd04380	direct	"[""Titicut Follies"", ""The True Glory""]"	0	1	1	1	0.5714285714285715	1.0	1.0	130	383
+5ae1fa38554299234fd04380	roles	"[""Titicut Follies"", ""The True Glory""]"	0	1	1	1	0.5714285714285715	1.0	1.0	202	383
+5ab4256f5542991751b4d695	longest	"[""Porcupine Gold Rush"", ""Negus Mine""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	352
+5ab4256f5542991751b4d695	direct	"[""Negus Mine"", ""Dome Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	123	321
+5ab4256f5542991751b4d695	roles	"[""Negus Mine"", ""Dome Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	245	321
+5a85b3125542991dd0999e91	longest	"[""Los Naranjos, Honduras"", ""Lake Yojoa""]"	1	1	0	0	0.25	1.0	1.0	0	301
+5a85b3125542991dd0999e91	direct	"[""Lake Yojoa"", ""Lake Volta""]"	0	1	1	1	0.7499999999999999	1.0	1.0	119	303
+5a85b3125542991dd0999e91	roles	"[""Lake Yojoa"", ""Lake Volta""]"	0	1	1	1	0.7499999999999999	1.0	1.0	189	303
+5a80c67a554299260e20a154	longest	"[""Stations of the Elevated"", ""The Life and Times of Hank Greenberg""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	357
+5a80c67a554299260e20a154	direct	"[""Stations of the Elevated"", ""The Life and Times of Hank Greenberg""]"	0	1	1	1	0.5714285714285715	1.0	1.0	168	357
+5a80c67a554299260e20a154	roles	"[""Stations of the Elevated"", ""The Life and Times of Hank Greenberg""]"	1	1	1	1	0.5714285714285715	1.0	1.0	310	357
+5a7ff5ec5542994857a76871	longest	"[""Landseer (dog)"", ""Korean Jindo""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	316
+5a7ff5ec5542994857a76871	direct	"[""Landseer (dog)"", ""Korean Jindo""]"	0	1	1	1	0.5714285714285715	1.0	1.0	137	316
+5a7ff5ec5542994857a76871	roles	"[""Landseer (dog)"", ""Korean Jindo""]"	0	1	1	1	0.5714285714285715	1.0	1.0	207	316
+5a8c0a715542995e66a47537	longest	"[""Callirhoe (plant)"", ""Dischidia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	329
+5a8c0a715542995e66a47537	direct	"[""Callirhoe (plant)"", ""Dischidia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	131	329
+5a8c0a715542995e66a47537	roles	"[""Callirhoe (plant)"", ""Dischidia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	201	329
+5ac447385542991943173964	longest	"[""3OH!3"", ""Regina Spektor""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	341
+5ac447385542991943173964	direct	"[""3OH!3"", ""Regina Spektor""]"	0	1	1	1	0.7499999999999999	1.0	1.0	129	341
+5ac447385542991943173964	roles	"[""3OH!3"", ""Regina Spektor""]"	0	1	1	1	0.7499999999999999	1.0	1.0	251	341
+5abeecd25542994516f45487	longest	"[""Michael Frayn"", ""David Malouf""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	373
+5abeecd25542994516f45487	direct	"[""Michael Frayn"", ""David Malouf""]"	0	1	1	1	0.7499999999999999	1.0	1.0	134	373
+5abeecd25542994516f45487	roles	"[""Michael Frayn"", ""David Malouf""]"	1	1	1	1	0.7499999999999999	1.0	1.0	204	373
+5a7fee435542994857a7685b	longest	"[""Amigo Spiele"", ""GridIron Master""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	306
+5a7fee435542994857a7685b	direct	"[""GridIron Master"", ""Elfenland""]"	0	1	1	1	0.5714285714285715	1.0	1.0	133	338
+5a7fee435542994857a7685b	roles	"[""GridIron Master"", ""Elfenland""]"	0	1	1	1	0.5714285714285715	1.0	1.0	205	338
+5a8a4efc55429930ff3c0d97	longest	"[""Papaver"", ""Corokia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	331
+5a8a4efc55429930ff3c0d97	direct	"[""Papaver"", ""Corokia""]"	0	1	1	1	0.7499999999999999	1.0	1.0	118	331
+5a8a4efc55429930ff3c0d97	roles	"[""Papaver"", ""Corokia""]"	1	1	1	1	0.7499999999999999	1.0	1.0	238	331

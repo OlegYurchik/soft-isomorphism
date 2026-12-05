@@ -1,0 +1,8 @@
+{
+  "fallbacks": 62,
+  "common_pools_wall_s": 820.7847162029939,
+  "h11_graph_matching_wall_s": 12.580021180998301,
+  "kg_load_wall_s": 16.54065052201622,
+  "encoder_load_wall_s": 3.5235979789867997,
+  "both_rerankers_and_pool_io_wall_s": 0.4844270760077052
+}

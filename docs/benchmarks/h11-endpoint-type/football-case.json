@@ -1,0 +1,51 @@
+{
+  "id": "bf723dec7e589d680221acb0a04c19c0f1bd58fe614580918192d3f16fc362f0",
+  "anchors": [
+    "Soviet_Union_national_football_team",
+    "Moscow",
+    "FC_Torpedo_Moscow"
+  ],
+  "required_first_relations": [
+    [
+      "~team"
+    ],
+    [
+      "~placeOfBirth"
+    ],
+    [
+      "~clubs"
+    ]
+  ],
+  "individual_neighbour_counts": [
+    825,
+    1318,
+    489
+  ],
+  "all_three": [
+    "Aleksandr_Chumakov",
+    "Aleksandr_Medakin",
+    "Boris_Batanov",
+    "Boris_Pozdnyakov",
+    "Gennadi_Gusarov",
+    "Mikhail_Rushchinsky",
+    "Nikolai_Manoshin",
+    "Nikolai_Parshin",
+    "Nikolai_Savichev",
+    "Sergei_Prigoda",
+    "Vadim_Nikonov",
+    "Viktor_Shustikov",
+    "Vladimir_Shcherbakov",
+    "Vyacheslav_Andreyuk",
+    "Vyacheslav_Chanov",
+    "Vyacheslav_Marushko",
+    "Yevhen_Rudakov",
+    "Yuri_Falin"
+  ],
+  "retrieved_person": "Aleksandr_Borodkin",
+  "matches_all_three": false,
+  "team_relation": {
+    "query": "now plays for",
+    "predicate": "team",
+    "cosine": 0.3338669539184536
+  }
+}

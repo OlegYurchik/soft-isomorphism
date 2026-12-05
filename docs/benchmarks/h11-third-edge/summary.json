@@ -1,0 +1,170 @@
+{
+  "dev": {
+    "positive": 7,
+    "negative": 60,
+    "extraction_tokens": 30018,
+    "valid_graphs": 65,
+    "positive_stage_counts": {
+      "kg_witness": 4,
+      "generic_three": 2,
+      "three_grounded": 0,
+      "gold_grounded": 0,
+      "graph_ceiling": 0,
+      "all_names_visible": 2,
+      "all_names_in_shortlist": 2
+    },
+    "arms": {
+      "single": {
+        "exact": 0,
+        "positive_issued": 0,
+        "negative_issued": 0
+      },
+      "uniform35": {
+        "exact": 0,
+        "positive_issued": 0,
+        "negative_issued": 0
+      },
+      "uniform20": {
+        "exact": 0,
+        "positive_issued": 0,
+        "negative_issued": 0
+      },
+      "complete": {
+        "exact": 0,
+        "positive_issued": 0,
+        "negative_issued": 0
+      },
+      "names": {
+        "exact": 2,
+        "positive_issued": 3,
+        "negative_issued": 6
+      },
+      "words": {
+        "exact": 2,
+        "positive_issued": 3,
+        "negative_issued": 6
+      },
+      "context": {
+        "exact": 2,
+        "positive_issued": 3,
+        "negative_issued": 6
+      }
+    },
+    "paired": {
+      "complete_vs_single": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "complete_vs_uniform35": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "complete_vs_uniform20": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "context_vs_names": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "context_vs_words": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      }
+    }
+  },
+  "train": {
+    "positive": 60,
+    "negative": 60,
+    "extraction_tokens": 54352,
+    "valid_graphs": 111,
+    "positive_stage_counts": {
+      "kg_witness": 60,
+      "generic_three": 16,
+      "three_grounded": 5,
+      "gold_grounded": 3,
+      "graph_ceiling": 2,
+      "all_names_visible": 19,
+      "all_names_in_shortlist": 18
+    },
+    "arms": {
+      "single": {
+        "exact": 0,
+        "positive_issued": 3,
+        "negative_issued": 0
+      },
+      "uniform35": {
+        "exact": 0,
+        "positive_issued": 3,
+        "negative_issued": 0
+      },
+      "uniform20": {
+        "exact": 0,
+        "positive_issued": 3,
+        "negative_issued": 0
+      },
+      "complete": {
+        "exact": 0,
+        "positive_issued": 3,
+        "negative_issued": 0
+      },
+      "names": {
+        "exact": 8,
+        "positive_issued": 33,
+        "negative_issued": 7
+      },
+      "words": {
+        "exact": 8,
+        "positive_issued": 33,
+        "negative_issued": 7
+      },
+      "context": {
+        "exact": 9,
+        "positive_issued": 33,
+        "negative_issued": 7
+      }
+    },
+    "paired": {
+      "complete_vs_single": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "complete_vs_uniform35": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "complete_vs_uniform20": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "context_vs_names": {
+        "wins": 2,
+        "losses": 1,
+        "p": 1.0,
+        "no_more_negative": true
+      },
+      "context_vs_words": {
+        "wins": 2,
+        "losses": 1,
+        "p": 1.0,
+        "no_more_negative": true
+      }
+    }
+  }
+}

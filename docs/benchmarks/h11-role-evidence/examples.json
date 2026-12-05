@@ -1,0 +1,180 @@
+{
+  "87241df96": {
+    "claim": "A member of parliament was born in Faversham and served in the Grenadier Guards and his Alma mater is Magdalene College, Cambridge.",
+    "centre": "Adam_Holloway",
+    "arms": {
+      "base": [
+        [
+          "Adam_Holloway",
+          "almaMater",
+          "Magdalene_College,_Cambridge"
+        ],
+        [
+          "Adam_Holloway",
+          "birthPlace",
+          "Faversham"
+        ],
+        [
+          "Adam_Holloway",
+          "militaryBranch",
+          "Grenadier_Guards"
+        ]
+      ],
+      "claim": [
+        [
+          "Adam_Holloway",
+          "almaMater",
+          "Magdalene_College,_Cambridge"
+        ],
+        [
+          "Adam_Holloway",
+          "birthPlace",
+          "Faversham"
+        ],
+        [
+          "Adam_Holloway",
+          "militaryBranch",
+          "Grenadier_Guards"
+        ],
+        [
+          "Adam_Holloway",
+          "placeOfBirth",
+          "\"Faversham, Kent\""
+        ]
+      ],
+      "role": [
+        [
+          "Adam_Holloway",
+          "almaMater",
+          "Magdalene_College,_Cambridge"
+        ],
+        [
+          "Adam_Holloway",
+          "birthPlace",
+          "Faversham"
+        ],
+        [
+          "Adam_Holloway",
+          "militaryBranch",
+          "Grenadier_Guards"
+        ],
+        [
+          "Adam_Holloway",
+          "office",
+          "Member_of_parliament"
+        ]
+      ],
+      "role_properties": [
+        [
+          "Adam_Holloway",
+          "almaMater",
+          "Magdalene_College,_Cambridge"
+        ],
+        [
+          "Adam_Holloway",
+          "birthPlace",
+          "Faversham"
+        ],
+        [
+          "Adam_Holloway",
+          "militaryBranch",
+          "Grenadier_Guards"
+        ],
+        [
+          "Adam_Holloway",
+          "office",
+          "Member_of_parliament"
+        ]
+      ]
+    }
+  },
+  "f18553d5b": {
+    "claim": "A president, who was born in Mendoza, Argentina, belonged to the Justicialist Party and was succeeded by Isaac Rojas.",
+    "centre": "Alberto_Teisaire",
+    "arms": {
+      "base": [
+        [
+          "Alberto_Teisaire",
+          "party",
+          "Justicialist_Party"
+        ],
+        [
+          "Alberto_Teisaire",
+          "placeOfBirth",
+          "Mendoza,_Argentina"
+        ],
+        [
+          "Alberto_Teisaire",
+          "successor",
+          "Isaac_Rojas"
+        ]
+      ],
+      "claim": [
+        [
+          "Alberto_Teisaire",
+          "party",
+          "Justicialist_Party"
+        ],
+        [
+          "Alberto_Teisaire",
+          "placeOfBirth",
+          "Mendoza,_Argentina"
+        ],
+        [
+          "Alberto_Teisaire",
+          "successor",
+          "Isaac_Rojas"
+        ],
+        [
+          "Alberto_Teisaire",
+          "birthPlace",
+          "Mendoza,_Argentina"
+        ]
+      ],
+      "role": [
+        [
+          "Alberto_Teisaire",
+          "party",
+          "Justicialist_Party"
+        ],
+        [
+          "Alberto_Teisaire",
+          "placeOfBirth",
+          "Mendoza,_Argentina"
+        ],
+        [
+          "Alberto_Teisaire",
+          "successor",
+          "Isaac_Rojas"
+        ],
+        [
+          "Alberto_Teisaire",
+          "president",
+          "Juan_Per\u00f3n"
+        ]
+      ],
+      "role_properties": [
+        [
+          "Alberto_Teisaire",
+          "party",
+          "Justicialist_Party"
+        ],
+        [
+          "Alberto_Teisaire",
+          "placeOfBirth",
+          "Mendoza,_Argentina"
+        ],
+        [
+          "Alberto_Teisaire",
+          "successor",
+          "Isaac_Rojas"
+        ],
+        [
+          "Alberto_Teisaire",
+          "profession",
+          "Rear_admiral"
+        ]
+      ]
+    }
+  }
+}

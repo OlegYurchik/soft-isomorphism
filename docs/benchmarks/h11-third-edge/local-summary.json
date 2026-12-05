@@ -1,0 +1,80 @@
+{
+  "positive": 60,
+  "negative": 60,
+  "names": {
+    "classifications": {
+      "exact": 32,
+      "same_centre_other_relation": 19,
+      "birth_death_alias": 5,
+      "no_proof": 1,
+      "different_centre": 3
+    },
+    "positive_issued": 59,
+    "negative_issued": 0
+  },
+  "words": {
+    "classifications": {
+      "exact": 35,
+      "same_centre_other_relation": 17,
+      "birth_death_alias": 5,
+      "no_proof": 1,
+      "different_centre": 2
+    },
+    "positive_issued": 59,
+    "negative_issued": 0
+  },
+  "context": {
+    "classifications": {
+      "exact": 25,
+      "same_centre_other_relation": 27,
+      "birth_death_alias": 7,
+      "no_proof": 1
+    },
+    "positive_issued": 59,
+    "negative_issued": 0
+  },
+  "local_words": {
+    "classifications": {
+      "exact": 35,
+      "same_centre_other_relation": 17,
+      "birth_death_alias": 5,
+      "no_proof": 1,
+      "different_centre": 2
+    },
+    "positive_issued": 59,
+    "negative_issued": 0
+  },
+  "local_context": {
+    "classifications": {
+      "exact": 31,
+      "same_centre_other_relation": 22,
+      "birth_death_alias": 5,
+      "no_proof": 1,
+      "different_centre": 1
+    },
+    "positive_issued": 59,
+    "negative_issued": 0
+  },
+  "local_vs": {
+    "names": {
+      "wins": 6,
+      "losses": 7,
+      "p": 1.0
+    },
+    "words": {
+      "wins": 3,
+      "losses": 7,
+      "p": 0.34375
+    },
+    "context": {
+      "wins": 7,
+      "losses": 1,
+      "p": 0.0703125
+    },
+    "local_words": {
+      "wins": 3,
+      "losses": 7,
+      "p": 0.34375
+    }
+  }
+}

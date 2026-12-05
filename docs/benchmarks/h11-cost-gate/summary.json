@@ -1,0 +1,335 @@
+{
+  "cost_threshold": 0.6833049203167568,
+  "binary_default": "TRUE",
+  "results": {
+    "dev": {
+      "B1": {
+        "correct": 295,
+        "wrong": 41,
+        "unknown": 164,
+        "answered_accuracy": 0.8779761904761905,
+        "tokens": 507598,
+        "extra_tokens": 0
+      },
+      "H11": {
+        "correct": 334,
+        "wrong": 54,
+        "unknown": 112,
+        "answered_accuracy": 0.8608247422680413,
+        "tokens": 529075,
+        "extra_tokens": 21477
+      },
+      "gate": {
+        "correct": 334,
+        "wrong": 54,
+        "unknown": 112,
+        "answered_accuracy": 0.8608247422680413,
+        "tokens": 528404,
+        "extra_tokens": 20806
+      },
+      "n": 500,
+      "full_vs_b1": {
+        "wins": 39,
+        "losses": 0,
+        "p": 3.637978807091713e-12
+      },
+      "saved_reader_calls": 5,
+      "avoided_wrong": 0,
+      "lost_correct": 0,
+      "pass_gate": false,
+      "forced_correct": {
+        "B1": 393,
+        "H11": 398
+      },
+      "forced_h11_vs_b1": {
+        "wins": 17,
+        "losses": 12,
+        "p": 0.45825831964612007
+      },
+      "fallback_vs_gold": {
+        "TRUE": {
+          "TRUE": 22,
+          "FALSE": 1
+        },
+        "FALSE": {
+          "TRUE": 12,
+          "FALSE": 17
+        },
+        "UNKNOWN": {
+          "TRUE": 64,
+          "FALSE": 48
+        }
+      },
+      "pinned": {
+        "correct": 322,
+        "wrong": 51,
+        "unknown": 127,
+        "answered_accuracy": 0.8632707774798928,
+        "tokens": 524685,
+        "extra_tokens": 17087,
+        "conflicts": 66,
+        "vs_h11": {
+          "wins": 2,
+          "losses": 14,
+          "p": 0.004180908203125
+        }
+      }
+    },
+    "test": {
+      "B1": {
+        "correct": 293,
+        "wrong": 54,
+        "unknown": 153,
+        "answered_accuracy": 0.8443804034582133,
+        "tokens": 512021,
+        "extra_tokens": 0
+      },
+      "H11": {
+        "correct": 325,
+        "wrong": 69,
+        "unknown": 106,
+        "answered_accuracy": 0.8248730964467005,
+        "tokens": 532106,
+        "extra_tokens": 20085
+      },
+      "gate": {
+        "correct": 325,
+        "wrong": 69,
+        "unknown": 106,
+        "answered_accuracy": 0.8248730964467005,
+        "tokens": 531615,
+        "extra_tokens": 19594
+      },
+      "n": 500,
+      "full_vs_b1": {
+        "wins": 32,
+        "losses": 0,
+        "p": 4.656612873077393e-10
+      },
+      "saved_reader_calls": 4,
+      "avoided_wrong": 0,
+      "lost_correct": 0,
+      "pass_gate": false,
+      "forced_correct": {
+        "B1": 378,
+        "H11": 383
+      },
+      "forced_h11_vs_b1": {
+        "wins": 20,
+        "losses": 15,
+        "p": 0.49955983320251107
+      },
+      "fallback_vs_gold": {
+        "TRUE": {
+          "TRUE": 12
+        },
+        "FALSE": {
+          "FALSE": 20,
+          "TRUE": 15
+        },
+        "UNKNOWN": {
+          "FALSE": 48,
+          "TRUE": 58
+        }
+      }
+    },
+    "external": {
+      "B1": {
+        "correct": 58,
+        "wrong": 6,
+        "unknown": 36,
+        "answered_accuracy": 0.90625,
+        "tokens": 101511,
+        "extra_tokens": 0
+      },
+      "H11": {
+        "correct": 66,
+        "wrong": 11,
+        "unknown": 23,
+        "answered_accuracy": 0.8571428571428571,
+        "tokens": 106264,
+        "extra_tokens": 4753
+      },
+      "gate": {
+        "correct": 66,
+        "wrong": 11,
+        "unknown": 23,
+        "answered_accuracy": 0.8571428571428571,
+        "tokens": 106264,
+        "extra_tokens": 4753
+      },
+      "n": 100,
+      "full_vs_b1": {
+        "wins": 8,
+        "losses": 0,
+        "p": 0.0078125
+      },
+      "saved_reader_calls": 0,
+      "avoided_wrong": 0,
+      "lost_correct": 0,
+      "pass_gate": false,
+      "forced_correct": {
+        "B1": 79,
+        "H11": 78
+      },
+      "forced_h11_vs_b1": {
+        "wins": 4,
+        "losses": 5,
+        "p": 1.0
+      },
+      "fallback_vs_gold": {
+        "TRUE": {
+          "TRUE": 4
+        },
+        "FALSE": {
+          "TRUE": 5,
+          "FALSE": 4
+        },
+        "UNKNOWN": {
+          "TRUE": 12,
+          "FALSE": 11
+        }
+      },
+      "external_runs": [
+        {
+          "correct": 75,
+          "h11_vs_ref": {
+            "wins": 13,
+            "losses": 22,
+            "p": 0.17546524899080396
+          },
+          "binary_h11_vs_ref": {
+            "wins": 20,
+            "losses": 17,
+            "p": 0.7428293587290682
+          }
+        },
+        {
+          "correct": 72,
+          "h11_vs_ref": {
+            "wins": 15,
+            "losses": 21,
+            "p": 0.40503224614076316
+          },
+          "binary_h11_vs_ref": {
+            "wins": 22,
+            "losses": 16,
+            "p": 0.417692190836533
+          }
+        },
+        {
+          "correct": 72,
+          "h11_vs_ref": {
+            "wins": 13,
+            "losses": 19,
+            "p": 0.37708558747544885
+          },
+          "binary_h11_vs_ref": {
+            "wins": 19,
+            "losses": 13,
+            "p": 0.37708558747544885
+          }
+        }
+      ]
+    },
+    "external_new": {
+      "B1": {
+        "correct": 53,
+        "wrong": 6,
+        "unknown": 34,
+        "answered_accuracy": 0.8983050847457628,
+        "tokens": 93891,
+        "extra_tokens": 0
+      },
+      "H11": {
+        "correct": 61,
+        "wrong": 11,
+        "unknown": 21,
+        "answered_accuracy": 0.8472222222222222,
+        "tokens": 98283,
+        "extra_tokens": 4392
+      },
+      "gate": {
+        "correct": 61,
+        "wrong": 11,
+        "unknown": 21,
+        "answered_accuracy": 0.8472222222222222,
+        "tokens": 98283,
+        "extra_tokens": 4392
+      },
+      "n": 93,
+      "full_vs_b1": {
+        "wins": 8,
+        "losses": 0,
+        "p": 0.0078125
+      },
+      "saved_reader_calls": 0,
+      "avoided_wrong": 0,
+      "lost_correct": 0,
+      "pass_gate": false,
+      "forced_correct": {
+        "B1": 73,
+        "H11": 72
+      },
+      "forced_h11_vs_b1": {
+        "wins": 4,
+        "losses": 5,
+        "p": 1.0
+      },
+      "fallback_vs_gold": {
+        "TRUE": {
+          "TRUE": 4
+        },
+        "FALSE": {
+          "TRUE": 5,
+          "FALSE": 4
+        },
+        "UNKNOWN": {
+          "FALSE": 10,
+          "TRUE": 11
+        }
+      },
+      "external_runs": [
+        {
+          "correct": 69,
+          "h11_vs_ref": {
+            "wins": 12,
+            "losses": 20,
+            "p": 0.21532714972272515
+          },
+          "binary_h11_vs_ref": {
+            "wins": 19,
+            "losses": 16,
+            "p": 0.7358788008568808
+          }
+        },
+        {
+          "correct": 66,
+          "h11_vs_ref": {
+            "wins": 14,
+            "losses": 19,
+            "p": 0.48685024166479707
+          },
+          "binary_h11_vs_ref": {
+            "wins": 21,
+            "losses": 15,
+            "p": 0.40503224614076316
+          }
+        },
+        {
+          "correct": 66,
+          "h11_vs_ref": {
+            "wins": 12,
+            "losses": 17,
+            "p": 0.45825831964612007
+          },
+          "binary_h11_vs_ref": {
+            "wins": 18,
+            "losses": 12,
+            "p": 0.361594608053565
+          }
+        }
+      ]
+    }
+  }
+}

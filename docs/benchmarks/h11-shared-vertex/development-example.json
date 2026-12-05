@@ -1,0 +1,85 @@
+{
+  "id": "2d8df5aa7939d52d846adbeb848516a8c030b6c5d2b6148de64da0bf9c2c1e6c",
+  "text": "An astronaut, who was born in British Hong Kong on October 17th, 1933 retired 1969-09-01.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n0",
+        "label": "1969-09-01"
+      },
+      {
+        "id": "n1",
+        "label": "astronaut"
+      },
+      {
+        "id": "n2",
+        "label": "british hong kong"
+      },
+      {
+        "id": "n3",
+        "label": "october 17th, 1933"
+      }
+    ],
+    "edges": [
+      {
+        "source": "n1",
+        "relation": "born in",
+        "target": "n2",
+        "polarity": "positive",
+        "confidence": 1.0
+      },
+      {
+        "source": "n1",
+        "relation": "born on",
+        "target": "n3",
+        "polarity": "positive",
+        "confidence": 1.0
+      },
+      {
+        "source": "n1",
+        "relation": "retired",
+        "target": "n0",
+        "polarity": "positive",
+        "confidence": 1.0
+      }
+    ]
+  },
+  "candidate_ids": {
+    "n0": [
+      "\"1969-09-01\""
+    ],
+    "n1": [
+      "Astronaut",
+      "Astronauta",
+      "\"Astronaut\"",
+      "\"Astronauta\"",
+      "\"Astronauts\""
+    ],
+    "n2": [
+      "British_Hong_Kong",
+      "\"British Hong Kong\"",
+      "\"Hong Kong, British Hong Kong\"",
+      "\"British Hong Kong and proximity\"",
+      "British_Honduras"
+    ],
+    "n3": [
+      "October_1933",
+      "\"October 1933\"",
+      "October_1930",
+      "October_1931",
+      "October_1932"
+    ]
+  },
+  "h11_facts": [
+    {
+      "source": "Astronauta",
+      "relation": "class",
+      "target": "Insect"
+    },
+    {
+      "source": "Astronauta",
+      "relation": "family",
+      "target": "Olethreutinae"
+    }
+  ]
+}

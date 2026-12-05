@@ -1,0 +1,897 @@
+[
+  {
+    "id": "abb297f017cd01279340ddcc161de9542cc11a7f29d0fe1cf247ddbd3c58ea81",
+    "anchors": [
+      "A.S._Gubbio_1910",
+      "Gao_Jixing"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "25a25c3233294480ab8d53ffbeabfadf25b13dabd8c3664426bcee620a0f61b4",
+    "anchors": [
+      "\"21.2\"",
+      "Finland"
+    ],
+    "annotated_centres": [
+      "Aleksey_Chirikov_(icebreaker)"
+    ]
+  },
+  {
+    "id": "816bdecf38604890b1d0cb3638556d2c932eea962e6485e466d6ee30dcd4f0b3",
+    "anchors": [
+      "\"414741\"",
+      "\"Cleveland, Ohio 44114\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "aa6ad4029d0863765ca520f8c8c43e8524faf851fc58df5ed298fdac957fb80d",
+    "anchors": [
+      "\"1911-01-01\"",
+      "The_Fiendish_Plot_of_Dr._Fu_Manchu"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "ee57e69015ca8df0b3cc52dfd137c5cd03ead373ff68821280c93e2b617a85f5",
+    "anchors": [
+      "\"Julius Berger\"",
+      "Al-Quwa_Al-Jawiya"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e89e6e8d412f39c08af40132a00c2423549a30d0c1c96e74dd93f59b3597282c",
+    "anchors": [
+      "Aleksandr_Chumakov",
+      "Ivo_Komšić"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "55682da6076f10d5ce822585d139420705e2f4001443251007e7a2cbe95a4e8f",
+    "anchors": [
+      "\"88002539\"",
+      "Denali_National_Park_and_Preserve"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "bd4272b72e370d73f03d07ce288d2cbe3a42dd2b5fb1eb0207ee0de20533dbc6",
+    "anchors": [
+      "\"113.93874698587578\"",
+      "\"1777539\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "312020cce28e174ac64ac5cf21b8352e29638f22dd09f08162f8762e6ee5670f",
+    "anchors": [
+      "\"1905-03-04\"",
+      "Agnes_Ward_White"
+    ],
+    "annotated_centres": [
+      "Albert_B._White"
+    ]
+  },
+  {
+    "id": "f61411d8cecbddf13d59bedac695ae830517dbd52887724e43ba28bfa43f0984",
+    "anchors": [
+      "Lazio",
+      "Tomato"
+    ],
+    "annotated_centres": [
+      "Amatriciana_sauce"
+    ]
+  },
+  {
+    "id": "4a332f19723874ca7a9e188e48fe76bf0acdd2c36e1724481ef029b9e1a74d79",
+    "anchors": [
+      "Colombian_cuisine",
+      "Lemon"
+    ],
+    "annotated_centres": [
+      "Bandeja_paisa"
+    ]
+  },
+  {
+    "id": "3edd66665cb5d3e67e10ddc00bb4b15bc4621a4339736eaf67b5241ffda2008b",
+    "anchors": [
+      "Dick_Dillin",
+      "Len_Wein"
+    ],
+    "annotated_centres": [
+      "Aurakles",
+      "Libra_(DC_Comics)"
+    ]
+  },
+  {
+    "id": "fd2e35946356e4415b656ba33ea986c72be3d08e8d0eec5485eced4679ff9ef3",
+    "anchors": [
+      "\"2989.0\"",
+      "\"Bad Waltersdorf\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "47ea0dd48958f7c88b4bcdf7d7159486821f22db64f8e540dca086d5078c0154",
+    "anchors": [
+      "Clavette",
+      "Laura_Boldrini"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "6e64dc2ad02c85aa397c4081eb91b89306e949ba876740896a6176382130f602",
+    "anchors": [
+      "Frederick_County,_Maryland",
+      "William_S._Greene"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "80508ecf1f32afb081ca6d90936f30673f3c92c018f2a2e6e891d39e6cedd972",
+    "anchors": [
+      "\"1907-07-11\"",
+      "Historic_districts_in_the_United_States"
+    ],
+    "annotated_centres": [
+      "14th_New_Jersey_Volunteer_Infantry_Monument"
+    ]
+  },
+  {
+    "id": "a0c514e55f8d76bf5da5f1e4c1ea03c976be67c080d60cfc0ae86e966996be68",
+    "anchors": [
+      "A.C._Lumezzane",
+      "F.C._Bari_1908"
+    ],
+    "annotated_centres": [
+      "Michele_Marcolini"
+    ]
+  },
+  {
+    "id": "70dcae10c3608d97049782d191a413d71e7c7cd59be15843a25f9c40e3c49ce5",
+    "anchors": [
+      "A_Heartbeat_Away",
+      "United_Kingdom"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "d6a4afe49ff59ded69e18095af268e61e5037eb0c2d142f2e09e1e3de6aad85e",
+    "anchors": [
+      "\"1942-01-01\"",
+      "University_of_Cambridge"
+    ],
+    "annotated_centres": [
+      "Brandon_Carter"
+    ]
+  },
+  {
+    "id": "bdfe618d2399787fe9ba70173737982ef4029f6a35e31e938667276a98d0b79f",
+    "anchors": [
+      "\"STV\"",
+      "Rafael_Briceño"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9f25cf3ede389927c97b0eb02f20c38faf02cad66239dddadcd866eb102cb761",
+    "anchors": [
+      "Fish_Hooks",
+      "Saab_9000"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "b2dcc7937a7698b9706873f76c3379161a848383eec8c8513992124610641d34",
+    "anchors": [
+      "Cinemax",
+      "The_Vicar_of_Dibley"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "acbf020b201176d3f9742b6885ccbb33ae5aa653f0a6e47f70d1c80b190c42f8",
+    "anchors": [
+      "\"1985\"",
+      "\"45\""
+    ],
+    "annotated_centres": [
+      "200_Public_Square"
+    ]
+  },
+  {
+    "id": "e4aa3b257be48f959b7cfc95cb786503ceb2efcd110825f413c418e5c04b6b5f",
+    "anchors": [
+      "\"89.0\"",
+      "\"Tarter\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9a9e4411d16c448a13be1dae7723dd6263b99a4347389e765b8fc7c0cef384fc",
+    "anchors": [
+      "\"210.922\"",
+      "\"Annex: 290 Brighton Road\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9e69d2fc513b55f65f1ccfe453f11b0c6dea7f56ea02d1032689e763e1b515f0",
+    "anchors": [
+      "\"11.5\"",
+      "\"418476000000.0\""
+    ],
+    "annotated_centres": [
+      "1147_Stavropolis"
+    ]
+  },
+  {
+    "id": "69323528b9d26d1b2a84878b58f5ca938c6a9ddd75153821a67cf6e795b7de49",
+    "anchors": [
+      "\"Čekanice\"",
+      "Bananaman"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "44e6685505bdccdb52bf902c3ee44e28398674cc542bd6622531076ea9afa1d5",
+    "anchors": [
+      "Accademia_di_Architettura_di_Mendrisio",
+      "Johann_Schneider-Ammann"
+    ],
+    "annotated_centres": [
+      "Switzerland"
+    ]
+  },
+  {
+    "id": "3732499536057c2a3e43e2b4c14ee20cab8ee8be0f29af61d90bdf4885f7d881",
+    "anchors": [
+      "\"2005215942\"",
+      "\"Acta Math. Hungar.\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "eaa43d229d9e2a0d9fd58951b844a2adfaf4fac735ef7e8a629580dda02de3da",
+    "anchors": [
+      "Lancia_Thema",
+      "Meteor_(automobile)"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "a36c38d7b501e5dde84855742ffe8aeeb7c22aea77790abbd58c7f0ccff920aa",
+    "anchors": [
+      "\"2967.6\"",
+      "\"Sarah Teale\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e5fc154cfe649f692f3a9ea150bbf0c4983fc4906752bc3a41290774b6bb47f0",
+    "anchors": [
+      "\"570.7362107574435\"",
+      "Juan_Nolasco"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "a124d42f68187f91db86039ae2c063575d6af4bcf94e84f2664df135a5a0221d",
+    "anchors": [
+      "Antioquia_Department",
+      "Canton_of_Geneva"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "d22edcfbe1fa9921fa4b2702a4383a088a3320bc24b03a2e81b389ca5b233cf3",
+    "anchors": [
+      "Death_on_a_Factory_Farm",
+      "KCIX"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "f0266a726ef206aad2a0792bee20ed33a734be0bdfb2f0511634288e20e6522a",
+    "anchors": [
+      "\"Hüseyin Bütüner and Hilmi Güner\"",
+      "Azerbaijan"
+    ],
+    "annotated_centres": [
+      "Baku_Turkish_Martyrs'_Memorial"
+    ]
+  },
+  {
+    "id": "30615230aeedbccf09e19080b26380dd6a3b5f7d0ffacd38eaee87a1f5f982d8",
+    "anchors": [
+      "\"Vice President\"",
+      "Hypermarcas"
+    ],
+    "annotated_centres": [
+      "Brazil"
+    ]
+  },
+  {
+    "id": "aa9879327448935deed27be3ad4dfcb50c26d217786dd7f995895337a56989eb",
+    "anchors": [
+      "\"1588-2632\"",
+      "\"Afr. J. AIDS Res.\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "b72284f30e6337804b4f51d20dc003dc7ba6429becc3b2134228370da77559fd",
+    "anchors": [
+      "\"Water Management\"",
+      "Arrabbiata_sauce"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e0cd5fe0d14f2a1610119a4eb00827a6dcde24b14abb4f37e29d2c4604e5405c",
+    "anchors": [
+      "\"83.0\"",
+      "\"Prof. dr hab. Zdzisław Pietrzyk\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "33cd417cf6db9ce57bdf3f71ac7d84b6d3fe2578cfe5d05e86001cce6f5de6a6",
+    "anchors": [
+      "English_Without_Tears",
+      "Playa_del_Rey,_Los_Angeles"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e758b34e2897cbdee35f3ab0b450b0fe2b50e7bb4560ae8c31427226a47a5078",
+    "anchors": [
+      "\"North Salem\"",
+      "Pharmaceuticals"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "a1ee7b1bc2da73bace546d21bde264b6cedf69a251f38c7a22696c76a7bcb1c2",
+    "anchors": [
+      "\"Tom Simon\"",
+      "\"William Cran\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "b7cd8d805d0f34eb6f7a910b6d90d249fd56eaeb34fa00b6db3e7f11f003143a",
+    "anchors": [
+      "FK_Timok",
+      "Italian_language"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "949e26761e5648f5ce2f31e6257318ce06da0ae96a440e4692cfc53d9e4e09bf",
+    "anchors": [
+      "\"1604.0\"",
+      "\"Governator\""
+    ],
+    "annotated_centres": [
+      "Ciudad_Ayala"
+    ]
+  },
+  {
+    "id": "699b91ddb9090a47d9773a410bb6c81201f29ab073073a7ab528882808cc3f27",
+    "anchors": [
+      "\"13750\"",
+      "\"1996\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "c835035c0465b4783df08e9109bba05deaa477080dbab55f1a94ee05158dcf2b",
+    "anchors": [
+      "\"1886-01-01\"",
+      "1921_Pala"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "f70f86a6335e118990b2f831ca851f83c205b1e2b408cdbdd59d9ed55b85b533",
+    "anchors": [
+      "\"1983-10-03\"",
+      "Jim_Mathers"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "c5f715dd02abfb62dea8f7663a28fce0e1b8af2a319150cf39d400ea8ee57202",
+    "anchors": [
+      "\"Sarah Wollaston\"",
+      "Pacific_Standard_Time_Zone"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "4869a1981ac63f27b34cd46b20bc4075648f280b42ba64ea765392236bd1da1b",
+    "anchors": [
+      "\"June 1981\"",
+      "Vostok_6"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "84069266925e6e7b91071346db77230cc716f9a9e34efcc4c76b910efa5e24d5",
+    "anchors": [
+      "\"2001-01-01\"",
+      "\"Yancey Mills\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "ebc74f6de6dd366679d88f743de751c7ba7d9721b8b1f9ac215af5f63f86eb10",
+    "anchors": [
+      "\"Maryland\"",
+      "Chris_Burdette"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "77433616e3c5ebc006e655dc11184afd4b3dbcb6ab87b5032e60176c01a36521",
+    "anchors": [
+      "\"Citrus\"",
+      "Stargazy_pie"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "bef1e611bc3480644dcb94b51c6308f959db4372fc4b621dc3a0ceca03d465ae",
+    "anchors": [
+      "\"2900.0\"",
+      "Pakistan"
+    ],
+    "annotated_centres": [
+      "Allama_Iqbal_International_Airport"
+    ]
+  },
+  {
+    "id": "8b10397c7cdc49cc083d2071a27648688ad07e5ed88943d642d4de8bdf5724ba",
+    "anchors": [
+      "\"Tara Butters\"",
+      "BBC"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "66b07425b3d62af54dd30e650c1a7241abb7f643ffc8592fd5afdbc8189c42d1",
+    "anchors": [
+      "\"Vietnam, Cambodia\"",
+      "Fried_egg"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "fbc8a4982a87a4454423a563e486ef17668e0c8f4ad7a0c6c5d2918bfbb040ba",
+    "anchors": [
+      "Cosmic_string",
+      "General_relativity"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e87ace1e404a9112f353f8c422d66d4139fbd2d54d5d2b447ff698957beb1338",
+    "anchors": [
+      "\"1932-03-15\"",
+      "\"Hatfield, Hertfordshire\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "c332d95bb4bd5cf79732239a700f867aaf5e114763f19070210e08ce235ec4cf",
+    "anchors": [
+      "Bacon_and_egg_pie",
+      "Solanaceae"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "8f91c112497199dd31300b5bc2846eab023ec89c40e324fbd28b3a4c2f481991",
+    "anchors": [
+      "\"2014\"",
+      "\"Unit: 2,300 Trusty Camp: 321\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9149745bdddec2514077c9a7108ad009465d7466ff3c4c79f20dc3f19bacb228",
+    "anchors": [
+      "Roaring_Springs,_Texas",
+      "School_of_Applied_Arts_in_Stuttgart"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "58a5d3ce431287db6098fa5b791832c7eb7df553d24de54fed4727b47e2f22d4",
+    "anchors": [
+      "Factory_Boss",
+      "Film_director"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "78e36949bd2900402e2884f334074cb7c7ce104a88d9e445643e79a8cf4c0944",
+    "anchors": [
+      "\"1856-09-22\"",
+      "Orin_Junction,_Wyoming"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "ea14669729c9c37b40c3a6a8bace0dfe3c6a53942c46b0f95eb52ad448c2c2e6",
+    "anchors": [
+      "\"North Pacific\"",
+      "Olive_oil"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "eb90ce65da9b38620ac92b72f574c65a2d702834816e06c391ba3c2d354ce410",
+    "anchors": [
+      "\"QAT\"",
+      "Asher_and_Mary_Isabelle_Richardson_House"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "6b20132e432a2119cb561903091b81075c4d8154bbe78f0a689d7dcf587b4951",
+    "anchors": [
+      "\"Punjab, Pakistan\"",
+      "\"Stadt Uetersenen\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "ce2a55b7282efd19289c69ef77d763420076805c024c4616191e05b85e2d21c3",
+    "anchors": [
+      "\"1908-05-02\"",
+      "\"funeral in Milton, Ontario\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "3835a8e2ddab97bf1d687692113961e78c345353480c03dd85faf2a4c131bb0d",
+    "anchors": [
+      "\"2599.0\"",
+      "Ashgabat"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9cd140478f4515bdc0ae949c7da73bfaa4babbcb9a320aae41e71f09bd355e2e",
+    "anchors": [
+      "Al-Naft",
+      "La_Seca"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "5181ad66a5cac5a0397f4bbe1b6393fd76281ffe39622f4cbc3f93ccca066b81",
+    "anchors": [
+      "\"1929-06-11\"",
+      "\"4.74\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "8b7d5830cd5aa9b0a154df9b5658e89d92ec9f9c2d0d3b0f2f82eccfc0210ebd",
+    "anchors": [
+      "Carlo_Armellini",
+      "Liselotte_Grschebina"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "78652102090dcc04ca3f6940426a4d192a20c72bf26310ec546bb16f4b252d10",
+    "anchors": [
+      "Avocado",
+      "Liberalism_in_Brazil"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "2f4dae7cdf32951753ce12be3ac476342d61097d8cd56ecf5a4704a10e599f65",
+    "anchors": [
+      "\"Tower I: 41\"",
+      "Redefine_Properties_Limited"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "75d4127eee74a197b79c853bbe3fba9a51f7d8b5830f4fb1f9d42cc26455b3b0",
+    "anchors": [
+      "\"Groß Labenz, Germany\"",
+      "Soviet_Union_national_football_team"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "2d48547d37e58d918af700d132012fac7cafaaf754f4ea83ffe048d0160ef15d",
+    "anchors": [
+      "Ahmad_Kadhim_Assad",
+      "Basim_Qasim"
+    ],
+    "annotated_centres": [
+      "Al-Zawra'a_SC"
+    ]
+  },
+  {
+    "id": "ee21485d2f656ea46d9de183617d4c8b64416c6bca0224612b8f96a956a9ec93",
+    "anchors": [
+      "Israel",
+      "Kalmar_Municipality"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "a14922bf8a17ddb8b568ae4ccb4100c4668e7b8ba8f6ecf06849cc162727ab3e",
+    "anchors": [
+      "\"1147.0\"",
+      "\"222.6\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "28e429260a120647e0a8e18f4239ae87a6708d80e4cbf85a5fff6c79902eb07d",
+    "anchors": [
+      "2004_Suwon_Samsung_Bluewings_season",
+      "Italians"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e065a2f680cd8b73a5ec0ea85236ac647da7ce1cead5e69d889779ce99e70502",
+    "anchors": [
+      "Jeepney_TV",
+      "Jill_Shilling"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "754c4bb45e003ace20c418c2706e9b999629c954c4a620f817d34306eb81d635",
+    "anchors": [
+      "\"1994-06-14\"",
+      "Tanum,_Norway"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "390dccf5230128765a55243f245601570e04a5c0f36cab5ecb844f27bda733f9",
+    "anchors": [
+      "\"100\"",
+      "\"Stacy McClintock\""
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e6bbf03c19daf54b68aef8f987b5d756f88f3c0cf1ec23630d5f8b725132e61f",
+    "anchors": [
+      "Alfa_Romeo_164",
+      "Opel_Vectra"
+    ],
+    "annotated_centres": [
+      "Fiat_Croma"
+    ]
+  },
+  {
+    "id": "db3bd1bc755d18cf2899ebd1f6717243378d19e16cbf173c8164cebbaa8e0007",
+    "anchors": [
+      "\"Club Voleibol Fuengirola\"",
+      "Moscow"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "a508e93c127fedbbb3edf1d9f1aa8a5b8dd8dad2fc65448652ec2d73c9beecbf",
+    "anchors": [
+      "\"Cowboy Stadium\"",
+      "Drugs"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9dc49e785bc753d74fdcfe0d8a921cfc8a9718b4ef8357d4cd0be6d302292103",
+    "anchors": [
+      "AWH_Engineering_College",
+      "Enoggera_Creek"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "325b90b053bc9a500c79bc5e9b535423da08872e3e257bd71d3f6deb8d6f952f",
+    "anchors": [
+      "Bill_Oddie",
+      "Television_Hokkaido"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "6419edee0ed140f36b70c652f86af6700be454c4c3b56dbf282465ab1cc44351",
+    "anchors": [
+      "Modern_Hebrew",
+      "Pierre_Garbay"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "9594021b4eaee4024ddf7ed9ce985a96cb31c5f0159c0e74cc1ccdd187dc01a3",
+    "anchors": [
+      "\"18.0\"",
+      "\"1999\""
+    ],
+    "annotated_centres": [
+      "Barny_Cakes"
+    ]
+  },
+  {
+    "id": "4ea35146bebcae8efcc7ff86158e1ace6d686a08beb8c813e1a3f5756a9af9c5",
+    "anchors": [
+      "\"100305.0\"",
+      "\"1963\""
+    ],
+    "annotated_centres": [
+      "Alan_Bean"
+    ]
+  },
+  {
+    "id": "7eebd3261e32dd97c9926902d718fb42f6ffa763dd54eadebe180ba162cce0ab",
+    "anchors": [
+      "Rome",
+      "Turpie_Rock"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "f641321bea3e0d013dad304546e0c301723fc29c6b91a2bd5cef07534b33cd20",
+    "anchors": [
+      "Honda_Life",
+      "Milan"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "8265a1c0fdb98218942b7fc75da77a5b53d03ab70fed6e34a75611958b9fc0f5",
+    "anchors": [
+      "Alcoholic_beverage",
+      "Italy"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "da10706738513af910aa9c49acb2ab8e9eadc528f3fe627d7a0b239da9409579",
+    "anchors": [
+      "A_Severed_Wasp",
+      "Macmillan_Publishers"
+    ],
+    "annotated_centres": [
+      "Farrar,_Straus_and_Giroux"
+    ]
+  },
+  {
+    "id": "d4f3a4a0ba23d213e67cfb21c8e63d0cc94a4fe07eaea909158c49e5d4b570d4",
+    "anchors": [
+      "National_Park_Service",
+      "Tottori_Prefecture"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "dc5308e7ae8a749e05b18f3763198e873538dd06432604790f0785224b3ade7b",
+    "anchors": [
+      "\"Boško Karanović\"",
+      "Petah_Tikva"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "40f97e0a40e473cd84008d6bfc287084d1f0a5b0637ad08726640933a06b61e8",
+    "anchors": [
+      "Harcourt_(publisher)",
+      "Wizards_at_War"
+    ],
+    "annotated_centres": [
+      "A_Wizard_of_Mars"
+    ]
+  },
+  {
+    "id": "cc17214f1f962ec62ff1068044c0cd329f883a5acab3ab81605dc0830725edd3",
+    "anchors": [
+      "A_Fortress_of_Grey_Ice",
+      "Danisco"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "ed8a21992b2163bf8549cd55ddbcb85c8e66bf9f2289bbbd834def7daf13e764",
+    "anchors": [
+      "\"New Jersey\"",
+      "Arepa"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "d3064daf0cd065a378f6d21a793f1b4922b5502c5fbf45b6db4bf2e492634db4",
+    "anchors": [
+      "\"1983\"",
+      "\"Helmut Jahn\""
+    ],
+    "annotated_centres": [
+      "11_Diagonal_Street"
+    ]
+  },
+  {
+    "id": "881f4102ebcf96a8158f7e8934974610e054ed22eaaf80035c8cf34670c9f323",
+    "anchors": [
+      "England",
+      "Hans_Zinsser"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "e7ace4a901a9d18447656e99a875da328edfe4650e765875c54a40cf98789b04",
+    "anchors": [
+      "\"5.2975597972284E11\"",
+      "Grigory_Neujmin"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "2b6882d9f02d59807f62c327668ddeb0c0e91c5533219439beb0a68416209f78",
+    "anchors": [
+      "\"1500\"",
+      "Efxeinoupoli"
+    ],
+    "annotated_centres": [
+      "A.E_Dimitra_Efxeinoupolis"
+    ]
+  },
+  {
+    "id": "9e361c6183fb238a880694f27dbf77722518ab942d5a4e1b72445e7bc2195572",
+    "anchors": [
+      "\"1697\"",
+      "Kuttikkattoor"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "2f6840cf34920930f5b964f74e6c36090aeee208d2a2f1846c4c1f11cba6cb89",
+    "anchors": [
+      "\"Luna, Rajasthan, British India\"",
+      "United_States"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "ee3ff7285d7ba23424500d7e6914cede454554a7f60ec6a8e7247abe569430b2",
+    "anchors": [
+      "\"Rome\"",
+      "Palm_oil"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "aa6da307f30611c6b385c752146d9279746772ed94ad8ab3b6a78a7c8537f3a4",
+    "anchors": [
+      "Carter_constant",
+      "James_F._Thomson_(philosopher)"
+    ],
+    "annotated_centres": []
+  },
+  {
+    "id": "60d311a544333c08ac19749df805c5cbe49a6c3909e03ed02615d19e87aeabda",
+    "anchors": [
+      "\"Russian and British\"",
+      "Wheeler,_Texas"
+    ],
+    "annotated_centres": []
+  }
+]
