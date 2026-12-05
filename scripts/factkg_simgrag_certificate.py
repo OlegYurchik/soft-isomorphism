@@ -142,7 +142,32 @@ def split_paths(split):
     return OUT / f"{split}-ids.json", OUT / f"{split}-hits.jsonl"
 
 
-def freeze():
+def verify_claim(text, kg, names, allowed, simgrag):
+    """Use a complete directed witness or delegate the original text to SimGRAG."""
+    fact, lexical = certificate(kg, names, parse(text), allowed)
+    if not fact:
+        return simgrag(text)
+    return dict(
+        query=text,
+        evidences=[[fact]],
+        answer_llm_output="True",
+        decision_source="directed_witness",
+        literal=lexical,
+    )
+
+
+def name_index(kg, texts):
+    wanted = {name for q in texts for a, _, b, _ in parse(q) for name in (a, b) if name}
+    names = {}
+    for node in kg:
+        if not node.startswith('"'):
+            key = canonical(node)
+            if key in wanted:
+                names.setdefault(key, []).append(node)
+    return names
+
+
+def freeze(reserve=False):
     parts = {s: load_split(s) for s in ("train", "dev", "test")}
     vocab = {s: {canonical(q) for q in rows} for s, rows in parts.items()}
     seen = set()
@@ -175,33 +200,63 @@ def freeze():
             raise ValueError("Frozen cohort changed")
         f.write_text(json.dumps(ids, indent=2) + "\n")
         print(split, len(ids))
+    if reserve:
+        # Every eligible remaining test group is included; the grammar is frozen.
+        used_subjects = {
+            r["facts"][0][0] for s in ("dev", "test") for r in read_jsonl(split_paths(s)[1])
+        }
+        examples = {
+            canonical(example["query"]).rstrip(".!? ")
+            for kind in ("answer", "rewrite")
+            for example in author_module(kind, f"prompts/{kind}_FactKG.py").examples
+        }
+        ids = []
+        for q in sorted(parts["test"], key=lambda q: digest("simgrag-reserve-v1/" + q)):
+            pair = tuple(sorted(parts["test"][q]["Entity_set"]))
+            if (
+                pair in seen_pairs
+                or digest(q) in seen
+                or used_subjects.intersection(pair)
+                or canonical(q) in other
+                or canonical(q).rstrip(".!? ") in examples
+            ):
+                continue
+            seen_pairs.add(pair)
+            ids.append(digest(q))
+        f, _ = split_paths("reserve")
+        if f.exists() and json.loads(f.read_text()) != ids:
+            raise ValueError("Frozen reserve changed")
+        f.write_text(json.dumps(ids, indent=2) + "\n")
+        print("reserve", len(ids))
 
 
 def search(split):
     f, out = split_paths(split)
     ids = json.loads(f.read_text())
-    raw = {digest(q): (q, r) for q, r in load_split(split).items()}
-    patterns = {i: parse(raw[i][0]) for i in ids}
-    wanted = {x for spec in patterns.values() for a, _, b, _ in spec for x in (a, b) if x}
+    raw = {
+        digest(q): (q, r) for q, r in load_split("test" if split == "reserve" else split).items()
+    }
     with KG.open("rb") as stream:
         kg = pickle.load(stream)
     allowed = set(pickle.loads(RELATIONS.read_bytes()))
     start = time.monotonic()
-    names = {}
-    for n in kg:
-        if n.startswith('"'):
-            continue
-        k = canonical(n)
-        if k in wanted:
-            names.setdefault(k, []).append(n)
+    names = name_index(kg, (raw[i][0] for i in ids))
     build = time.monotonic() - start
     hits = []
     start = time.monotonic()
     for uid in ids:
         text, r = raw[uid]
-        fact, lex = certificate(kg, names, parse(text), allowed)
-        if fact:
-            hits.append(dict(id=uid, claim=text, facts=[fact], literal=lex, gold=r["Label"][0]))
+        result = verify_claim(text, kg, names, allowed, lambda _: None)
+        if result is not None:
+            hits.append(
+                dict(
+                    id=uid,
+                    claim=text,
+                    facts=result["evidences"][0],
+                    literal=result["literal"],
+                    gold=r["Label"][0],
+                )
+            )
     elapsed = time.monotonic() - start
     write_jsonl(out, hits)
     (WORK / f"{split}-timing.json").write_text(
@@ -298,9 +353,9 @@ def judge(split):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("step", choices=("freeze", "search", "rewrite", "judge"))
-    cli.add_argument("split", choices=("dev", "test"), nargs="?", default="dev")
+    cli.add_argument("split", choices=("dev", "test", "reserve"), nargs="?", default="dev")
     args = cli.parse_args()
     if args.step == "freeze":
-        freeze()
+        freeze(reserve=args.split == "reserve")
     else:
         {"search": search, "rewrite": rewrite, "judge": judge}[args.step](args.split)
