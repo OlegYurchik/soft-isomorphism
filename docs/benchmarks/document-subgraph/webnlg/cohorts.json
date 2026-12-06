@@ -1,0 +1,8 @@
+{
+  "validation_eligible_unique": 216,
+  "validation_selected": 0,
+  "train_eligible_unique": 271,
+  "train_selected": 250,
+  "test_eligible_unique": 62,
+  "test_selected": 62
+}
