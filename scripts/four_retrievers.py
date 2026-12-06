@@ -20,6 +20,14 @@ IDS = json.loads((OUT / "split.json").read_text())["comparison"]
 
 
 def archive(name, value):
+    if name in {"sources", "release-sources"}:
+        # Preserve numeric sentence IDs while keeping each corpus file small enough for Git.
+        parts = []
+        for start in range(0, len(value), 4000):
+            part = f"{name}-{start:05d}"
+            archive(part, value[start : start + 4000])
+            parts.append(part)
+        value = {"parts": parts, "count": len(value)}
     path = OUT / (name + ".json.gz")
     tmp = path.with_suffix(".tmp")
     with gzip.open(tmp, "wt") as file:
@@ -29,7 +37,13 @@ def archive(name, value):
 
 def load(name):
     with gzip.open(OUT / (name + ".json.gz"), "rt") as file:
-        return json.load(file)
+        value = json.load(file)
+    if name in {"sources", "release-sources"} and isinstance(value, dict):
+        sentences = [sentence for part in value["parts"] for sentence in load(part)]
+        if len(sentences) != value["count"]:
+            raise ValueError(f"Incomplete sentence index: {name}")
+        return sentences
+    return value
 
 
 class Corpus:

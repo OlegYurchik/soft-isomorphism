@@ -20,10 +20,9 @@ SERVER = "https://api.duckduck.cloud"
 
 
 def items(name):
-    if name == "g3-release":
-        return {k: v["question"] for k, v in load("release-questions").items()}, load(
-            "release-sources"
-        )
+    if name in {"g3-release", "g3-extension"}:
+        question_file = "release-questions" if name == "g3-release" else "g3-extension-questions"
+        return {k: v["question"] for k, v in load(question_file).items()}, load("release-sources")
     with gzip.open(BUNDLE, "rt") as f:
         queries = json.load(f)["queries"]
     return {i: queries[i]["question"] for i in IDS}, load("sources")
@@ -65,6 +64,12 @@ def empty_prompt(k, question, auth):
     return dict(key=k, usage=usage)
 
 
+def calibration_file(name):
+    return {"g3-release": "empty-release", "g3-extension": "empty-g3-extension"}.get(
+        name, "empty-common"
+    )
+
+
 def calibrate(name):
     q, _ = items(name)
     log = WORK / "new-calibrations.jsonl"
@@ -73,7 +78,7 @@ def calibrate(name):
     cache.update({r["key"]: r for r in read_jsonl(log)})
     fill(q, cache, log, empty_prompt)
     archive(
-        "empty-release" if name == "g3-release" else "empty-common",
+        calibration_file(name),
         {k: cache[k]["usage"] for k in q},
     )
 
@@ -83,10 +88,12 @@ def read_group(name):
     blocks = [f"{i} | {t} | {s}\n" for i, (t, _, s) in enumerate(keys)]
     rows = load(name)
     assert {r["qid"] for r in rows} == questions.keys()
-    empty = load("empty-release" if name == "g3-release" else "empty-common")
+    empty = load(calibration_file(name))
     comparisons = ("selected", "control") if name == "path" else ("selected", "expanded", "pair")
     if name == "g3-release":
         comparisons += ("full",)
+    if name == "g3-extension":
+        comparisons = ("selected", "pair", "full", "full_plus")
     state = {r["qid"]: {a: dict(ids=list(r[a]), discarded=[]) for a in comparisons} for r in rows}
     tok = Tokenizer.from_file(str(TOKENIZER))
     log = WORK / "all-answers.jsonl"
@@ -113,7 +120,7 @@ def read_group(name):
         for qid, arms in state.items():
             for arm, record in arms.items():
                 k = record["key"]
-                if not k or arm == "full":
+                if not k or arm in {"full", "full_plus"}:
                     continue
                 excess = cache[k]["usage"]["prompt_tokens"] - empty[qid]["prompt_tokens"] - 256
                 if excess <= 0:
@@ -145,7 +152,7 @@ def read_group(name):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("group", choices=ALL)
+    cli.add_argument("group", choices=(*ALL, "g3-extension"))
     cli.add_argument("--calibrate", action="store_true")
     args = cli.parse_args()
     if args.calibrate:

@@ -15,11 +15,13 @@
 
 ## Пересчёт и повторный запуск
 
-Для подсчёта по архивам из корня проекта нужны extras hotpot и e4, файл data/hotpotqa/validation.parquet, архив graph-inputs.json.gz из source-budget и указанный выше файл авторских результатов G³RAG по пути data/evaluation/g3rag-author/results/Qwen3/hotpotqa.jsonl. Выполнить:
+Для подсчёта по архивам из корня проекта нужны extras hotpot и e4. Эталонные ответы и ссылки на выбранные вопросы входят в [архив разметки](evaluation-references.json.gz). Индексы предложений хранятся частями в порядке сквозных идентификаторов. Пересчёт по сохранённой выдаче работает без обращений к читателю и без внешних корпусов. Выполнить
 
 ```bash
 PYTHONPATH=src .venv/bin/python scripts/four_retrievers_score.py
 ```
+
+Для повторного извлечения эталонов из первоисточников нужны файл HotpotQA data/hotpotqa/validation.parquet и оригинальные результаты G³RAG в data/evaluation/g3rag-author/results/Qwen3/hotpotqa.jsonl. Команда `scripts/four_retrievers_score.py --snapshot-references` с тем же интерпретатором заново собирает архив разметки. Оценивание использует эталоны лишь после формирования всех входов читателя.
 
 Для полной сборки дополнительно подготовить три закреплённых авторских репозитория в data/evaluation/{simgrag-author,g3rag-author,mgrag-author}, Nomic и данные старого source-budget. Файлы BGE onnx/model_quantized.onnx и tokenizer.json поместить под именами model.onnx и tokenizer.json в data/models/external-bge-small/. Два файла HippoRAG hotpotqa.json и hotpotqa_corpus.json поместить в data/evaluation/four-retrievers/. Скрипты сверяют контрольные суммы при чтении.
 
@@ -43,3 +45,16 @@ done
 Команда для трёх внешних графовых адаптеров использует окружение с ONNX Runtime 1.31.1, tokenizers 0.23.3, NetworkX 3.7, NumPy, PyArrow, scipy 1.17.0, RapidFuzz 3.11.0, igraph 0.11.9, torch 2.15 и openai. Для оригинального SimGRAG используются зависимости закреплённого адаптера из предыдущего опыта. Повторный запуск читателя требует доступа к модели ИТМО. Для поведения при тайм-аутах SimGRAG, ошибках формата и повторных вызовах первичными считаются сохранённые фактические ответы и статусы.
 
 Тексты HotpotQA доступны по лицензии CC BY-SA 4.0. [Источник](https://hotpotqa.github.io/)
+
+## Полная пятёрка и короткий контекст на следующих 772 вопросах
+
+[Состав и критерии](g3-extension-protocol.md) зафиксированы отдельным коммитом. Ранжирование учитывает только вопрос, поиск авторов и корпус. Разметка хранится в отдельном архиве и используется при оценивании. Команда prepare сверяет все 3860 абзацев с текстом корпуса и проверяет отсутствие повторов между исследуемыми выборками по ID и тексту. При подсчёте проверяется, что полный исходный текст сохранился на всех вопросах. Сохранённые ответы позволяют выполнить только последнюю строку без внешнего API.
+
+```bash
+export PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+.venv/bin/python scripts/g3rag_pair_extension.py prepare
+.venv/bin/python scripts/four_retrievers_read.py g3-extension --calibrate
+.venv/bin/python scripts/g3rag_pair_extension.py rank
+.venv/bin/python scripts/four_retrievers_read.py g3-extension
+.venv/bin/python scripts/four_retrievers_score.py --g3-extension
+```
