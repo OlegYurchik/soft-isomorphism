@@ -13,7 +13,7 @@ from hotpotqa_bridge_matching import STOP, Reranker, normalized
 from missing_match_inputs import input_records, restore_new, sentence_indexes
 from source_budget_inputs import restore
 from source_budget_pilot import BM25, TOKENIZER
-from text_graph_path_split import OUT, split_path
+from text_graph_path_split import CONFIRM_GROUPS, output_dir, split_path
 from tokenizers import Tokenizer
 
 from soft_isomorphism.hotpotqa import Sentence
@@ -194,7 +194,7 @@ def prepare(group, verify=False):
             dict(
                 qid=qid,
                 question=q,
-                arms=arms,
+                arms={k: arms[k] for k in ("text", "path")} if group in CONFIRM_GROUPS else arms,
                 base=base,
                 expanded=expanded,
                 edges=edges,
@@ -203,8 +203,9 @@ def prepare(group, verify=False):
         )
         if len(rows) % 25 == 0:
             print("retrieval", len(rows), len(ids), flush=True)
-    used = {i for r in rows for i in [*r["base"], *r["expanded"], *r["arms"]["bm25"]["selected"]]}
-    path = OUT / f"{group}-retrieval.json.gz"
+    used = {i for r in rows for i in r["base"] + r["expanded"]}
+    used.update(i for r in rows for arm in r["arms"].values() for i in arm["selected"])
+    path = output_dir(group) / f"{group}-retrieval.json.gz"
     result = dict(
         rows=rows,
         sources={i: index.blocks[i] for i in sorted(used)},
@@ -227,7 +228,7 @@ def prepare(group, verify=False):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("group", choices=("primary", "replication", "evidence"))
+    cli.add_argument("group", choices=("primary", "replication", "evidence", *CONFIRM_GROUPS))
     cli.add_argument("--verify", action="store_true")
     args = cli.parse_args()
     prepare(args.group, args.verify)

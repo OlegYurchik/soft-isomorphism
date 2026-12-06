@@ -11,7 +11,7 @@ from source_budget_inputs import PARQUET
 from source_budget_pilot import TOKENIZER
 from text_graph_path import BUDGET
 from text_graph_path_reader import cache_key, metered_contexts, read_gzip
-from text_graph_path_split import OUT, split_path
+from text_graph_path_split import CONFIRM_GROUPS, output_dir, split_path
 from tokenizers import Tokenizer
 
 from soft_isomorphism.hotpotqa import answer_metrics, load_hotpot_split
@@ -46,10 +46,13 @@ def paired(rows, arm, base, metric):
 
 
 def score(group):
-    plan = read_gzip(OUT / f"{group}-retrieval.json.gz")
+    directory = output_dir(group)
+    arms = ("text", "path") if group in CONFIRM_GROUPS else ARMS
+    pairs = (("path", "text"),) if group in CONFIRM_GROUPS else PAIRS
+    plan = read_gzip(directory / f"{group}-retrieval.json.gz")
     qa = group != "evidence"
-    predictions = read_gzip(OUT / f"{group}-reader.json.gz") if qa else {}
-    empty = read_gzip(OUT / f"{group}-empty.json.gz") if qa else {}
+    predictions = read_gzip(directory / f"{group}-reader.json.gz") if qa else {}
+    empty = read_gzip(directory / f"{group}-empty.json.gz") if qa else {}
     if qa:
         metered_contexts(group, plan, predictions, empty)
     tokenizer = Tokenizer.from_file(str(TOKENIZER))
@@ -86,7 +89,7 @@ def score(group):
             reference_ids_in_archive=sorted(refs),
             arms={},
         )
-        for name in ARMS:
+        for name in arms:
             ids = r["arms"][name]["selected"]
             assert ids == sorted(set(ids)) and ids
             blocks = [plan["sources"][str(i)] for i in ids]
@@ -136,7 +139,7 @@ def score(group):
             result["arms"][name] = record
         rows.append(result)
     totals = {}
-    for name in ARMS:
+    for name in arms:
         first = rows[0]["arms"][name]
         totals[name] = {
             m: sum(r["arms"][name][m] for r in rows)
@@ -146,7 +149,7 @@ def score(group):
         unit = "source_tokens" if qa else "local_tokens"
         totals[name]["max_source_tokens"] = max(r["arms"][name][unit] for r in rows)
     comparisons = {}
-    for arm, base in PAIRS:
+    for arm, base in pairs:
         metrics = ["support_complete"]
         if qa:
             metrics.extend(("joint", "answer_em", "citations_em"))
@@ -176,11 +179,12 @@ def score(group):
     )
     data["primary_metric"] = "joint" if qa else "support_complete"
     s = data["pairs"]["path_vs_text"][data["primary_metric"]]
-    data["criterion_passed"] = s["wins"] > s["losses"] and s["exact_p"] < 0.05
-    (OUT / f"{group}-summary.json").write_text(json.dumps(data, indent=2) + "\n")
-    with gzip.open(OUT / f"{group}-decisions.json.gz", "wt") as file:
+    if group not in CONFIRM_GROUPS:
+        data["criterion_passed"] = s["wins"] > s["losses"] and s["exact_p"] < 0.05
+    (directory / f"{group}-summary.json").write_text(json.dumps(data, indent=2) + "\n")
+    with gzip.open(directory / f"{group}-decisions.json.gz", "wt") as file:
         json.dump(rows, file, separators=(",", ":"))
-    print(group, len(rows), data["criterion_passed"])
+    print(group, len(rows))
     for arm, row in totals.items():
         print(
             arm,
@@ -191,8 +195,10 @@ def score(group):
             row.get("paid"),
         )
 
+    return data
+
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("group", choices=("primary", "replication", "evidence"))
+    cli.add_argument("group", choices=("primary", "replication", "evidence", *CONFIRM_GROUPS))
     score(cli.parse_args().group)

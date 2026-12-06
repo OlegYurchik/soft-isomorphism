@@ -31,7 +31,7 @@ def test_an_over_budget_pair_cannot_displace_a_feasible_singleton():
 def test_provider_budget_guard_trims_identical_inputs_identically(tmp_path, monkeypatch):
     import text_graph_path_reader as reader
 
-    monkeypatch.setattr(reader, "OUT", tmp_path)
+    monkeypatch.setattr(reader, "output_dir", lambda group: tmp_path)
     tokenizer = SimpleNamespace(encode=lambda block, **_: SimpleNamespace(ids=block.split()))
     monkeypatch.setattr(reader, "Tokenizer", SimpleNamespace(from_file=lambda _: tokenizer))
     blocks = ["one two three four five", "six seven eight nine ten eleven twelve"]
@@ -50,3 +50,15 @@ def test_provider_budget_guard_trims_identical_inputs_identically(tmp_path, monk
     reader.metered_contexts("primary", plan, predictions, {"q": {"usage": {"prompt_tokens": 10}}})
     for arm in arms.values():
         assert arm == {"selected": [1], "superseded": [original]}
+
+
+def test_confirmation_preserves_all_pairs_and_shared_index_sensitivity():
+    from text_graph_path_confirmation import compare
+
+    gain = compare([(1, 0, 199)] * 6)
+    assert (gain["wins"], gain["losses"], gain["ties"]) == (6, 0, 1194)
+    assert gain["difference_pp"] == 0.5
+    assert gain["exact_p"] == gain["group_sign_flip_p"] == 2 / 64
+    clustered = compare([(6, 0, 194)] + [(0, 0, 200)] * 5)
+    assert clustered["exact_p"] == gain["exact_p"]
+    assert clustered["group_sign_flip_p"] == 1
