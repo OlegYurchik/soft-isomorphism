@@ -83,6 +83,8 @@ def natural(article, blocked, props):
             continue
         counts["two_disjoint"] += 1
         w = support(article, r, {h, t}, props)
+        if w and two(set().union(*w.values())):
+            counts["two_pairs_with_any_property"] += 1
         possible = {p for p, pairs in w.items() if two(pairs)}
         if not possible:
             continue
@@ -106,6 +108,26 @@ def natural(article, blocked, props):
                 )
             )
     return counts, examples
+
+
+def candidate_lookup(db, kg):
+    @lru_cache(maxsize=3000)
+    def candidates(label):
+        ids = direct_id_variants(label, kg) + link_candidates(db, label)
+        return list(dict.fromkeys(i for i in ids if i in kg))[:5]
+
+    return candidates
+
+
+def masked_inputs(article, source, candidates):
+    h, r, t, hs, ts = source
+    hide = {h: "@subject", t: "@object"}
+    masked = sorted((hide.get(a, a), s, hide.get(b, b)) for a, s, b in article)
+    return (
+        masked,
+        ("@subject", r, "@object"),
+        {"@subject": candidates(hs), "@object": candidates(ts)},
+    )
 
 
 def evaluate(articles, targets, kg):
@@ -142,11 +164,7 @@ def evaluate(articles, targets, kg):
     write_jsonl("witnesses.jsonl", samples)
     rows = []
     with sqlite3.connect("file:data/factkg/index/entities-fts.sqlite?mode=ro", uri=True) as db:
-
-        @lru_cache(maxsize=1000)
-        def candidates(label):
-            ids = direct_id_variants(label, kg) + link_candidates(db, label)
-            return list(dict.fromkeys(i for i in ids if i in kg))[:5]
+        candidates = candidate_lookup(db, kg)
 
         for uid, human in sorted(dsa.items()):
             source = targets.get(uid)
@@ -169,14 +187,11 @@ def evaluate(articles, targets, kg):
                 source_agrees_with_dsa=set((h, t)) == expected,
             )
             # Convert document clusters to opaque variables before calling any matcher.
-            hide = {h: "@subject", t: "@object"}
-            article = sorted((hide.get(a, a), s, hide.get(b, b)) for a, s, b in articles[aid])
+            args = masked_inputs(articles[aid], source, candidates)
             for method in METHODS:
                 tick = time.process_time()
                 out, assignments, reads = match(
-                    article,
-                    ("@subject", r, "@object"),
-                    {"@subject": hc, "@object": tc},
+                    *args,
                     props,
                     method,
                 )

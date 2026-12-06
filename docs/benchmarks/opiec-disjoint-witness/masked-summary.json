@@ -1,0 +1,28 @@
+{
+  "development": {
+    "link_and_match_cpu_seconds": 25.407235402000016,
+    "attempts": 291,
+    "assignments": 7025,
+    "reads": 11092,
+    "both_gold_candidates": 102,
+    "emitted": 14,
+    "emitted_with_gold_endpoints": 11,
+    "all_edges": 19532,
+    "structural_abstentions": 19241,
+    "required": 196,
+    "articles_with_output": 8
+  },
+  "holdout": {
+    "link_and_match_cpu_seconds": 15.244860953999968,
+    "attempts": 211,
+    "assignments": 4950,
+    "reads": 7889,
+    "both_gold_candidates": 65,
+    "emitted": 11,
+    "emitted_with_gold_endpoints": 8,
+    "all_edges": 18210,
+    "structural_abstentions": 17999,
+    "required": 183,
+    "articles_with_output": 4
+  }
+}
