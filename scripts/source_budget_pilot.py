@@ -99,13 +99,17 @@ class BM25:
                 )
         self.n = len(keys)
 
-    def retrieve(self, question, g, budget):
+    def scores(self, question):
         scores = Counter()
         for word, n in Counter(re.findall(r"[a-z0-9]+", question.lower())).items():
             posting = self.post.get(word, [])
             idf = math.log((self.n + 1) / (len(posting) + 0.5))
             for i, tf in posting:
                 scores[i] += n * idf * tf
+        return scores
+
+    def retrieve(self, question, g, budget):
+        scores = self.scores(question)
         ids = []
         for i in sorted(scores, key=lambda i: (-scores[i], i)):
             if sum(g.costs[j] for j in ids) + g.costs[i] <= budget:
