@@ -1,0 +1,216 @@
+[
+  {
+    "id": "Wiki_10075493_0_1",
+    "subject": "Sonnefeld",
+    "role": "be municipality in district of coburg in bavaria in",
+    "object": "Germany",
+    "sentence": "Sonnefeld is a municipality in the district of Coburg in Bavaria in Germany .",
+    "seed": [
+      "Sonnefeld",
+      "country",
+      "Germany"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 9,
+    "additional_evidence": [
+      [
+        "Sonnefeld",
+        "district",
+        "Coburg_(district)"
+      ],
+      [
+        "Coburg_(district)",
+        "state",
+        "\"Bavaria\""
+      ]
+    ],
+    "missing": [
+      "Статус муниципалитета. Наличие мэра само по себе этого не устанавливает."
+    ],
+    "complete_in_audit": false
+  },
+  {
+    "id": "Wiki_13008956_0_2",
+    "subject": "Nunatak_Gongamur",
+    "role": "be first studio album by",
+    "object": "Thomas_Köner",
+    "sentence": "Nunatak Gongamur is the first studio album by the electronic artist Thomas Köner .",
+    "seed": [
+      "Nunatak_Gongamur",
+      "artist",
+      "Thomas_Köner"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 6,
+    "additional_evidence": [
+      [
+        "Nunatak_Gongamur",
+        "type",
+        "Album"
+      ],
+      [
+        "Teimo",
+        "previousWork",
+        "Nunatak_Gongamur"
+      ]
+    ],
+    "missing": [
+      "Студийный альбом.",
+      "Первый студийный альбом Томаса Кёнера. Более поздняя работа не доказывает первенства."
+    ],
+    "complete_in_audit": false
+  },
+  {
+    "id": "Wiki_17258850_0_2",
+    "subject": "Ampasimena",
+    "role": "be commune in",
+    "object": "Madagascar",
+    "sentence": "Ampasimena is a town and commune in Madagascar .",
+    "seed": [
+      "Ampasimena",
+      "country",
+      "Madagascar"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 5,
+    "additional_evidence": [
+      [
+        "Ampasimena",
+        "isPartOf",
+        "Taolanaro_District"
+      ]
+    ],
+    "missing": [
+      "Административный статус коммуны."
+    ],
+    "complete_in_audit": false
+  },
+  {
+    "id": "Wiki_21842918_0_1",
+    "subject": "Czerwięcino",
+    "role": "be village in administrative district of",
+    "object": "Gmina_Karlino",
+    "sentence": "Czerwięcino is a village in the administrative district of Gmina Karlino , within Białogard County , West Pomeranian Voivodeship , in north-western Poland .",
+    "seed": [
+      "Czerwięcino",
+      "isPartOf",
+      "Gmina_Karlino"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 6,
+    "additional_evidence": [
+      [
+        "Czerwięcino",
+        "type",
+        "Village"
+      ],
+      [
+        "Gmina_Karlino",
+        "type",
+        "Gmina"
+      ]
+    ],
+    "missing": [],
+    "complete_in_audit": true
+  },
+  {
+    "id": "Wiki_32176861_0_1",
+    "subject": "House_of_Lies",
+    "role": "be american comedy television series create by",
+    "object": "Matthew_Carnahan",
+    "sentence": "House of Lies is an American comedy television series created by Matthew Carnahan .",
+    "seed": [
+      "House_of_Lies",
+      "creator",
+      "Matthew_Carnahan"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 11,
+    "additional_evidence": [
+      [
+        "House_of_Lies",
+        "genre",
+        "Comedy-drama"
+      ],
+      [
+        "House_of_Lies",
+        "country",
+        "\"United States\""
+      ],
+      [
+        "House_of_Lies",
+        "network",
+        "Showtime_(TV_network)"
+      ]
+    ],
+    "missing": [
+      "Серийный формат. Телесеть и дата первого эфира сами по себе не устанавливают, что у произведения несколько эпизодов."
+    ],
+    "complete_in_audit": false
+  },
+  {
+    "id": "Wiki_35704557_0_1",
+    "subject": "Megchelen",
+    "role": "be village in dutch province of",
+    "object": "Gelderland",
+    "sentence": "Megchelen is a village in the Dutch province of Gelderland .",
+    "seed": [
+      "Megchelen",
+      "isPartOf",
+      "Gelderland"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 4,
+    "additional_evidence": [
+      [
+        "Gelderland",
+        "settlementType",
+        "\"Province of the Netherlands\""
+      ],
+      [
+        "Megchelen",
+        "settlementType",
+        "\"Buurtschap\""
+      ]
+    ],
+    "missing": [
+      "Статус деревни. Эквивалентность Buurtschap и Village в используемых правилах не установлена."
+    ],
+    "complete_in_audit": false
+  },
+  {
+    "id": "Wiki_5710431_0_2",
+    "subject": "Biloli",
+    "role": "be municipal council in district in state of",
+    "object": "Maharashtra",
+    "sentence": "Biloli is a city and a municipal council in Nanded district in the state of Maharashtra , India .",
+    "seed": [
+      "Biloli",
+      "isPartOf",
+      "Maharashtra"
+    ],
+    "context_label": 2,
+    "inspected_nodes": 5,
+    "additional_evidence": [
+      [
+        "Biloli",
+        "isPartOf",
+        "Nanded_district"
+      ],
+      [
+        "Nanded_district",
+        "state",
+        "\"Maharashtra\""
+      ],
+      [
+        "Biloli",
+        "settlementType",
+        "\"city\""
+      ]
+    ],
+    "missing": [
+      "Статус муниципального совета. Городской статус не устанавливает форму местного управления."
+    ],
+    "complete_in_audit": false
+  }
+]

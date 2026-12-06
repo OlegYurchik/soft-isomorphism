@@ -1,0 +1,599 @@
+{
+  "counts": {
+    "located": {
+      "goals": 2007,
+      "direct_match": 1082,
+      "directed": 1101,
+      "symmetric_accepts": 1101,
+      "both_kinds_exist": 143,
+      "with_location_only": 939,
+      "with_capital_only": 19
+    },
+    "capital": {
+      "goals": 9,
+      "direct_match": 5,
+      "directed": 5,
+      "symmetric_accepts": 6,
+      "both_kinds_exist": 3,
+      "with_location_only": 1,
+      "with_capital_only": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "Wiki_528637_1_5",
+      "role": "be capital of",
+      "sentence": "The parliament building , the former Hospice Saint-Gilles , is situated in Namur , the capital of Wallonia , at the symbolic confluence of the Meuse and the Sambre , the two main rivers of the most inhabited parts of Wallonia , the `` Sillon industriel '' .",
+      "ends": [
+        "Namur",
+        "Wallonia"
+      ],
+      "ordinary": [],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": false
+    },
+    {
+      "id": "Wiki_708353_8_4",
+      "role": "be capital of",
+      "sentence": "When he was present in Iași , the capital of Moldavia , he became involved with the issues surrounding Patriarch Nikon of Moscow and all the Rus ' .",
+      "ends": [
+        "Iași",
+        "Moldavia"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Moldavia",
+          "capital",
+          "Iași"
+        ]
+      ],
+      "strict": true,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_1051972_0_5",
+      "role": "be capital of",
+      "sentence": "Dohnányi was born in Pozsony , Kingdom of Hungary , Austria-Hungary -LRB- today Bratislava , capital of Slovakia -RRB- .",
+      "ends": [
+        "Kingdom_of_Hungary",
+        "Slovakia"
+      ],
+      "ordinary": [],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": false
+    },
+    {
+      "id": "Wiki_1268836_0_3",
+      "role": "be in",
+      "sentence": "Quiapo is a district of Manila , Philippines .",
+      "ends": [
+        "Manila",
+        "Philippines"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Philippines",
+          "capital",
+          "Manila"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_1383794_0_1",
+      "role": "be capital of",
+      "sentence": "Viersen is the capital of the district of Viersen , in North Rhine-Westphalia , Germany .",
+      "ends": [
+        "Viersen",
+        "Viersen_(district)"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Viersen_(district)",
+          "capital",
+          "Viersen"
+        ]
+      ],
+      "strict": true,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_1522095_1_4",
+      "role": "be in",
+      "sentence": "-LRB- Icelandic : Flugfélag Íslands -RRB- , is a regional airline with its head office at Reykjavík Airport in Reykjavík , Iceland .",
+      "ends": [
+        "Reykjavík",
+        "Iceland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Iceland",
+          "capital",
+          "Reykjavík"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_2519820_1_5",
+      "role": "be capital of",
+      "sentence": "Its episcopal see is the city of Sarajevo -LRB- Vrhbosna -RRB- , capital of Bosnia and Herzegovina .",
+      "ends": [
+        "Sarajevo",
+        "Bosnia_and_Herzegovina"
+      ],
+      "ordinary": [
+        [
+          "Sarajevo",
+          "country",
+          "Bosnia_and_Herzegovina"
+        ],
+        [
+          "Sarajevo",
+          "subdivisionName",
+          "Bosnia_and_Herzegovina"
+        ]
+      ],
+      "capital": [
+        [
+          "Bosnia_and_Herzegovina",
+          "capital",
+          "Sarajevo"
+        ]
+      ],
+      "strict": true,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_2885025_0_1",
+      "role": "be in",
+      "sentence": "Pitäjänmäki -LRB- -RRB- is a district located on the westernmost district of Helsinki , Finland , near the border with Espoo .",
+      "ends": [
+        "Helsinki",
+        "Finland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Finland",
+          "capital",
+          "Helsinki"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_3285370_0_1",
+      "role": "be in",
+      "sentence": "The 7th Asian Games -LRB- -RRB- were held from September 1 , 1974 , to September 16 , 1974 , in Tehran , Iran .",
+      "ends": [
+        "Tehran",
+        "Pahlavi_dynasty"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Pahlavi_dynasty",
+          "capital",
+          "Tehran"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_6133467_0_4",
+      "role": "be in",
+      "sentence": "Torphin is an almost entirely residential area in the south-west of Edinburgh , Scotland , with its name deriving from the nearby Torphin Hill .",
+      "ends": [
+        "Edinburgh",
+        "Scotland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Scotland",
+          "capital",
+          "Edinburgh"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_11076912_4_13",
+      "role": "be in",
+      "sentence": "in 2014 , Punto y Raya and Reykjavík Center for Visual Music joined forces to produce `` the greatest Abstract Visual Music and Live Cinema event in history '' which took place at Harpa and Reykjavik Art Museum in Reykjavík , Iceland .",
+      "ends": [
+        "Reykjavík",
+        "Iceland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Iceland",
+          "capital",
+          "Reykjavík"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_13828123_0_1",
+      "role": "be in",
+      "sentence": "Tigran Edmondovich Keosayan -LRB- -RRB- -LRB- born January 4 , 1966 , Moscow , USSR -RRB- is a Russian-Armenian film director , actor and writer .",
+      "ends": [
+        "Moscow",
+        "Soviet_Union"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Soviet_Union",
+          "capital",
+          "Moscow"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_16492990_2_4",
+      "role": "be in",
+      "sentence": "Its current headquarters is located in Manila , Philippines .",
+      "ends": [
+        "Manila",
+        "Philippines"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Philippines",
+          "capital",
+          "Manila"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_19481647_0_4",
+      "role": "be in",
+      "sentence": "Hugrún `` Huggy '' Ragnarsson is an American fashion photographer and former fashion model , born in Reykjavík , Iceland .",
+      "ends": [
+        "Reykjavík",
+        "Iceland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Iceland",
+          "capital",
+          "Reykjavík"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_21356617_14_5",
+      "role": "be in",
+      "sentence": "He organised an exhibition of African Arts and Crafts as part of the International Educational Conference in Salisbury , Rhodesia .",
+      "ends": [
+        "Harare",
+        "Rhodesia"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Rhodesia",
+          "capital",
+          "Harare"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_21895012_0_1",
+      "role": "be in",
+      "sentence": "Refik Resmja -LRB- born 1 January 1931 in Tirana , Albania -- died in 1997 -RRB- was an Albanian football -LRB- soccer -RRB- striker .",
+      "ends": [
+        "Tirana",
+        "Albania"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Albania",
+          "capital",
+          "Tirana"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_23791568_1_2",
+      "role": "be in",
+      "sentence": "Justicz was born in Prague , Czechoslovakia .",
+      "ends": [
+        "Prague",
+        "Czechoslovakia"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Czechoslovakia",
+          "capital",
+          "Prague"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_25540536_0_1",
+      "role": "be in",
+      "sentence": "Villinki -LRB- -RRB- is an island and a subdistrict of Helsinki , Finland .",
+      "ends": [
+        "Helsinki",
+        "Finland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Finland",
+          "capital",
+          "Helsinki"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_25891434_6_3",
+      "role": "be capital of",
+      "sentence": "On 24 April 2013 , the eight-story `` Rana Plaza '' commercial building collapsed in Savar , a sub-district near Dhaka , the capital of Bangladesh .",
+      "ends": [
+        "Savar_Upazila",
+        "Bangladesh"
+      ],
+      "ordinary": [
+        [
+          "Savar_Upazila",
+          "country",
+          "Bangladesh"
+        ]
+      ],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_26042787_7_7",
+      "role": "be capital of",
+      "sentence": "It has been prepared by the Swedish Presidency of the Council of the European Union on its informal meeting on July 15 through 17 of 2009 and was named after the place of its publication -LRB- Stockholm , the capital of Sweden -RRB- .",
+      "ends": [
+        "Stockholm",
+        "Sweden"
+      ],
+      "ordinary": [
+        [
+          "Stockholm",
+          "country",
+          "Sweden"
+        ],
+        [
+          "Stockholm",
+          "subdivisionName",
+          "Sweden"
+        ]
+      ],
+      "capital": [
+        [
+          "Sweden",
+          "capital",
+          "Stockholm"
+        ]
+      ],
+      "strict": true,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_27199395_0_7",
+      "role": "be in",
+      "sentence": "James Siers is an author of numerous books on the Pacific Islands , a film maker and record producer and was well known for his work on television in Wellington , New Zealand .",
+      "ends": [
+        "Wellington",
+        "New_Zealand"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "New_Zealand",
+          "capital",
+          "Wellington"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_30161446_6_2",
+      "role": "be capital of",
+      "sentence": "The identification of tell el-Ful with biblical Gibeah , the capital of King Saul , is generally accepted and ruins of a fortress are apparent at the site .",
+      "ends": [
+        "Gibeah",
+        "Saul"
+      ],
+      "ordinary": [],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": false
+    },
+    {
+      "id": "Wiki_30208634_2_1",
+      "role": "be in",
+      "sentence": "Born in Prague , Czechoslovakia , she began her career as a dancer and singer , later becoming a photo model .",
+      "ends": [
+        "Prague",
+        "Czechoslovakia"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Czechoslovakia",
+          "capital",
+          "Prague"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_33190514_1_5",
+      "role": "be in",
+      "sentence": "Rahman was born in Dhaka , East Pakistan -LRB- now Bangladesh -RRB- into a family of famous musicians , artists and poets .",
+      "ends": [
+        "Dhaka",
+        "East_Pakistan"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "East_Pakistan",
+          "capital",
+          "Dhaka"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_33406876_0_5",
+      "role": "be in",
+      "sentence": "Richter City Roller Derby is a women 's flat track roller derby league based in Wellington , New Zealand .",
+      "ends": [
+        "Wellington",
+        "New_Zealand"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "New_Zealand",
+          "capital",
+          "Wellington"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_35804177_1_2",
+      "role": "be in",
+      "sentence": "Cullins was born on November 19 , 1928 in Annapolis , Maryland , he graduated from the U.S. Naval Academy with a bachelor of science degree in 1951 .",
+      "ends": [
+        "Annapolis,_Maryland",
+        "Maryland"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Maryland",
+          "capital",
+          "Annapolis,_Maryland"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_35879728_14_2",
+      "role": "be in",
+      "sentence": "According to James H. McClintock , before leaving his home in Phoenix , Arizona , Robinson told an Associated Press correspondent that he intended to be gone for six months , at the end of which he would return with some stories about the natives .",
+      "ends": [
+        "Phoenix,_Arizona",
+        "Arizona_Territory"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Arizona_Territory",
+          "capital",
+          "Phoenix,_Arizona"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_39289312_0_3",
+      "role": "be capital of",
+      "sentence": "Kigali City Tower is a mixed use high rise office and retail building located in Kigali , the capital of Rwanda .",
+      "ends": [
+        "Kigali",
+        "Rwanda"
+      ],
+      "ordinary": [
+        [
+          "Kigali",
+          "country",
+          "Rwanda"
+        ],
+        [
+          "Kigali",
+          "subdivisionName",
+          "Rwanda"
+        ]
+      ],
+      "capital": [
+        [
+          "Rwanda",
+          "capital",
+          "Kigali"
+        ]
+      ],
+      "strict": true,
+      "directed": true,
+      "symmetric": true
+    }
+  ]
+}

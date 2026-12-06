@@ -1,0 +1,213 @@
+{
+  "counts": {
+    "located": {
+      "goals": 1242,
+      "direct_match": 522,
+      "directed": 526,
+      "symmetric_accepts": 526,
+      "both_kinds_exist": 14,
+      "with_location_only": 508,
+      "with_capital_only": 4
+    },
+    "capital": {
+      "goals": 5,
+      "direct_match": 0,
+      "directed": 0,
+      "symmetric_accepts": 4,
+      "both_kinds_exist": 0,
+      "with_location_only": 4,
+      "with_capital_only": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "Wiki_2625824_29_5",
+      "role": "be capital of",
+      "sentence": "Many fled north beyond the Sava and Danube Karpoš Municipality , one of the 10 municipalities that make up the city of Skopje , the capital of the Republic of Macedonia , is named after Karposh .",
+      "ends": [
+        "Sava",
+        "Republic_of_Macedonia"
+      ],
+      "ordinary": [],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": false
+    },
+    {
+      "id": "Wiki_3874047_12_2",
+      "role": "be capital of",
+      "sentence": "Route links Gemas with Seremban , the capital of Negeri Sembilan as well as Tampin and all the way to Johor Bahru .",
+      "ends": [
+        "Seremban",
+        "Negeri_Sembilan"
+      ],
+      "ordinary": [
+        [
+          "Seremban",
+          "isPartOf",
+          "Negeri_Sembilan"
+        ],
+        [
+          "Seremban",
+          "subdivisionName",
+          "Negeri_Sembilan"
+        ]
+      ],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_5087130_3_2",
+      "role": "be in",
+      "sentence": "He was born in New Orleans , Louisiana -LRB- New Spain -RRB- , on August 22 , 1773 to a family of French and Spanish descent .",
+      "ends": [
+        "New_Orleans",
+        "Louisiana_(New_Spain)"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Louisiana_(New_Spain)",
+          "capital",
+          "New_Orleans"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_7922175_0_5",
+      "role": "be capital of",
+      "sentence": "Radmilovac -LRB- Serbian Cyrillic : Радмиловац -RRB- is a suburban settlement of Belgrade , the capital of Serbia , and an experimental farm of the University of Belgrade 's Faculty of Agriculture .",
+      "ends": [
+        "Radmilovac",
+        "Serbia"
+      ],
+      "ordinary": [
+        [
+          "Radmilovac",
+          "country",
+          "Serbia"
+        ]
+      ],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_20614492_0_1",
+      "role": "be in",
+      "sentence": "Abdulsalam Al-Gadabi -LRB- born January 1 , 1978 in Sana'a , Yemen -RRB- is an Olympic swimmer from Yemen .",
+      "ends": [
+        "Sana'a",
+        "Yemen_Arab_Republic"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Yemen_Arab_Republic",
+          "capital",
+          "Sana'a"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_22533136_2_4",
+      "role": "be in",
+      "sentence": "He was born in Notre-Dame de Québec , Lower Canada , the son of Daniel Murphy and Ellen Murphy , and was educated there .",
+      "ends": [
+        "Quebec_City",
+        "Lower_Canada"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Lower_Canada",
+          "capital",
+          "Quebec_City"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_28977059_0_2",
+      "role": "be capital of",
+      "sentence": "Jasikan is a small town and is the capital of Jasikan district , a district in the Volta Region of Ghana .",
+      "ends": [
+        "Jasikan",
+        "Jasikan_District"
+      ],
+      "ordinary": [
+        [
+          "Jasikan",
+          "isPartOf",
+          "Jasikan_District"
+        ],
+        [
+          "Jasikan",
+          "subdivisionName",
+          "Jasikan_District"
+        ]
+      ],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_34232999_17_4",
+      "role": "be in",
+      "sentence": "After the end of the Second World War , Nagel lived and worked in Bergholz-Rehbrücke in Potsdam , Brandenburg , later part of East Germany .",
+      "ends": [
+        "Potsdam",
+        "Brandenburg"
+      ],
+      "ordinary": [],
+      "capital": [
+        [
+          "Brandenburg",
+          "capital",
+          "Potsdam"
+        ]
+      ],
+      "strict": false,
+      "directed": true,
+      "symmetric": true
+    },
+    {
+      "id": "Wiki_36323829_0_2",
+      "role": "be capital of",
+      "sentence": "Ellembelle is a small town and is the capital of Ellembelle district , a district in the Western Region of Ghana .",
+      "ends": [
+        "Ellembelle",
+        "Ellembelle_District"
+      ],
+      "ordinary": [
+        [
+          "Ellembelle",
+          "isPartOf",
+          "Ellembelle_District"
+        ],
+        [
+          "Ellembelle",
+          "subdivisionName",
+          "Ellembelle_District"
+        ]
+      ],
+      "capital": [],
+      "strict": false,
+      "directed": false,
+      "symmetric": true
+    }
+  ]
+}
