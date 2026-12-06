@@ -1,0 +1,45 @@
+{
+  "n": 120,
+  "positive": 60,
+  "negative": 60,
+  "nonempty": 59,
+  "multiple_candidates": 27,
+  "any_swap": 57,
+  "selected_changed": 3,
+  "qwen": {
+    "all_pairs_S_false": 0,
+    "all_pairs_S_true": 46,
+    "direct_S_false": 0,
+    "direct_S_true": 46,
+    "losses_false": 0,
+    "losses_true": 0,
+    "permutation_S_false": 0,
+    "permutation_S_true": 47,
+    "pool_any_S_false": 0,
+    "pool_any_S_true": 47,
+    "wins_false": 0,
+    "wins_true": 1,
+    "words_S_false": 0,
+    "words_S_true": 44
+  },
+  "codex": {
+    "all_pairs_S_false": 0,
+    "all_pairs_S_true": 22,
+    "direct_S_false": 0,
+    "direct_S_true": 24,
+    "losses_false": 0,
+    "losses_true": 0,
+    "permutation_S_false": 0,
+    "permutation_S_true": 24,
+    "pool_any_S_false": 0,
+    "pool_any_S_true": 24,
+    "wins_false": 0,
+    "wins_true": 0,
+    "words_S_false": 0,
+    "words_S_true": 24
+  },
+  "encoder": {
+    "model_sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer_sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  }
+}
