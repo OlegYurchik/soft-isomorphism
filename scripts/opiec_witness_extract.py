@@ -50,10 +50,10 @@ def compact(row):
     return [s[0], relation, o[0], s[1], o[1]]
 
 
-def scan_batch(job):
+def scan_selected_batch(job):
     import fastavro
 
-    names, dsa = job
+    names, dsa, buckets, sentences = job
     seen = Counter()
     kept = []
     with ZipFile(RAW / "linked.zip") as archive:
@@ -69,8 +69,13 @@ def scan_batch(job):
                     aid = int(uid.split("_")[1])
                     if record["article_id"].rsplit("=", 1)[-1] != str(aid):
                         raise ValueError(f"Inconsistent source article {uid}")
-                    if aid in dsa or aid % 251 in (31, 157):
-                        kept.append([aid, uid, compact(record)])
+                    if aid in dsa or aid % 251 in buckets:
+                        item = [aid, uid, compact(record)]
+                        if sentences and item[2]:
+                            item.append(
+                                " ".join(t["word"] for t in record["sentence_linked"]["tokens"])
+                            )
+                        kept.append(item)
 
                 if len(markers) != block.num_records:
                     seen["fallback_blocks"] += 1
@@ -79,13 +84,18 @@ def scan_batch(job):
                     continue
                 for m in markers:
                     aid = int(m[1])
-                    if aid in dsa or aid % 251 in (31, 157):
+                    if aid in dsa or aid % 251 in buckets:
                         buf.seek(m.start())
                         record = fastavro.schemaless_reader(buf, block.writer_schema)
                         if not record["triple_id"].startswith(f"Wiki_{aid}_"):
                             raise ValueError("Avro offset mismatch")
                         store(record)
     return seen, kept
+
+
+def scan_batch(job):
+    names, dsa = job
+    return scan_selected_batch((names, dsa, (31, 157), False))
 
 
 def main(workers):

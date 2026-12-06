@@ -271,7 +271,9 @@ def index_names(args: argparse.Namespace) -> None:
     print(json.dumps({"indexed_entities": len(kg), "index": str(args.name_index)}))
 
 
-def link_candidates(index: sqlite3.Connection, label: str, limit: int = 5) -> list[str]:
+def link_candidates(
+    index: sqlite3.Connection, label: str, limit: int = 5, *, entities_only: bool = False
+) -> list[str]:
     cleaned = norm(label).replace('"', "")
     if len(cleaned) < 3:
         return []
@@ -291,7 +293,7 @@ def link_candidates(index: sqlite3.Connection, label: str, limit: int = 5) -> li
             ).fetchall()
         except sqlite3.OperationalError:
             rows = []
-        hits.update(row[0] for row in rows)
+        hits.update(row[0] for row in rows if not entities_only or not row[0].startswith('"'))
     ranked = sorted(hits, key=lambda kg_id: (label_distance(label, kg_id.replace("_", " ")), kg_id))
     return [kg_id for kg_id in ranked[:limit] if label_distance(label, kg_id.replace("_", " ")) < 1]
 
