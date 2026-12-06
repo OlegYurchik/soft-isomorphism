@@ -9,8 +9,10 @@ from factkg_e1_pilot import call_model
 from hotpotqa_bm25_pilot import api_key
 from hotpotqa_graph_pilot import append_jsonl, read_jsonl
 from missing_match_inputs import fingerprint, input_records
-from source_budget_pilot import SYSTEM, read_one
+from source_budget_pilot import SYSTEM, TOKENIZER, read_one
+from text_graph_path import BUDGET
 from text_graph_path_split import OUT, WORK
+from tokenizers import Tokenizer
 
 
 def read_gzip(path):
@@ -20,6 +22,55 @@ def read_gzip(path):
 
 def cache_key(question, blocks):
     return fingerprint(question + "\nSources:\n" + "".join(blocks))
+
+
+def metered_contexts(group, plan, predictions, empty, fetch=False):
+    """Apply a method-blind last budget check, preserving billed inputs for replay."""
+    path = OUT / f"{group}-budget.json.gz"
+    corrections = read_gzip(path) if path.exists() else {}
+    predictions.update(corrections)
+    tokenizer = Tokenizer.from_file(str(TOKENIZER))
+    credentials = None
+    for row in plan["rows"]:
+        for arm in row["arms"].values():
+            ids = list(arm["selected"])
+            superseded = []
+            while ids:
+                blocks = [plan["sources"][str(i)] for i in ids]
+                key = cache_key(row["question"], blocks)
+                if key not in predictions:
+                    if not fetch:
+                        raise ValueError(f"Missing measured context; run the reader for {group}")
+                    if credentials is None:
+                        credentials = api_key(argparse.Namespace(kilo_auth_provider="itmo_lab"))
+                    pred = read_one(
+                        (key, row["question"], blocks), key=credentials, record_invalid=True
+                    )
+                    predictions[key] = corrections[key] = pred
+                    with gzip.open(path, "wt") as file:
+                        json.dump(corrections, file, sort_keys=True, separators=(",", ":"))
+                excess = (
+                    predictions[key]["usage"]["prompt_tokens"]
+                    - empty[row["qid"]]["usage"]["prompt_tokens"]
+                    - BUDGET
+                )
+                if excess <= 0:
+                    break
+                superseded.append(key)
+                sizes = {
+                    i: len(tokenizer.encode(b, add_special_tokens=False).ids)
+                    for i, b in zip(ids, blocks, strict=True)
+                }
+                sufficient = [i for i in ids if sizes[i] >= excess]
+                remove = (
+                    min(sufficient, key=lambda i: (sizes[i], i))
+                    if sufficient
+                    else max(ids, key=lambda i: (sizes[i], -i))
+                )
+                ids.remove(remove)
+            if not ids:
+                raise ValueError(f"Cannot fit even one source for {row['qid']}")
+            arm.update(selected=ids, superseded=superseded)
 
 
 def read(group, calibration):
@@ -84,6 +135,9 @@ def read(group, calibration):
     assert set(cache) == required
     with gzip.open(archive, "wt") as file:
         json.dump(cache, file, sort_keys=True, separators=(",", ":"))
+    if not calibration:
+        empty = read_gzip(OUT / f"{group}-empty.json.gz")
+        metered_contexts(group, plan, cache, empty, fetch=True)
 
 
 if __name__ == "__main__":

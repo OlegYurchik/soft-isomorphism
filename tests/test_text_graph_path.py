@@ -26,3 +26,27 @@ def test_connected_pair_can_win_but_only_one_edge_bonus_is_paid():
 def test_an_over_budget_pair_cannot_displace_a_feasible_singleton():
     data = index([140, 130, 100])
     assert pack(data, {0: 0.8, 1: 0.77, 2: 0.84}, [(0, 1)]) == [0, 2]
+
+
+def test_provider_budget_guard_trims_identical_inputs_identically(tmp_path, monkeypatch):
+    import text_graph_path_reader as reader
+
+    monkeypatch.setattr(reader, "OUT", tmp_path)
+    tokenizer = SimpleNamespace(encode=lambda block, **_: SimpleNamespace(ids=block.split()))
+    monkeypatch.setattr(reader, "Tokenizer", SimpleNamespace(from_file=lambda _: tokenizer))
+    blocks = ["one two three four five", "six seven eight nine ten eleven twelve"]
+    question = "Which source?"
+    original = reader.cache_key(question, blocks)
+    trimmed = reader.cache_key(question, blocks[1:])
+    predictions = {
+        original: {"usage": {"prompt_tokens": 270}},
+        trimmed: {"usage": {"prompt_tokens": 261}},
+    }
+    arms = {name: {"selected": [0, 1]} for name in ("text", "path")}
+    plan = {
+        "sources": dict(zip(("0", "1"), blocks, strict=True)),
+        "rows": [dict(qid="q", question=question, arms=arms)],
+    }
+    reader.metered_contexts("primary", plan, predictions, {"q": {"usage": {"prompt_tokens": 10}}})
+    for arm in arms.values():
+        assert arm == {"selected": [1], "superseded": [original]}
