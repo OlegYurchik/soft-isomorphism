@@ -1,0 +1,62 @@
+{
+  "evaluation": {
+    "128": {
+      "n": 500,
+      "changed": 0,
+      "post_found": 20,
+      "post_complete_sources": 5,
+      "joint_found": 20,
+      "joint_complete_sources": 5
+    },
+    "256": {
+      "n": 500,
+      "changed": 0,
+      "post_found": 22,
+      "post_complete_sources": 6,
+      "post_em": 11,
+      "post_joint": 3,
+      "joint_found": 22,
+      "joint_complete_sources": 6,
+      "joint_em": 11,
+      "joint_joint": 3
+    },
+    "512": {
+      "n": 500,
+      "changed": 0,
+      "post_found": 22,
+      "post_complete_sources": 6,
+      "joint_found": 22,
+      "joint_complete_sources": 6
+    }
+  },
+  "musique": {
+    "128": {
+      "n": 40,
+      "changed": 0,
+      "post_found": 0,
+      "post_complete_sources": 0,
+      "joint_found": 0,
+      "joint_complete_sources": 0
+    },
+    "256": {
+      "n": 40,
+      "changed": 0,
+      "post_found": 0,
+      "post_complete_sources": 0,
+      "post_em": 0,
+      "post_joint": 0,
+      "joint_found": 0,
+      "joint_complete_sources": 0,
+      "joint_em": 0,
+      "joint_joint": 0
+    },
+    "512": {
+      "n": 40,
+      "changed": 0,
+      "post_found": 0,
+      "post_complete_sources": 0,
+      "joint_found": 0,
+      "joint_complete_sources": 0
+    }
+  }
+}
