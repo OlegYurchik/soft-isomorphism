@@ -1,0 +1,576 @@
+{
+  "A": {
+    "n": 400,
+    "resolved_names": 312,
+    "exact_link_pairs": 127,
+    "all": {
+      "direct": {
+        "sufficient": 14,
+        "insufficient": 1,
+        "uncertain": 0,
+        "abstain": 385,
+        "given_entity_ids": 36
+      },
+      "equivalent": {
+        "sufficient": 14,
+        "insufficient": 1,
+        "uncertain": 0,
+        "abstain": 385,
+        "given_entity_ids": 36
+      },
+      "directed": {
+        "sufficient": 16,
+        "insufficient": 3,
+        "uncertain": 2,
+        "abstain": 379,
+        "given_entity_ids": 54
+      },
+      "symmetric": {
+        "sufficient": 16,
+        "insufficient": 3,
+        "uncertain": 2,
+        "abstain": 379,
+        "given_entity_ids": 54
+      },
+      "empirical": {
+        "sufficient": 14,
+        "insufficient": 1,
+        "uncertain": 0,
+        "abstain": 385,
+        "given_entity_ids": 36
+      }
+    },
+    "families": {
+      "composition": {
+        "n": 78,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 78,
+          "given_entity_ids": 1
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 78,
+          "given_entity_ids": 1
+        },
+        "directed": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 77,
+          "given_entity_ids": 3
+        },
+        "symmetric": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 77,
+          "given_entity_ids": 3
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 78,
+          "given_entity_ids": 1
+        }
+      },
+      "creation": {
+        "n": 128,
+        "direct": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 114,
+          "given_entity_ids": 34
+        },
+        "equivalent": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 114,
+          "given_entity_ids": 34
+        },
+        "directed": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 114,
+          "given_entity_ids": 34
+        },
+        "symmetric": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 114,
+          "given_entity_ids": 34
+        },
+        "empirical": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 114,
+          "given_entity_ids": 34
+        }
+      },
+      "kinship": {
+        "n": 37,
+        "direct": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 36,
+          "given_entity_ids": 1
+        },
+        "equivalent": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 36,
+          "given_entity_ids": 1
+        },
+        "directed": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 36,
+          "given_entity_ids": 1
+        },
+        "symmetric": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 36,
+          "given_entity_ids": 1
+        },
+        "empirical": {
+          "sufficient": 1,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 36,
+          "given_entity_ids": 1
+        }
+      },
+      "membership": {
+        "n": 117,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 117,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 117,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 1,
+          "insufficient": 2,
+          "uncertain": 1,
+          "abstain": 113,
+          "given_entity_ids": 15
+        },
+        "symmetric": {
+          "sufficient": 1,
+          "insufficient": 2,
+          "uncertain": 1,
+          "abstain": 113,
+          "given_entity_ids": 15
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 117,
+          "given_entity_ids": 0
+        }
+      },
+      "participation": {
+        "n": 6,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 6,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 6,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 6,
+          "given_entity_ids": 0
+        },
+        "symmetric": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 6,
+          "given_entity_ids": 0
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 6,
+          "given_entity_ids": 0
+        }
+      },
+      "proximity": {
+        "n": 34,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 34,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 34,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 1,
+          "abstain": 33,
+          "given_entity_ids": 1
+        },
+        "symmetric": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 1,
+          "abstain": 33,
+          "given_entity_ids": 1
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 34,
+          "given_entity_ids": 0
+        }
+      }
+    },
+    "paired_directed": {
+      "direct": {
+        "gains": 2,
+        "losses": 0,
+        "two_sided_exact_p": 0.5
+      },
+      "equivalent": {
+        "gains": 2,
+        "losses": 0,
+        "two_sided_exact_p": 0.5
+      }
+    }
+  },
+  "B": {
+    "n": 400,
+    "resolved_names": 307,
+    "exact_link_pairs": 120,
+    "all": {
+      "direct": {
+        "sufficient": 14,
+        "insufficient": 3,
+        "uncertain": 0,
+        "abstain": 383,
+        "given_entity_ids": 33
+      },
+      "equivalent": {
+        "sufficient": 14,
+        "insufficient": 3,
+        "uncertain": 0,
+        "abstain": 383,
+        "given_entity_ids": 33
+      },
+      "directed": {
+        "sufficient": 16,
+        "insufficient": 7,
+        "uncertain": 1,
+        "abstain": 376,
+        "given_entity_ids": 57
+      },
+      "symmetric": {
+        "sufficient": 16,
+        "insufficient": 7,
+        "uncertain": 1,
+        "abstain": 376,
+        "given_entity_ids": 57
+      },
+      "empirical": {
+        "sufficient": 14,
+        "insufficient": 3,
+        "uncertain": 0,
+        "abstain": 383,
+        "given_entity_ids": 33
+      }
+    },
+    "families": {
+      "composition": {
+        "n": 69,
+        "direct": {
+          "sufficient": 1,
+          "insufficient": 2,
+          "uncertain": 0,
+          "abstain": 66,
+          "given_entity_ids": 3
+        },
+        "equivalent": {
+          "sufficient": 1,
+          "insufficient": 2,
+          "uncertain": 0,
+          "abstain": 66,
+          "given_entity_ids": 3
+        },
+        "directed": {
+          "sufficient": 2,
+          "insufficient": 2,
+          "uncertain": 0,
+          "abstain": 65,
+          "given_entity_ids": 4
+        },
+        "symmetric": {
+          "sufficient": 2,
+          "insufficient": 2,
+          "uncertain": 0,
+          "abstain": 65,
+          "given_entity_ids": 4
+        },
+        "empirical": {
+          "sufficient": 1,
+          "insufficient": 2,
+          "uncertain": 0,
+          "abstain": 66,
+          "given_entity_ids": 3
+        }
+      },
+      "creation": {
+        "n": 134,
+        "direct": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 120,
+          "given_entity_ids": 30
+        },
+        "equivalent": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 120,
+          "given_entity_ids": 30
+        },
+        "directed": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 120,
+          "given_entity_ids": 30
+        },
+        "symmetric": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 120,
+          "given_entity_ids": 30
+        },
+        "empirical": {
+          "sufficient": 13,
+          "insufficient": 1,
+          "uncertain": 0,
+          "abstain": 120,
+          "given_entity_ids": 30
+        }
+      },
+      "kinship": {
+        "n": 28,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 28,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 28,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 28,
+          "given_entity_ids": 0
+        },
+        "symmetric": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 28,
+          "given_entity_ids": 0
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 28,
+          "given_entity_ids": 0
+        }
+      },
+      "membership": {
+        "n": 132,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 132,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 132,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 1,
+          "insufficient": 4,
+          "uncertain": 1,
+          "abstain": 126,
+          "given_entity_ids": 23
+        },
+        "symmetric": {
+          "sufficient": 1,
+          "insufficient": 4,
+          "uncertain": 1,
+          "abstain": 126,
+          "given_entity_ids": 23
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 132,
+          "given_entity_ids": 0
+        }
+      },
+      "participation": {
+        "n": 7,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 7,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 7,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 7,
+          "given_entity_ids": 0
+        },
+        "symmetric": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 7,
+          "given_entity_ids": 0
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 7,
+          "given_entity_ids": 0
+        }
+      },
+      "proximity": {
+        "n": 30,
+        "direct": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 30,
+          "given_entity_ids": 0
+        },
+        "equivalent": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 30,
+          "given_entity_ids": 0
+        },
+        "directed": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 30,
+          "given_entity_ids": 0
+        },
+        "symmetric": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 30,
+          "given_entity_ids": 0
+        },
+        "empirical": {
+          "sufficient": 0,
+          "insufficient": 0,
+          "uncertain": 0,
+          "abstain": 30,
+          "given_entity_ids": 0
+        }
+      }
+    },
+    "paired_directed": {
+      "direct": {
+        "gains": 2,
+        "losses": 0,
+        "two_sided_exact_p": 0.5
+      },
+      "equivalent": {
+        "gains": 2,
+        "losses": 0,
+        "two_sided_exact_p": 0.5
+      }
+    }
+  },
+  "families_meeting_criterion_vs_direct": [
+    "composition"
+  ],
+  "families_meeting_criterion_vs_equivalent": [
+    "composition"
+  ]
+}

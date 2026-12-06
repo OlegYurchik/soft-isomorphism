@@ -1,0 +1,372 @@
+[
+  {
+    "id": "Wiki_2095618_1_29",
+    "goal": "member",
+    "bound": [
+      "Ian_Whiteman",
+      "Mighty_Baby"
+    ],
+    "selected": [
+      "Mighty_Baby",
+      "formerBandMember",
+      "Ian_Whiteman"
+    ],
+    "available": [
+      [
+        "Mighty_Baby",
+        "formerBandMember",
+        "Ian_Whiteman"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_157707_4_2",
+    "goal": "part",
+    "bound": [
+      "War_of_the_Second_Coalition",
+      "French_Revolutionary_Wars"
+    ],
+    "selected": [
+      "War_of_the_Second_Coalition",
+      "isPartOfMilitaryConflict",
+      "French_Revolutionary_Wars"
+    ],
+    "available": [
+      [
+        "War_of_the_Second_Coalition",
+        "isPartOfMilitaryConflict",
+        "French_Revolutionary_Wars"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_23180120_0_2",
+    "goal": "member",
+    "bound": [
+      "Jean-Paul_Procureur",
+      "Centre_démocrate_humaniste"
+    ],
+    "selected": [
+      "Jean-Paul_Procureur",
+      "party",
+      "Centre_démocrate_humaniste"
+    ],
+    "available": [
+      [
+        "Jean-Paul_Procureur",
+        "party",
+        "Centre_démocrate_humaniste"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_22834302_32_1",
+    "goal": "near",
+    "bound": [
+      "Oakmont_Country_Club",
+      "Pittsburgh"
+    ],
+    "selected": [
+      "Oakmont_Country_Club",
+      "nearestCity",
+      "Pittsburgh"
+    ],
+    "available": [
+      [
+        "Oakmont_Country_Club",
+        "nearestCity",
+        "Pittsburgh"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_42151262_1_5",
+    "goal": "member",
+    "bound": [
+      "Donna_Jean_Godchaux",
+      "Grateful_Dead"
+    ],
+    "selected": [
+      "Donna_Jean_Godchaux",
+      "associatedBand",
+      "Grateful_Dead"
+    ],
+    "available": [
+      [
+        "Donna_Jean_Godchaux",
+        "associatedActs",
+        "Grateful_Dead"
+      ],
+      [
+        "Donna_Jean_Godchaux",
+        "associatedBand",
+        "Grateful_Dead"
+      ],
+      [
+        "Donna_Jean_Godchaux",
+        "associatedMusicalArtist",
+        "Grateful_Dead"
+      ],
+      [
+        "Grateful_Dead",
+        "formerBandMember",
+        "Donna_Jean_Godchaux"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_10431328_4_2",
+    "goal": "member",
+    "bound": [
+      "Gerald_Casale",
+      "Devo"
+    ],
+    "selected": [
+      "Gerald_Casale",
+      "associatedBand",
+      "Devo"
+    ],
+    "available": [
+      [
+        "Gerald_Casale",
+        "associatedBand",
+        "Devo"
+      ],
+      [
+        "Gerald_Casale",
+        "associatedMusicalArtist",
+        "Devo"
+      ],
+      [
+        "Devo",
+        "bandMember",
+        "Gerald_Casale"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_8767513_8_2",
+    "goal": "member",
+    "bound": [
+      "Ben_Chifley",
+      "Australian_Labor_Party"
+    ],
+    "selected": [
+      "Ben_Chifley",
+      "party",
+      "Australian_Labor_Party"
+    ],
+    "available": [
+      [
+        "Ben_Chifley",
+        "office",
+        "Australian_Labor_Party"
+      ],
+      [
+        "Ben_Chifley",
+        "party",
+        "Australian_Labor_Party"
+      ],
+      [
+        "Ben_Chifley",
+        "title",
+        "Australian_Labor_Party"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_6869642_4_2",
+    "goal": "member",
+    "bound": [
+      "Kevin_Ayers",
+      "The_Wilde_Flowers"
+    ],
+    "selected": [
+      "The_Wilde_Flowers",
+      "formerBandMember",
+      "Kevin_Ayers"
+    ],
+    "available": [
+      [
+        "The_Wilde_Flowers",
+        "formerBandMember",
+        "Kevin_Ayers"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_241099_157_2",
+    "goal": "member",
+    "bound": [
+      "Tim_Hauser",
+      "The_Manhattan_Transfer"
+    ],
+    "selected": [
+      "Tim_Hauser",
+      "associatedBand",
+      "The_Manhattan_Transfer"
+    ],
+    "available": [
+      [
+        "Tim_Hauser",
+        "associatedActs",
+        "The_Manhattan_Transfer"
+      ],
+      [
+        "Tim_Hauser",
+        "associatedBand",
+        "The_Manhattan_Transfer"
+      ],
+      [
+        "Tim_Hauser",
+        "associatedMusicalArtist",
+        "The_Manhattan_Transfer"
+      ],
+      [
+        "The_Manhattan_Transfer",
+        "formerBandMember",
+        "Tim_Hauser"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_32023894_3_3",
+    "goal": "member",
+    "bound": [
+      "Chris_Vrenna",
+      "Nine_Inch_Nails"
+    ],
+    "selected": [
+      "Chris_Vrenna",
+      "associatedBand",
+      "Nine_Inch_Nails"
+    ],
+    "available": [
+      [
+        "Chris_Vrenna",
+        "associatedActs",
+        "Nine_Inch_Nails"
+      ],
+      [
+        "Chris_Vrenna",
+        "associatedBand",
+        "Nine_Inch_Nails"
+      ],
+      [
+        "Chris_Vrenna",
+        "associatedMusicalArtist",
+        "Nine_Inch_Nails"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_22899064_17_2",
+    "goal": "member",
+    "bound": [
+      "Kurupt",
+      "Tha_Dogg_Pound"
+    ],
+    "selected": [
+      "Kurupt",
+      "associatedBand",
+      "Tha_Dogg_Pound"
+    ],
+    "available": [
+      [
+        "Kurupt",
+        "associatedActs",
+        "Tha_Dogg_Pound"
+      ],
+      [
+        "Kurupt",
+        "associatedBand",
+        "Tha_Dogg_Pound"
+      ],
+      [
+        "Kurupt",
+        "associatedMusicalArtist",
+        "Tha_Dogg_Pound"
+      ],
+      [
+        "Tha_Dogg_Pound",
+        "bandMember",
+        "Kurupt"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_29416781_8_3",
+    "goal": "part",
+    "bound": [
+      "Ubuntu_Local_Municipality",
+      "Pixley_ka_Seme_District_Municipality"
+    ],
+    "selected": [
+      "Ubuntu_Local_Municipality",
+      "district",
+      "Pixley_ka_Seme_District_Municipality"
+    ],
+    "available": [
+      [
+        "Ubuntu_Local_Municipality",
+        "district",
+        "Pixley_ka_Seme_District_Municipality"
+      ],
+      [
+        "Pixley_ka_Seme_District_Municipality",
+        "p",
+        "Ubuntu_Local_Municipality"
+      ]
+    ]
+  },
+  {
+    "id": "Wiki_3266597_348_4",
+    "goal": "member",
+    "bound": [
+      "Dejan_Cukić",
+      "Bajaga_i_Instruktori"
+    ],
+    "selected": [
+      "Dejan_Cukić",
+      "associatedBand",
+      "Bajaga_i_Instruktori"
+    ],
+    "available": [
+      [
+        "Dejan_Cukić",
+        "associatedActs",
+        "Bajaga_i_Instruktori"
+      ],
+      [
+        "Dejan_Cukić",
+        "associatedBand",
+        "Bajaga_i_Instruktori"
+      ],
+      [
+        "Dejan_Cukić",
+        "associatedMusicalArtist",
+        "Bajaga_i_Instruktori"
+      ],
+      [
+        "Bajaga_i_Instruktori",
+        "associatedActs",
+        "Dejan_Cukić"
+      ],
+      [
+        "Bajaga_i_Instruktori",
+        "associatedBand",
+        "Dejan_Cukić"
+      ],
+      [
+        "Bajaga_i_Instruktori",
+        "associatedMusicalArtist",
+        "Dejan_Cukić"
+      ],
+      [
+        "Bajaga_i_Instruktori",
+        "formerBandMember",
+        "Dejan_Cukić"
+      ]
+    ]
+  }
+]

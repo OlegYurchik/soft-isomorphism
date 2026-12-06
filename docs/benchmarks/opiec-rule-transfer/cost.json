@@ -1,0 +1,54 @@
+{
+  "schema_compile_seconds": 0.07774011499714106,
+  "fts_seconds": 12.89349132598727,
+  "fts_worker_cpu_seconds": 73.80435982199995,
+  "surfaces": 1483,
+  "snapshot_seconds": 18.599849540012656,
+  "binding_seconds": 0.1402659089944791,
+  "shared_index": {
+    "outgoing_lists": 14694,
+    "outgoing_entries": 24505,
+    "ordered_pairs_requested": 1297,
+    "seconds": 1.8145497280056588
+  },
+  "names_direct": {
+    "seconds": 0.00021399755496531725,
+    "property_tests": 166
+  },
+  "names_equivalent": {
+    "seconds": 0.00017564103472977877,
+    "property_tests": 166
+  },
+  "names_directed": {
+    "seconds": 0.0001688776828814298,
+    "property_tests": 166
+  },
+  "names_symmetric": {
+    "seconds": 0.00015995794092305005,
+    "property_tests": 166
+  },
+  "names_empirical": {
+    "seconds": 0.000152616819832474,
+    "property_tests": 166
+  },
+  "links_direct": {
+    "seconds": 0.00020336368470452726,
+    "property_tests": 340
+  },
+  "links_equivalent": {
+    "seconds": 0.00016671381308697164,
+    "property_tests": 340
+  },
+  "links_directed": {
+    "seconds": 0.000182513176696375,
+    "property_tests": 340
+  },
+  "links_symmetric": {
+    "seconds": 0.00017409209976904094,
+    "property_tests": 340
+  },
+  "links_empirical": {
+    "seconds": 0.0001636626257095486,
+    "property_tests": 340
+  }
+}
