@@ -1,5 +1,6 @@
 """Freeze disjoint question cohorts for the full-text graph experiment."""
 
+import argparse
 import json
 import re
 from pathlib import Path
@@ -18,7 +19,11 @@ def normalized(question):
     return " ".join(question.casefold().split())
 
 
-def freeze():
+def split_path(group):
+    return OUT / ("evidence-split.json" if group == "evidence" else "split.json")
+
+
+def freeze(evidence=False):
     paths = [*Path("configs/splits").glob("hotpotqa*.json")]
     paths.append(OUT.parent / "missing-match/split.json")
     excluded = set().union(*(set(re.findall(r'"([0-9a-f]{24})"', p.read_text())) for p in paths))
@@ -33,15 +38,22 @@ def freeze():
         if row["id"] not in excluded and q not in old:
             chosen.append(row["id"])
             old.add(q)
-        if len(chosen) == 400:
+        if len(chosen) == (600 if evidence else 400):
             break
-    assert len(set(chosen)) == 400
-    splits = {"primary": chosen[:200], "replication": chosen[200:]}
-    path = OUT / "split.json"
+    assert len(set(chosen)) == (600 if evidence else 400)
+    splits = {"primary": chosen[:200], "replication": chosen[200:400]}
+    path = split_path("primary")
+    if evidence:
+        if json.loads(path.read_text()) != splits:
+            raise ValueError("Primary and reserve IDs must match the preregistered split")
+        splits = {"evidence": chosen[400:]}
+        path = split_path("evidence")
     if path.exists() and json.loads(path.read_text()) != splits:
         raise ValueError("Frozen split differs")
     path.write_text(json.dumps(splits, indent=2) + "\n")
 
 
 if __name__ == "__main__":
-    freeze()
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--evidence", action="store_true")
+    freeze(cli.parse_args().evidence)

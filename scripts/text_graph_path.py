@@ -13,7 +13,7 @@ from hotpotqa_bridge_matching import STOP, Reranker, normalized
 from missing_match_inputs import input_records, restore_new, sentence_indexes
 from source_budget_inputs import restore
 from source_budget_pilot import BM25, TOKENIZER
-from text_graph_path_split import OUT
+from text_graph_path_split import OUT, split_path
 from tokenizers import Tokenizer
 
 from soft_isomorphism.hotpotqa import Sentence
@@ -152,7 +152,7 @@ def pack(index, scores, edges=()):
 
 def prepare(group, verify=False):
     start = time.perf_counter()
-    ids = json.loads((OUT / "split.json").read_text())[group]
+    ids = json.loads(split_path(group).read_text())[group]
     inputs = input_records(ids)
     old, _ = restore()
     extra, _ = restore_new()
@@ -227,7 +227,7 @@ def prepare(group, verify=False):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("group", choices=("primary", "replication"))
+    cli.add_argument("group", choices=("primary", "replication", "evidence"))
     cli.add_argument("--verify", action="store_true")
     args = cli.parse_args()
     prepare(args.group, args.verify)
