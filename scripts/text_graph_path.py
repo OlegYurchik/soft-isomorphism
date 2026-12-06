@@ -77,9 +77,10 @@ class SentenceIndex:
             ).ids
         )
 
-    def candidates(self, order, scores):
+    def candidates(self, order, scores, *, expand_short_pools=False):
         base = order[:48]
         selected = dict.fromkeys(base[:32])
+        capacity = len(selected) + 16 if expand_short_pools else len(base)
         seen = set()
         for seed in base[:8]:
             for title in self.links[seed]:
@@ -88,10 +89,10 @@ class SentenceIndex:
                 seen.add(title)
                 section = self.by_title[title]
                 for i in (section[0], min(section, key=lambda x: (-scores[x], x))):
-                    if len(selected) < len(base):
+                    if len(selected) < capacity:
                         selected[i] = None
         for i in base:
-            if len(selected) == len(base):
+            if len(selected) == capacity:
                 break
             selected[i] = None
         edges = sorted(
@@ -102,7 +103,7 @@ class SentenceIndex:
                 if self.keys[i][0] in self.links[seed]
             }
         )
-        assert len(base) == len(selected)
+        assert len(base) <= len(selected) <= capacity
         return base, list(selected), edges
 
 
