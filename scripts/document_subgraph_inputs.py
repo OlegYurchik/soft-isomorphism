@@ -108,9 +108,8 @@ def write_archive(path, rows):
             f.write((json.dumps(row, ensure_ascii=False) + "\n").encode())
 
 
-def main():
+def read_articles(buckets):
     human = {int(uid.split("_")[1]) for uid in published()}
-    buckets = set().union(*SPLITS.values())
     with ZipFile(RAW / "linked.zip") as archive:
         files = sorted(n for n in archive.namelist() if n.endswith(".avro"))
     grouped = defaultdict(list)
@@ -122,6 +121,11 @@ def main():
             for aid, uid, edge, *text in rows:
                 if aid not in human and edge:
                     grouped[aid].append((uid, edge, text[0]))
+    return grouped, counts
+
+
+def main():
+    grouped, counts = read_articles(set().union(*SPLITS.values()))
     seen = set()
     all_rows = []
     for split, bucket in SPLITS.items():

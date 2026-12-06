@@ -1,0 +1,14 @@
+{
+  "snapshot_seconds": 16.573804104991723,
+  "encoder_seconds": 3.9361837529868353,
+  "model_sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+  "index": {
+    "headers_built": 55775,
+    "header_source_items": 640005,
+    "prepare_seconds": 1.5342657745350152,
+    "postings_built": 133180,
+    "posting_source_entries": 4796255
+  },
+  "documents": 1412,
+  "decisions": 42360
+}

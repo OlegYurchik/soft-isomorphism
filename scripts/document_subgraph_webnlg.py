@@ -16,6 +16,25 @@ PARQUET = Path("data/evaluation/document-subgraph/webnlg-validation.parquet")
 CHECKSUM = "8f826d4db058ca18edc3aa937268077a63cea87234834a9d3511eccae774494c"
 
 
+def hidden_pair(adj):
+    possible = []
+    for h in adj:
+        for t in adj[h]:
+            left, right = adj[h] - {t}, adj[t] - {h}
+            if h < t and left and right and len(left | right) >= 2:
+                possible.append(
+                    (
+                        (
+                            -min(len(left), len(right)),
+                            -len(left) - len(right),
+                            digest(json.dumps([h, t])),
+                        ),
+                        (h, t),
+                    )
+                )
+    return min(possible)[1] if possible else None
+
+
 def materialize():
     import pyarrow.parquet as pq
 
@@ -48,24 +67,9 @@ def materialize():
                 continue
             if split != "validation" and not (4 <= len(adj) <= 7 and 3 <= len(edges) <= 10):
                 continue
-            possible = []
-            for h in adj:
-                for t in adj[h]:
-                    left, right = adj[h] - {t}, adj[t] - {h}
-                    if h < t and left and right and len(left | right) >= 2:
-                        possible.append(
-                            (
-                                (
-                                    -min(len(left), len(right)),
-                                    -len(left) - len(right),
-                                    digest(json.dumps([h, t])),
-                                ),
-                                (h, t),
-                            )
-                        )
-            if not possible:
+            pair = hidden_pair(adj)
+            if pair is None:
                 continue
-            _, pair = min(possible)
             if pair in used_pairs:
                 continue
             used_pairs.add(pair)

@@ -1,0 +1,5873 @@
+[
+  {
+    "split": "197",
+    "mode": "direction",
+    "limit": 128,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 1,
+        "abstain": 199,
+        "stopped": 116,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 16806,
+        "header": 9695,
+        "seconds": 0.021878805418964475,
+        "entry": 5739,
+        "probe": 1372
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 113,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 16615,
+        "header": 10072,
+        "seconds": 0.00945673102978617,
+        "entry": 3849,
+        "probe": 2694
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 107,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 16440,
+        "header": 9642,
+        "seconds": 0.00754005485214293,
+        "entry": 6776,
+        "probe": 22
+      },
+      "first": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 115,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 16722,
+        "header": 10525,
+        "seconds": 0.009117922891164199,
+        "entry": 1646,
+        "probe": 4551
+      },
+      "rare": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 1,
+        "abstain": 199,
+        "stopped": 109,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 16284,
+        "header": 10350,
+        "seconds": 0.0076235726301092654,
+        "entry": 1237,
+        "probe": 4697
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 3
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      }
+    }
+  },
+  {
+    "split": "197",
+    "mode": "direction",
+    "limit": 512,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 4,
+        "correct": 0,
+        "wrong": 4,
+        "abstain": 196,
+        "stopped": 87,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 54650,
+        "header": 13055,
+        "seconds": 0.08091553807025775,
+        "entry": 28590,
+        "probe": 13005
+      },
+      "pool32": {
+        "found": 4,
+        "correct": 0,
+        "wrong": 5,
+        "abstain": 195,
+        "stopped": 82,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 0,
+        "reads": 52182,
+        "header": 13322,
+        "seconds": 0.027154129842529073,
+        "entry": 5551,
+        "probe": 33309
+      },
+      "materialized": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 197,
+        "stopped": 89,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 52801,
+        "header": 11887,
+        "seconds": 0.02248268309631385,
+        "entry": 40887,
+        "probe": 27
+      },
+      "first": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 194,
+        "stopped": 102,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 0,
+        "reads": 57479,
+        "header": 13978,
+        "seconds": 0.027837984991492704,
+        "entry": 8888,
+        "probe": 34613
+      },
+      "rare": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 7,
+        "abstain": 193,
+        "stopped": 90,
+        "wrong_in_truncated_search": 7,
+        "correct_in_truncated_search": 0,
+        "reads": 53435,
+        "header": 13130,
+        "seconds": 0.023401585058309138,
+        "entry": 5079,
+        "probe": 35226
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 1,
+          "losses": 3,
+          "exact_p": 0.625
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 8
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 1,
+          "losses": 3,
+          "exact_p": 0.625
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 7
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 2,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 6
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      }
+    }
+  },
+  {
+    "split": "197",
+    "mode": "direction",
+    "limit": 2048,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 6,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 197,
+        "stopped": 51,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 165010,
+        "header": 18201,
+        "seconds": 0.2830161771271378,
+        "entry": 92534,
+        "probe": 54275
+      },
+      "pool32": {
+        "found": 6,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 194,
+        "stopped": 44,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 144739,
+        "header": 17324,
+        "seconds": 0.06531649630051106,
+        "entry": 5551,
+        "probe": 121864
+      },
+      "materialized": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 5,
+        "abstain": 195,
+        "stopped": 80,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 0,
+        "reads": 182080,
+        "header": 14464,
+        "seconds": 0.0734760460909456,
+        "entry": 167396,
+        "probe": 220
+      },
+      "first": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 15,
+        "abstain": 185,
+        "stopped": 86,
+        "wrong_in_truncated_search": 12,
+        "correct_in_truncated_search": 0,
+        "reads": 200976,
+        "header": 23467,
+        "seconds": 0.09204118198249489,
+        "entry": 36253,
+        "probe": 141256
+      },
+      "rare": {
+        "found": 4,
+        "correct": 0,
+        "wrong": 13,
+        "abstain": 187,
+        "stopped": 74,
+        "wrong_in_truncated_search": 10,
+        "correct_in_truncated_search": 0,
+        "reads": 177106,
+        "header": 17697,
+        "seconds": 0.07329033472342417,
+        "entry": 17612,
+        "probe": 141797
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 1,
+          "losses": 3,
+          "exact_p": 0.625
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 10
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 1,
+          "losses": 3,
+          "exact_p": 0.625
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 13
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 2,
+          "losses": 0,
+          "exact_p": 0.5
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 10
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 2,
+          "losses": 0,
+          "exact_p": 0.5
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 8
+      }
+    }
+  },
+  {
+    "split": "197",
+    "mode": "soft",
+    "limit": 128,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 36,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 9641,
+        "header": 8829,
+        "seconds": 0.01637105317786336,
+        "entry": 804,
+        "probe": 8
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 32,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 9392,
+        "header": 8872,
+        "seconds": 0.00393443091888912,
+        "entry": 432,
+        "probe": 88
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 33,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 9454,
+        "header": 8916,
+        "seconds": 0.0032406039827037603,
+        "entry": 538
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 32,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 9399,
+        "header": 9163,
+        "seconds": 0.003489146038191393,
+        "entry": 141,
+        "probe": 95
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 32,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 9361,
+        "header": 9146,
+        "seconds": 0.003114156745141372,
+        "entry": 122,
+        "probe": 93
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "197",
+    "mode": "soft",
+    "limit": 512,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 30,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 21285,
+        "header": 9761,
+        "seconds": 0.028338857868220657,
+        "entry": 11243,
+        "probe": 281
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 9,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 15967,
+        "header": 11250,
+        "seconds": 0.00955378357321024,
+        "entry": 1446,
+        "probe": 3271
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 22,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 18985,
+        "header": 10073,
+        "seconds": 0.006859195214929059,
+        "entry": 8902,
+        "probe": 10
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 18,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 18109,
+        "header": 14578,
+        "seconds": 0.008235913323005661,
+        "entry": 2409,
+        "probe": 1122
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 10,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 15740,
+        "header": 13186,
+        "seconds": 0.006323453155346215,
+        "entry": 1597,
+        "probe": 957
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "197",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 20,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 60695,
+        "header": 10895,
+        "seconds": 0.12844505289103836,
+        "entry": 48639,
+        "probe": 1161
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 0,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 22887,
+        "header": 12187,
+        "seconds": 0.01278423416079022,
+        "entry": 1446,
+        "probe": 9254
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 4,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 38997,
+        "header": 15583,
+        "seconds": 0.015652064030291513,
+        "entry": 23404,
+        "probe": 10
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 10,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 38961,
+        "header": 25796,
+        "seconds": 0.018499153724405915,
+        "entry": 8553,
+        "probe": 4612
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 2,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 22831,
+        "header": 17852,
+        "seconds": 0.009090935694985092,
+        "entry": 3444,
+        "probe": 1535
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "229",
+    "mode": "direction",
+    "limit": 128,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 108,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 15782,
+        "header": 8596,
+        "entry": 5965,
+        "seconds": 0.022843950282549486,
+        "probe": 1221
+      },
+      "pool32": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 101,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 15362,
+        "header": 8885,
+        "entry": 3932,
+        "probe": 2545,
+        "seconds": 0.009985505952499807
+      },
+      "materialized": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 197,
+        "stopped": 95,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 15134,
+        "header": 8469,
+        "entry": 6628,
+        "seconds": 0.007665543293114752,
+        "probe": 37
+      },
+      "first": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 197,
+        "stopped": 104,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 15751,
+        "header": 9455,
+        "entry": 1889,
+        "probe": 4407,
+        "seconds": 0.009218705352395773
+      },
+      "rare": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 96,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 15170,
+        "header": 9071,
+        "entry": 1258,
+        "probe": 4841,
+        "seconds": 0.0072162619908340275
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 2,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 3
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      }
+    }
+  },
+  {
+    "split": "229",
+    "mode": "direction",
+    "limit": 512,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 6,
+        "correct": 1,
+        "wrong": 1,
+        "abstain": 198,
+        "stopped": 78,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 49726,
+        "header": 12079,
+        "entry": 25071,
+        "probe": 12576,
+        "seconds": 0.07373783164075576
+      },
+      "pool32": {
+        "found": 6,
+        "correct": 1,
+        "wrong": 2,
+        "abstain": 197,
+        "stopped": 69,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 45880,
+        "header": 11763,
+        "entry": 4984,
+        "probe": 29133,
+        "seconds": 0.023826580756576732
+      },
+      "materialized": {
+        "found": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 195,
+        "stopped": 71,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 45172,
+        "header": 11080,
+        "entry": 33878,
+        "seconds": 0.020795762917259708,
+        "probe": 214
+      },
+      "first": {
+        "found": 6,
+        "correct": 1,
+        "wrong": 5,
+        "abstain": 194,
+        "stopped": 85,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 52089,
+        "header": 12586,
+        "entry": 9316,
+        "probe": 30187,
+        "seconds": 0.025956087425583974
+      },
+      "rare": {
+        "found": 4,
+        "correct": 0,
+        "wrong": 8,
+        "abstain": 192,
+        "stopped": 71,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 0,
+        "reads": 46466,
+        "header": 11194,
+        "entry": 5023,
+        "probe": 30249,
+        "seconds": 0.020322139811469242
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 8
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 7
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 2,
+          "exact_p": 0.5
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 4
+      }
+    }
+  },
+  {
+    "split": "229",
+    "mode": "direction",
+    "limit": 2048,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 7,
+        "correct": 1,
+        "wrong": 5,
+        "abstain": 194,
+        "stopped": 40,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 142931,
+        "header": 16913,
+        "entry": 74690,
+        "probe": 51328,
+        "seconds": 0.23746052698697895
+      },
+      "pool32": {
+        "found": 7,
+        "correct": 1,
+        "wrong": 3,
+        "abstain": 196,
+        "stopped": 39,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 120060,
+        "header": 15714,
+        "entry": 4984,
+        "probe": 99362,
+        "seconds": 0.054265228362055495
+      },
+      "materialized": {
+        "found": 5,
+        "correct": 1,
+        "wrong": 4,
+        "abstain": 195,
+        "stopped": 60,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 142619,
+        "header": 12873,
+        "entry": 129316,
+        "seconds": 0.06087054155068472,
+        "probe": 430
+      },
+      "first": {
+        "found": 7,
+        "correct": 1,
+        "wrong": 8,
+        "abstain": 191,
+        "stopped": 68,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 164768,
+        "header": 18611,
+        "entry": 32749,
+        "probe": 113408,
+        "seconds": 0.0772359772818163
+      },
+      "rare": {
+        "found": 5,
+        "correct": 0,
+        "wrong": 9,
+        "abstain": 191,
+        "stopped": 51,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 132375,
+        "header": 14062,
+        "entry": 13747,
+        "probe": 104566,
+        "seconds": 0.05521394146489911
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 7
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 2,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 8
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 2,
+          "exact_p": 0.5
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 4
+      }
+    }
+  },
+  {
+    "split": "229",
+    "mode": "soft",
+    "limit": 128,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 28,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 8745,
+        "header": 7610,
+        "seconds": 0.017093779082642868,
+        "entry": 1133,
+        "probe": 2
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 20,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 8108,
+        "header": 7607,
+        "seconds": 0.0038553960621356964,
+        "entry": 477,
+        "probe": 24
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 23,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 8378,
+        "header": 7581,
+        "seconds": 0.0031657756480854005,
+        "entry": 797
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 23,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 8280,
+        "header": 8064,
+        "seconds": 0.0034793931408785284,
+        "entry": 149,
+        "probe": 67
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 21,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 8064,
+        "header": 7809,
+        "seconds": 0.0029660970030818135,
+        "entry": 137,
+        "probe": 118
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "229",
+    "mode": "soft",
+    "limit": 512,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 19,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 17163,
+        "header": 8952,
+        "seconds": 0.02258517689188011,
+        "entry": 8110,
+        "probe": 101
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 3,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 11383,
+        "header": 9349,
+        "seconds": 0.0069419859210029244,
+        "entry": 914,
+        "probe": 1120
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 14,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 14870,
+        "header": 8964,
+        "seconds": 0.005493813776411116,
+        "entry": 5906
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 1,
+        "abstain": 199,
+        "stopped": 14,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 14671,
+        "header": 12011,
+        "seconds": 0.00643643899820745,
+        "entry": 1639,
+        "probe": 1021
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 11,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 13173,
+        "header": 10892,
+        "seconds": 0.005138207721756771,
+        "entry": 1267,
+        "probe": 1014
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      }
+    }
+  },
+  {
+    "split": "229",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 8,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 39922,
+        "header": 9694,
+        "seconds": 0.0847608850162942,
+        "entry": 29923,
+        "probe": 305
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 200,
+        "stopped": 1,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 15252,
+        "header": 9854,
+        "seconds": 0.008422716113273054,
+        "entry": 914,
+        "probe": 4484
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 4,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 27101,
+        "header": 12458,
+        "seconds": 0.010485229024197906,
+        "entry": 14641,
+        "probe": 2
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 7,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 28197,
+        "header": 17837,
+        "seconds": 0.013268619135487825,
+        "entry": 5781,
+        "probe": 4579
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 198,
+        "stopped": 3,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 20710,
+        "header": 13415,
+        "seconds": 0.008494261041050777,
+        "entry": 3357,
+        "probe": 3938
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "A",
+    "mode": "direction",
+    "limit": 128,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 1,
+        "correct": 1,
+        "wrong": 1,
+        "abstain": 248,
+        "stopped": 142,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 1,
+        "reads": 20772,
+        "header": 10789,
+        "entry": 7927,
+        "seconds": 0.03182739863405004,
+        "probe": 2056
+      },
+      "pool32": {
+        "found": 1,
+        "correct": 1,
+        "wrong": 2,
+        "abstain": 247,
+        "stopped": 134,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 1,
+        "reads": 20286,
+        "header": 11351,
+        "entry": 5138,
+        "seconds": 0.013515776809072122,
+        "probe": 3797
+      },
+      "materialized": {
+        "found": 1,
+        "correct": 1,
+        "wrong": 1,
+        "abstain": 248,
+        "stopped": 134,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 20271,
+        "header": 10859,
+        "entry": 9377,
+        "seconds": 0.010512720997212455,
+        "probe": 35
+      },
+      "first": {
+        "found": 1,
+        "correct": 1,
+        "wrong": 3,
+        "abstain": 246,
+        "stopped": 140,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 1,
+        "reads": 20488,
+        "header": 12089,
+        "entry": 2188,
+        "probe": 6211,
+        "seconds": 0.012437273282557726
+      },
+      "rare": {
+        "found": 1,
+        "correct": 1,
+        "wrong": 5,
+        "abstain": 244,
+        "stopped": 131,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 1,
+        "reads": 19832,
+        "header": 11648,
+        "entry": 1918,
+        "probe": 6266,
+        "seconds": 0.010642480076057836
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 1,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 1,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 8
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 4
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      }
+    }
+  },
+  {
+    "split": "A",
+    "mode": "direction",
+    "limit": 512,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 7,
+        "correct": 2,
+        "wrong": 2,
+        "abstain": 246,
+        "stopped": 108,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 66508,
+        "header": 14910,
+        "entry": 32661,
+        "seconds": 0.1072331591276452,
+        "probe": 18937
+      },
+      "pool32": {
+        "found": 7,
+        "correct": 2,
+        "wrong": 5,
+        "abstain": 243,
+        "stopped": 99,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 63202,
+        "header": 15494,
+        "entry": 6734,
+        "probe": 40974,
+        "seconds": 0.035208634566515684
+      },
+      "materialized": {
+        "found": 6,
+        "correct": 2,
+        "wrong": 1,
+        "abstain": 247,
+        "stopped": 105,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 63908,
+        "header": 14436,
+        "entry": 49155,
+        "seconds": 0.03074285906041041,
+        "probe": 317
+      },
+      "first": {
+        "found": 4,
+        "correct": 1,
+        "wrong": 5,
+        "abstain": 244,
+        "stopped": 121,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 70906,
+        "header": 16292,
+        "entry": 11492,
+        "probe": 43122,
+        "seconds": 0.03768906989716925
+      },
+      "rare": {
+        "found": 3,
+        "correct": 1,
+        "wrong": 6,
+        "abstain": 243,
+        "stopped": 103,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 65359,
+        "header": 15494,
+        "entry": 8212,
+        "probe": 41653,
+        "seconds": 0.032245690061245114
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 4,
+          "exact_p": 0.125
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 4,
+          "exact_p": 0.125
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 6
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 3,
+          "exact_p": 0.25
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 6
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 1,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      }
+    }
+  },
+  {
+    "split": "A",
+    "mode": "direction",
+    "limit": 2048,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 7,
+        "correct": 2,
+        "wrong": 3,
+        "abstain": 245,
+        "stopped": 66,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 193219,
+        "header": 21003,
+        "entry": 95953,
+        "probe": 76263,
+        "seconds": 0.3167944844462909
+      },
+      "pool32": {
+        "found": 7,
+        "correct": 2,
+        "wrong": 7,
+        "abstain": 241,
+        "stopped": 57,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 0,
+        "reads": 180396,
+        "header": 21167,
+        "entry": 6734,
+        "probe": 152495,
+        "seconds": 0.08485489964368753
+      },
+      "materialized": {
+        "found": 6,
+        "correct": 2,
+        "wrong": 5,
+        "abstain": 243,
+        "stopped": 85,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 206509,
+        "header": 17611,
+        "entry": 187887,
+        "seconds": 0.08887169061927125,
+        "probe": 1011
+      },
+      "first": {
+        "found": 5,
+        "correct": 1,
+        "wrong": 9,
+        "abstain": 240,
+        "stopped": 97,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 234345,
+        "header": 25022,
+        "entry": 41686,
+        "probe": 167637,
+        "seconds": 0.11201071078539826
+      },
+      "rare": {
+        "found": 5,
+        "correct": 1,
+        "wrong": 14,
+        "abstain": 235,
+        "stopped": 80,
+        "wrong_in_truncated_search": 7,
+        "correct_in_truncated_search": 0,
+        "reads": 202576,
+        "header": 22046,
+        "entry": 25240,
+        "probe": 155290,
+        "seconds": 0.0909820122178644
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 12
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 12
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 2,
+          "losses": 3,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 10
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 2,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      }
+    }
+  },
+  {
+    "split": "A",
+    "mode": "soft",
+    "limit": 128,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 38,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 10534,
+        "header": 9504,
+        "seconds": 0.018757979210931808,
+        "entry": 1014,
+        "probe": 16
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 34,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 10218,
+        "header": 9500,
+        "seconds": 0.004981896199751645,
+        "entry": 573,
+        "probe": 145
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 35,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 10274,
+        "header": 9448,
+        "seconds": 0.004070061142556369,
+        "entry": 826
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 37,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 10481,
+        "header": 9929,
+        "seconds": 0.004674355004681274,
+        "entry": 304,
+        "probe": 248
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 33,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 10223,
+        "header": 9710,
+        "seconds": 0.003969156940001994,
+        "entry": 200,
+        "probe": 313
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "A",
+    "mode": "soft",
+    "limit": 512,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 32,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 23350,
+        "header": 10302,
+        "seconds": 0.034659136028494686,
+        "entry": 12984,
+        "probe": 64
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 10,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 16754,
+        "header": 11653,
+        "seconds": 0.010130910901352763,
+        "entry": 1545,
+        "probe": 3556
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 24,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 21144,
+        "header": 10711,
+        "seconds": 0.00860156535054557,
+        "entry": 10433
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 22,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 20771,
+        "header": 14467,
+        "seconds": 0.010233697452349588,
+        "entry": 3021,
+        "probe": 3283
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 14,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 18540,
+        "header": 13437,
+        "seconds": 0.008308091608341783,
+        "entry": 2092,
+        "probe": 3011
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "A",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 23,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 68132,
+        "header": 11185,
+        "seconds": 0.15185618173563853,
+        "entry": 55842,
+        "probe": 1105
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 0,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 25550,
+        "header": 12733,
+        "seconds": 0.01490433281287551,
+        "entry": 1545,
+        "probe": 11272
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 9,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 45719,
+        "header": 15474,
+        "seconds": 0.019326409877976403,
+        "entry": 30245
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 15,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 48741,
+        "header": 21223,
+        "seconds": 0.025344084453536198,
+        "entry": 12592,
+        "probe": 14926
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 8,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 33932,
+        "header": 17083,
+        "seconds": 0.01520234500640072,
+        "entry": 5316,
+        "probe": 11533
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "B",
+    "mode": "direction",
+    "limit": 128,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 247,
+        "stopped": 145,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 21104,
+        "header": 11611,
+        "entry": 7617,
+        "seconds": 0.029705690074479207,
+        "probe": 1876
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 247,
+        "stopped": 133,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 20408,
+        "header": 11875,
+        "entry": 5353,
+        "seconds": 0.01331497958744876,
+        "probe": 3180
+      },
+      "materialized": {
+        "found": 2,
+        "correct": 0,
+        "wrong": 4,
+        "abstain": 246,
+        "stopped": 132,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 20264,
+        "header": 11145,
+        "entry": 9081,
+        "seconds": 0.01091339613776654,
+        "probe": 38
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 244,
+        "stopped": 145,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 0,
+        "reads": 21027,
+        "header": 12177,
+        "entry": 2414,
+        "probe": 6436,
+        "seconds": 0.012317606917349622
+      },
+      "rare": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 9,
+        "abstain": 241,
+        "stopped": 135,
+        "wrong_in_truncated_search": 9,
+        "correct_in_truncated_search": 0,
+        "reads": 20393,
+        "header": 11932,
+        "entry": 1765,
+        "probe": 6696,
+        "seconds": 0.010844471253221855
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 1,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 10
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 10
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 11
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 3
+      }
+    }
+  },
+  {
+    "split": "B",
+    "mode": "direction",
+    "limit": 512,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 11,
+        "correct": 0,
+        "wrong": 7,
+        "abstain": 243,
+        "stopped": 113,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 69276,
+        "header": 16896,
+        "entry": 34156,
+        "probe": 18224,
+        "seconds": 0.10333409762824886
+      },
+      "pool32": {
+        "found": 13,
+        "correct": 0,
+        "wrong": 3,
+        "abstain": 247,
+        "stopped": 97,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 64604,
+        "header": 15967,
+        "entry": 6886,
+        "probe": 41751,
+        "seconds": 0.0346443475864362
+      },
+      "materialized": {
+        "found": 6,
+        "correct": 0,
+        "wrong": 2,
+        "abstain": 248,
+        "stopped": 99,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 62295,
+        "header": 13450,
+        "entry": 48719,
+        "seconds": 0.028576446289662272,
+        "probe": 126
+      },
+      "first": {
+        "found": 6,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 244,
+        "stopped": 131,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 74340,
+        "header": 17365,
+        "entry": 13230,
+        "probe": 43745,
+        "seconds": 0.03867661822005175
+      },
+      "rare": {
+        "found": 5,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 244,
+        "stopped": 109,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 66705,
+        "header": 15179,
+        "entry": 7819,
+        "probe": 43707,
+        "seconds": 0.03146662874496542
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 3,
+          "losses": 9,
+          "exact_p": 0.14599609375
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 1,
+          "losses": 9,
+          "exact_p": 0.021484375
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 4
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 2,
+          "losses": 3,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 4
+      }
+    }
+  },
+  {
+    "split": "B",
+    "mode": "direction",
+    "limit": 2048,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 15,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 244,
+        "stopped": 65,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 206227,
+        "header": 24391,
+        "entry": 102300,
+        "probe": 79536,
+        "seconds": 0.3430266802024562
+      },
+      "pool32": {
+        "found": 14,
+        "correct": 0,
+        "wrong": 7,
+        "abstain": 243,
+        "stopped": 50,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 168594,
+        "header": 20536,
+        "entry": 6886,
+        "probe": 141172,
+        "seconds": 0.0787672144069802
+      },
+      "materialized": {
+        "found": 6,
+        "correct": 0,
+        "wrong": 6,
+        "abstain": 244,
+        "stopped": 92,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 0,
+        "reads": 207938,
+        "header": 15429,
+        "entry": 192121,
+        "seconds": 0.08735349340713583,
+        "probe": 388
+      },
+      "first": {
+        "found": 8,
+        "correct": 0,
+        "wrong": 9,
+        "abstain": 241,
+        "stopped": 105,
+        "wrong_in_truncated_search": 7,
+        "correct_in_truncated_search": 0,
+        "reads": 250253,
+        "header": 30428,
+        "entry": 50904,
+        "probe": 168921,
+        "seconds": 0.12232420034706593
+      },
+      "rare": {
+        "found": 6,
+        "correct": 0,
+        "wrong": 9,
+        "abstain": 241,
+        "stopped": 81,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 0,
+        "reads": 205848,
+        "header": 22607,
+        "entry": 26293,
+        "probe": 156948,
+        "seconds": 0.09188684439868666
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 2,
+          "losses": 11,
+          "exact_p": 0.0224609375
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 2,
+          "losses": 10,
+          "exact_p": 0.03857421875
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 10
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 2,
+          "losses": 2,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 9
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 2,
+          "losses": 4,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 4
+      }
+    }
+  },
+  {
+    "split": "B",
+    "mode": "soft",
+    "limit": 128,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 39,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 11835,
+        "header": 9901,
+        "seconds": 0.023019734857371077,
+        "entry": 1933,
+        "probe": 1
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 27,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 10949,
+        "header": 10046,
+        "seconds": 0.005433411890408024,
+        "entry": 703,
+        "probe": 200
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 37,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 11412,
+        "header": 9948,
+        "seconds": 0.004456346854567528,
+        "entry": 1464
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 1,
+        "abstain": 249,
+        "stopped": 34,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 11327,
+        "header": 10656,
+        "seconds": 0.004923413129290566,
+        "entry": 390,
+        "probe": 281
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 1,
+        "abstain": 249,
+        "stopped": 33,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 11256,
+        "header": 10419,
+        "seconds": 0.004530516744125634,
+        "entry": 458,
+        "probe": 379
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "B",
+    "mode": "soft",
+    "limit": 512,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 32,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 24704,
+        "header": 10406,
+        "seconds": 0.03771604647045024,
+        "entry": 13996,
+        "probe": 302
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 2,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 13805,
+        "header": 11409,
+        "seconds": 0.008622370951343328,
+        "entry": 1244,
+        "probe": 1152
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 22,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 21281,
+        "header": 10660,
+        "seconds": 0.008287842007121071,
+        "entry": 10621
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 17,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 19761,
+        "header": 15761,
+        "seconds": 0.009063586185220629,
+        "entry": 2414,
+        "probe": 1586
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 13,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 18281,
+        "header": 13526,
+        "seconds": 0.00799524036119692,
+        "entry": 2564,
+        "probe": 2191
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "B",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 15,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 61528,
+        "header": 11872,
+        "seconds": 0.14065642497735098,
+        "entry": 48856,
+        "probe": 800
+      },
+      "pool32": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 1,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 15370,
+        "header": 11689,
+        "seconds": 0.008840097987558693,
+        "entry": 1244,
+        "probe": 2437
+      },
+      "materialized": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 8,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 43581,
+        "header": 13661,
+        "seconds": 0.017621011240407825,
+        "entry": 29920
+      },
+      "first": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 12,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 42880,
+        "header": 27173,
+        "seconds": 0.019513435050612316,
+        "entry": 9619,
+        "probe": 6088
+      },
+      "rare": {
+        "found": 0,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 250,
+        "stopped": 7,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 32467,
+        "header": 17042,
+        "seconds": 0.015040322206914425,
+        "entry": 7067,
+        "probe": 8358
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "test",
+    "mode": "literal",
+    "limit": 128,
+    "n": 62,
+    "arms": {
+      "legacy_pool": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 62,
+        "stopped": 28,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 4211,
+        "header": 1690,
+        "seconds": 0.010077368147904053,
+        "entry": 2454,
+        "probe": 67
+      },
+      "pool32": {
+        "found": 3,
+        "correct": 2,
+        "wrong": 2,
+        "abstain": 58,
+        "stopped": 10,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 2831,
+        "header": 2031,
+        "seconds": 0.004140960896620527,
+        "entry": 605,
+        "probe": 195
+      },
+      "materialized": {
+        "found": 3,
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 60,
+        "stopped": 27,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 4123,
+        "header": 1945,
+        "seconds": 0.0042580981098581105,
+        "entry": 2175,
+        "probe": 3
+      },
+      "first": {
+        "found": 5,
+        "correct": 4,
+        "wrong": 1,
+        "abstain": 57,
+        "stopped": 25,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 3984,
+        "header": 3160,
+        "seconds": 0.0058165879745502025,
+        "entry": 561,
+        "probe": 263
+      },
+      "rare": {
+        "found": 8,
+        "correct": 5,
+        "wrong": 1,
+        "abstain": 56,
+        "stopped": 23,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 3785,
+        "header": 2958,
+        "seconds": 0.005491656134836376,
+        "entry": 477,
+        "probe": 350
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 7,
+          "losses": 0,
+          "exact_p": 0.015625
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 5,
+          "losses": 0,
+          "exact_p": 0.0625
+        },
+        "decision_changes": 6
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 5,
+          "losses": 0,
+          "exact_p": 0.0625
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 3,
+          "losses": 0,
+          "exact_p": 0.25
+        },
+        "decision_changes": 6
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 5,
+          "losses": 0,
+          "exact_p": 0.0625
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 3,
+          "losses": 0,
+          "exact_p": 0.25
+        },
+        "decision_changes": 4
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 3,
+          "losses": 0,
+          "exact_p": 0.25
+        },
+        "correct": {
+          "control": "first",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 3
+      }
+    }
+  },
+  {
+    "split": "test",
+    "mode": "literal",
+    "limit": 512,
+    "n": 62,
+    "arms": {
+      "legacy_pool": {
+        "found": 6,
+        "correct": 3,
+        "wrong": 0,
+        "abstain": 59,
+        "stopped": 10,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 11564,
+        "header": 2675,
+        "seconds": 0.026502700929995626,
+        "entry": 8315,
+        "probe": 574
+      },
+      "pool32": {
+        "found": 6,
+        "correct": 3,
+        "wrong": 0,
+        "abstain": 59,
+        "stopped": 3,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 4675,
+        "header": 3033,
+        "seconds": 0.007027005136478692,
+        "entry": 681,
+        "probe": 961
+      },
+      "materialized": {
+        "found": 6,
+        "correct": 4,
+        "wrong": 0,
+        "abstain": 58,
+        "stopped": 23,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 13373,
+        "header": 3087,
+        "seconds": 0.009520671097561717,
+        "entry": 10266,
+        "probe": 20
+      },
+      "first": {
+        "found": 7,
+        "correct": 5,
+        "wrong": 2,
+        "abstain": 55,
+        "stopped": 22,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 12706,
+        "header": 8100,
+        "seconds": 0.01668872105074115,
+        "entry": 2991,
+        "probe": 1615
+      },
+      "rare": {
+        "found": 9,
+        "correct": 5,
+        "wrong": 1,
+        "abstain": 56,
+        "stopped": 20,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 12070,
+        "header": 7243,
+        "seconds": 0.015491380967432633,
+        "entry": 2709,
+        "probe": 2118
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 6,
+          "losses": 3,
+          "exact_p": 0.5078125
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 3,
+          "losses": 1,
+          "exact_p": 0.625
+        },
+        "decision_changes": 5
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 6,
+          "losses": 3,
+          "exact_p": 0.5078125
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 3,
+          "losses": 1,
+          "exact_p": 0.625
+        },
+        "decision_changes": 5
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 2,
+          "losses": 0,
+          "exact_p": 0.5
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 1
+      }
+    }
+  },
+  {
+    "split": "test",
+    "mode": "literal",
+    "limit": 2048,
+    "n": 62,
+    "arms": {
+      "legacy_pool": {
+        "found": 8,
+        "correct": 4,
+        "wrong": 0,
+        "abstain": 58,
+        "stopped": 4,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 21287,
+        "header": 3430,
+        "seconds": 0.05350089288549498,
+        "entry": 16300,
+        "probe": 1557
+      },
+      "pool32": {
+        "found": 6,
+        "correct": 3,
+        "wrong": 0,
+        "abstain": 59,
+        "stopped": 0,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 6845,
+        "header": 3715,
+        "seconds": 0.009487587813055143,
+        "entry": 681,
+        "probe": 2449
+      },
+      "materialized": {
+        "found": 11,
+        "correct": 5,
+        "wrong": 1,
+        "abstain": 56,
+        "stopped": 17,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 45338,
+        "header": 8205,
+        "seconds": 0.029322950751520693,
+        "entry": 36996,
+        "probe": 137
+      },
+      "first": {
+        "found": 12,
+        "correct": 6,
+        "wrong": 0,
+        "abstain": 56,
+        "stopped": 18,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 43957,
+        "header": 25861,
+        "seconds": 0.05621110220090486,
+        "entry": 12015,
+        "probe": 6081
+      },
+      "rare": {
+        "found": 17,
+        "correct": 6,
+        "wrong": 0,
+        "abstain": 56,
+        "stopped": 14,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 37797,
+        "header": 19476,
+        "seconds": 0.046962386317318305,
+        "entry": 10070,
+        "probe": 8251
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 12,
+          "losses": 3,
+          "exact_p": 0.03515625
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 3,
+          "losses": 1,
+          "exact_p": 0.625
+        },
+        "decision_changes": 4
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 13,
+          "losses": 2,
+          "exact_p": 0.00738525390625
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "decision_changes": 5
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 6,
+          "losses": 0,
+          "exact_p": 0.03125
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 5,
+          "losses": 0,
+          "exact_p": 0.0625
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 0
+      }
+    }
+  },
+  {
+    "split": "test",
+    "mode": "soft",
+    "limit": 128,
+    "n": 62,
+    "arms": {
+      "legacy_pool": {
+        "found": 1,
+        "correct": 0,
+        "wrong": 1,
+        "abstain": 61,
+        "stopped": 32,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 4554,
+        "header": 1784,
+        "seconds": 0.011583883839193732,
+        "entry": 2723,
+        "probe": 47
+      },
+      "pool32": {
+        "found": 3,
+        "correct": 2,
+        "wrong": 2,
+        "abstain": 58,
+        "stopped": 26,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 1,
+        "reads": 4312,
+        "header": 2182,
+        "seconds": 0.0034478700545150787,
+        "entry": 1160,
+        "probe": 970
+      },
+      "materialized": {
+        "found": 4,
+        "correct": 2,
+        "wrong": 0,
+        "abstain": 60,
+        "stopped": 31,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 4595,
+        "header": 1817,
+        "seconds": 0.0025455260183662176,
+        "entry": 2774,
+        "probe": 4
+      },
+      "first": {
+        "found": 6,
+        "correct": 5,
+        "wrong": 3,
+        "abstain": 54,
+        "stopped": 29,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 1,
+        "reads": 4451,
+        "header": 2984,
+        "seconds": 0.0032032330345828086,
+        "entry": 740,
+        "probe": 727
+      },
+      "rare": {
+        "found": 9,
+        "correct": 5,
+        "wrong": 3,
+        "abstain": 54,
+        "stopped": 27,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 1,
+        "reads": 4407,
+        "header": 2796,
+        "seconds": 0.0029688261565752327,
+        "entry": 570,
+        "probe": 1041
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 8,
+          "losses": 0,
+          "exact_p": 0.0078125
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 5,
+          "losses": 0,
+          "exact_p": 0.0625
+        },
+        "decision_changes": 8
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 7,
+          "losses": 1,
+          "exact_p": 0.0703125
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "decision_changes": 8
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 6,
+          "losses": 1,
+          "exact_p": 0.125
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "decision_changes": 8
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "correct": {
+          "control": "first",
+          "gains": 1,
+          "losses": 1,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      }
+    }
+  },
+  {
+    "split": "test",
+    "mode": "soft",
+    "limit": 512,
+    "n": 62,
+    "arms": {
+      "legacy_pool": {
+        "found": 8,
+        "correct": 4,
+        "wrong": 1,
+        "abstain": 57,
+        "stopped": 23,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 1,
+        "reads": 15619,
+        "header": 4023,
+        "seconds": 0.030094477377133444,
+        "entry": 9259,
+        "probe": 2337
+      },
+      "pool32": {
+        "found": 8,
+        "correct": 4,
+        "wrong": 1,
+        "abstain": 57,
+        "stopped": 14,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 1,
+        "reads": 11524,
+        "header": 3778,
+        "seconds": 0.0068966521648690104,
+        "entry": 1306,
+        "probe": 6440
+      },
+      "materialized": {
+        "found": 9,
+        "correct": 5,
+        "wrong": 1,
+        "abstain": 56,
+        "stopped": 25,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 14840,
+        "header": 2790,
+        "seconds": 0.006794268323574215,
+        "entry": 12001,
+        "probe": 49
+      },
+      "first": {
+        "found": 8,
+        "correct": 6,
+        "wrong": 3,
+        "abstain": 53,
+        "stopped": 27,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 1,
+        "reads": 14852,
+        "header": 6679,
+        "seconds": 0.008867621683748439,
+        "entry": 3685,
+        "probe": 4488
+      },
+      "rare": {
+        "found": 12,
+        "correct": 6,
+        "wrong": 4,
+        "abstain": 52,
+        "stopped": 24,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 1,
+        "reads": 14033,
+        "header": 5208,
+        "seconds": 0.007577795826364309,
+        "entry": 2625,
+        "probe": 6200
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 7,
+          "losses": 3,
+          "exact_p": 0.34375
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 3,
+          "losses": 1,
+          "exact_p": 0.625
+        },
+        "decision_changes": 9
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 7,
+          "losses": 3,
+          "exact_p": 0.34375
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 3,
+          "losses": 1,
+          "exact_p": 0.625
+        },
+        "decision_changes": 9
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 6
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 4,
+          "losses": 0,
+          "exact_p": 0.125
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 2
+      }
+    }
+  },
+  {
+    "split": "test",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 62,
+    "arms": {
+      "legacy_pool": {
+        "found": 12,
+        "correct": 5,
+        "wrong": 1,
+        "abstain": 56,
+        "stopped": 5,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 31760,
+        "header": 6360,
+        "seconds": 0.06043880424113013,
+        "entry": 17708,
+        "probe": 7692
+      },
+      "pool32": {
+        "found": 9,
+        "correct": 4,
+        "wrong": 1,
+        "abstain": 57,
+        "stopped": 5,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 23312,
+        "header": 5502,
+        "seconds": 0.011848267371533439,
+        "entry": 1306,
+        "probe": 16504
+      },
+      "materialized": {
+        "found": 12,
+        "correct": 6,
+        "wrong": 2,
+        "abstain": 54,
+        "stopped": 21,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 0,
+        "reads": 50224,
+        "header": 6236,
+        "seconds": 0.02200214916956611,
+        "entry": 43838,
+        "probe": 150
+      },
+      "first": {
+        "found": 15,
+        "correct": 7,
+        "wrong": 5,
+        "abstain": 50,
+        "stopped": 23,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 0,
+        "reads": 54401,
+        "header": 20324,
+        "seconds": 0.030628436099505052,
+        "entry": 15486,
+        "probe": 18591
+      },
+      "rare": {
+        "found": 17,
+        "correct": 7,
+        "wrong": 4,
+        "abstain": 51,
+        "stopped": 18,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 0,
+        "reads": 46017,
+        "header": 12730,
+        "seconds": 0.023441869212547317,
+        "entry": 9591,
+        "probe": 23696
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 9,
+          "losses": 4,
+          "exact_p": 0.266845703125
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 3,
+          "losses": 1,
+          "exact_p": 0.625
+        },
+        "decision_changes": 8
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 11,
+          "losses": 3,
+          "exact_p": 0.057373046875
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 4,
+          "losses": 1,
+          "exact_p": 0.375
+        },
+        "decision_changes": 9
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 6,
+          "losses": 1,
+          "exact_p": 0.125
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 1,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 4,
+          "losses": 2,
+          "exact_p": 0.6875
+        },
+        "correct": {
+          "control": "first",
+          "gains": 0,
+          "losses": 0,
+          "exact_p": 1.0
+        },
+        "decision_changes": 5
+      }
+    }
+  },
+  {
+    "split": "train",
+    "mode": "literal",
+    "limit": 128,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 13,
+        "correct": 10,
+        "wrong": 0,
+        "abstain": 240,
+        "stopped": 173,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 1,
+        "reads": 25533,
+        "header": 15885,
+        "seconds": 0.04771638780948706,
+        "entry": 9390,
+        "probe": 258
+      },
+      "pool32": {
+        "found": 41,
+        "correct": 27,
+        "wrong": 1,
+        "abstain": 222,
+        "stopped": 92,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 2,
+        "reads": 20527,
+        "header": 17377,
+        "seconds": 0.02613482720335014,
+        "entry": 2310,
+        "probe": 840
+      },
+      "materialized": {
+        "found": 27,
+        "correct": 24,
+        "wrong": 1,
+        "abstain": 225,
+        "stopped": 161,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 4,
+        "reads": 24576,
+        "header": 16646,
+        "seconds": 0.024983809678815305,
+        "entry": 7902,
+        "probe": 28
+      },
+      "first": {
+        "found": 54,
+        "correct": 41,
+        "wrong": 7,
+        "abstain": 202,
+        "stopped": 153,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 15,
+        "reads": 23970,
+        "header": 21651,
+        "seconds": 0.0321197381708771,
+        "entry": 1568,
+        "probe": 751
+      },
+      "rare": {
+        "found": 52,
+        "correct": 38,
+        "wrong": 6,
+        "abstain": 206,
+        "stopped": 139,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 10,
+        "reads": 22973,
+        "header": 20011,
+        "seconds": 0.028034686052706093,
+        "entry": 1725,
+        "probe": 1237
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 43,
+          "losses": 4,
+          "exact_p": 2.781192165457469e-09
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 29,
+          "losses": 1,
+          "exact_p": 5.774199962615967e-08
+        },
+        "decision_changes": 36
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 22,
+          "losses": 11,
+          "exact_p": 0.08014331245794892
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 14,
+          "losses": 3,
+          "exact_p": 0.012725830078125
+        },
+        "decision_changes": 22
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 27,
+          "losses": 2,
+          "exact_p": 1.6242265701293945e-06
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 16,
+          "losses": 2,
+          "exact_p": 0.001312255859375
+        },
+        "decision_changes": 23
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 13,
+          "losses": 15,
+          "exact_p": 0.8505540192127228
+        },
+        "correct": {
+          "control": "first",
+          "gains": 5,
+          "losses": 8,
+          "exact_p": 0.5810546875
+        },
+        "decision_changes": 20
+      }
+    }
+  },
+  {
+    "split": "train",
+    "mode": "literal",
+    "limit": 512,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 28,
+        "correct": 21,
+        "wrong": 2,
+        "abstain": 227,
+        "stopped": 129,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 81528,
+        "header": 20868,
+        "entry": 58748,
+        "seconds": 0.17741881692199968,
+        "probe": 1912
+      },
+      "pool32": {
+        "found": 65,
+        "correct": 37,
+        "wrong": 1,
+        "abstain": 212,
+        "stopped": 9,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 1,
+        "reads": 30911,
+        "header": 24336,
+        "entry": 2916,
+        "seconds": 0.050102789304219186,
+        "probe": 3659
+      },
+      "materialized": {
+        "found": 60,
+        "correct": 39,
+        "wrong": 1,
+        "abstain": 210,
+        "stopped": 121,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 3,
+        "reads": 75191,
+        "header": 23260,
+        "entry": 51796,
+        "seconds": 0.06092451309086755,
+        "probe": 135
+      },
+      "first": {
+        "found": 93,
+        "correct": 47,
+        "wrong": 12,
+        "abstain": 191,
+        "stopped": 110,
+        "wrong_in_truncated_search": 8,
+        "correct_in_truncated_search": 9,
+        "reads": 70582,
+        "header": 56302,
+        "entry": 10211,
+        "seconds": 0.11150696795084514,
+        "probe": 4069
+      },
+      "rare": {
+        "found": 101,
+        "correct": 48,
+        "wrong": 10,
+        "abstain": 192,
+        "stopped": 89,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 4,
+        "reads": 62643,
+        "header": 38067,
+        "entry": 13249,
+        "probe": 11327,
+        "seconds": 0.08472501990036108
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 78,
+          "losses": 5,
+          "exact_p": 6.403904916571207e-18
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 29,
+          "losses": 2,
+          "exact_p": 4.628673195838928e-07
+        },
+        "decision_changes": 41
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 49,
+          "losses": 13,
+          "exact_p": 4.8175233992660445e-06
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 13,
+          "losses": 2,
+          "exact_p": 0.00738525390625
+        },
+        "decision_changes": 24
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 45,
+          "losses": 4,
+          "exact_p": 8.225455871979648e-10
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 11,
+          "losses": 2,
+          "exact_p": 0.0224609375
+        },
+        "decision_changes": 22
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 23,
+          "losses": 15,
+          "exact_p": 0.2558750795433298
+        },
+        "correct": {
+          "control": "first",
+          "gains": 5,
+          "losses": 4,
+          "exact_p": 1.0
+        },
+        "decision_changes": 17
+      }
+    }
+  },
+  {
+    "split": "train",
+    "mode": "literal",
+    "limit": 2048,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 49,
+        "correct": 30,
+        "wrong": 1,
+        "abstain": 219,
+        "stopped": 59,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 230610,
+        "header": 33493,
+        "entry": 189371,
+        "seconds": 0.5547502917179372,
+        "probe": 7746
+      },
+      "pool32": {
+        "found": 66,
+        "correct": 37,
+        "wrong": 1,
+        "abstain": 212,
+        "stopped": 0,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 35515,
+        "header": 26780,
+        "entry": 2916,
+        "seconds": 0.05853985284920782,
+        "probe": 5819
+      },
+      "materialized": {
+        "found": 82,
+        "correct": 44,
+        "wrong": 1,
+        "abstain": 205,
+        "stopped": 94,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 2,
+        "reads": 233484,
+        "header": 34298,
+        "entry": 198552,
+        "seconds": 0.14107497115037404,
+        "probe": 634
+      },
+      "first": {
+        "found": 121,
+        "correct": 51,
+        "wrong": 6,
+        "abstain": 193,
+        "stopped": 80,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 8,
+        "reads": 213457,
+        "header": 164655,
+        "entry": 36943,
+        "seconds": 0.33907161009847187,
+        "probe": 11859
+      },
+      "rare": {
+        "found": 123,
+        "correct": 50,
+        "wrong": 5,
+        "abstain": 195,
+        "stopped": 60,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 2,
+        "reads": 172243,
+        "header": 75208,
+        "entry": 50952,
+        "probe": 46083,
+        "seconds": 0.20871019837795757
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 79,
+          "losses": 5,
+          "exact_p": 3.40181873302281e-18
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 21,
+          "losses": 1,
+          "exact_p": 1.0967254638671875e-05
+        },
+        "decision_changes": 26
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 65,
+          "losses": 8,
+          "exact_p": 3.230981506909271e-12
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 14,
+          "losses": 1,
+          "exact_p": 0.0009765625
+        },
+        "decision_changes": 19
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 42,
+          "losses": 1,
+          "exact_p": 1.000444171950221e-11
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 7,
+          "losses": 1,
+          "exact_p": 0.0703125
+        },
+        "decision_changes": 12
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 15,
+          "losses": 13,
+          "exact_p": 0.8505540192127228
+        },
+        "correct": {
+          "control": "first",
+          "gains": 5,
+          "losses": 6,
+          "exact_p": 1.0
+        },
+        "decision_changes": 14
+      }
+    }
+  },
+  {
+    "split": "train",
+    "mode": "soft",
+    "limit": 128,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 16,
+        "correct": 12,
+        "wrong": 0,
+        "abstain": 238,
+        "stopped": 213,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 3,
+        "reads": 28965,
+        "header": 16040,
+        "seconds": 0.05698149625095539,
+        "entry": 12283,
+        "probe": 642
+      },
+      "pool32": {
+        "found": 41,
+        "correct": 29,
+        "wrong": 9,
+        "abstain": 212,
+        "stopped": 203,
+        "wrong_in_truncated_search": 9,
+        "correct_in_truncated_search": 16,
+        "reads": 28068,
+        "header": 18523,
+        "seconds": 0.017437657923437655,
+        "entry": 6084,
+        "probe": 3461
+      },
+      "materialized": {
+        "found": 28,
+        "correct": 21,
+        "wrong": 1,
+        "abstain": 228,
+        "stopped": 209,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 6,
+        "reads": 28717,
+        "header": 16642,
+        "seconds": 0.012157241930253804,
+        "entry": 12028,
+        "probe": 47
+      },
+      "first": {
+        "found": 69,
+        "correct": 53,
+        "wrong": 16,
+        "abstain": 181,
+        "stopped": 200,
+        "wrong_in_truncated_search": 14,
+        "correct_in_truncated_search": 31,
+        "reads": 28227,
+        "header": 21584,
+        "seconds": 0.016775811760453507,
+        "entry": 3088,
+        "probe": 3555
+      },
+      "rare": {
+        "found": 76,
+        "correct": 50,
+        "wrong": 15,
+        "abstain": 185,
+        "stopped": 194,
+        "wrong_in_truncated_search": 13,
+        "correct_in_truncated_search": 28,
+        "reads": 27891,
+        "header": 21184,
+        "seconds": 0.013372270244872198,
+        "entry": 2242,
+        "probe": 4465
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 65,
+          "losses": 5,
+          "exact_p": 2.215352840138473e-14
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 41,
+          "losses": 3,
+          "exact_p": 1.6183321349672042e-09
+        },
+        "decision_changes": 59
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 40,
+          "losses": 5,
+          "exact_p": 7.878384167270269e-08
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 25,
+          "losses": 4,
+          "exact_p": 0.00010371580719947815
+        },
+        "decision_changes": 45
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 49,
+          "losses": 1,
+          "exact_p": 9.059419880941277e-14
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 31,
+          "losses": 2,
+          "exact_p": 1.3085082173347473e-07
+        },
+        "decision_changes": 47
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 21,
+          "losses": 14,
+          "exact_p": 0.31050465907901525
+        },
+        "correct": {
+          "control": "first",
+          "gains": 8,
+          "losses": 11,
+          "exact_p": 0.6476058959960938
+        },
+        "decision_changes": 36
+      }
+    }
+  },
+  {
+    "split": "train",
+    "mode": "soft",
+    "limit": 512,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 38,
+        "correct": 26,
+        "wrong": 6,
+        "abstain": 218,
+        "stopped": 173,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 3,
+        "reads": 101731,
+        "header": 23206,
+        "entry": 69127,
+        "seconds": 0.19177466395194642,
+        "probe": 9398
+      },
+      "pool32": {
+        "found": 85,
+        "correct": 54,
+        "wrong": 8,
+        "abstain": 188,
+        "stopped": 112,
+        "wrong_in_truncated_search": 6,
+        "correct_in_truncated_search": 15,
+        "reads": 83327,
+        "header": 31302,
+        "entry": 9094,
+        "probe": 42931,
+        "seconds": 0.05014025798300281
+      },
+      "materialized": {
+        "found": 64,
+        "correct": 43,
+        "wrong": 4,
+        "abstain": 203,
+        "stopped": 166,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 7,
+        "reads": 97167,
+        "header": 22742,
+        "entry": 74148,
+        "seconds": 0.04154530895175412,
+        "probe": 277
+      },
+      "first": {
+        "found": 113,
+        "correct": 65,
+        "wrong": 21,
+        "abstain": 164,
+        "stopped": 152,
+        "wrong_in_truncated_search": 15,
+        "correct_in_truncated_search": 26,
+        "reads": 92657,
+        "header": 51956,
+        "entry": 17614,
+        "seconds": 0.05217313166940585,
+        "probe": 23087
+      },
+      "rare": {
+        "found": 130,
+        "correct": 63,
+        "wrong": 14,
+        "abstain": 173,
+        "stopped": 136,
+        "wrong_in_truncated_search": 8,
+        "correct_in_truncated_search": 19,
+        "reads": 86687,
+        "header": 38702,
+        "entry": 11902,
+        "probe": 36083,
+        "seconds": 0.043369801715016365
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 100,
+          "losses": 8,
+          "exact_p": 2.3538835344558564e-21
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 41,
+          "losses": 4,
+          "exact_p": 9.334883088740753e-09
+        },
+        "decision_changes": 63
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 58,
+          "losses": 13,
+          "exact_p": 6.26942884485106e-08
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 19,
+          "losses": 10,
+          "exact_p": 0.13604594767093658
+        },
+        "decision_changes": 43
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 74,
+          "losses": 8,
+          "exact_p": 1.647020623262653e-14
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 24,
+          "losses": 4,
+          "exact_p": 0.00017999112606048584
+        },
+        "decision_changes": 42
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 34,
+          "losses": 17,
+          "exact_p": 0.024092907698449295
+        },
+        "correct": {
+          "control": "first",
+          "gains": 10,
+          "losses": 12,
+          "exact_p": 0.8318119049072266
+        },
+        "decision_changes": 32
+      }
+    }
+  },
+  {
+    "split": "train",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 250,
+    "arms": {
+      "legacy_pool": {
+        "found": 68,
+        "correct": 41,
+        "wrong": 10,
+        "abstain": 199,
+        "stopped": 95,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 2,
+        "reads": 314552,
+        "header": 43964,
+        "entry": 211196,
+        "seconds": 0.618088888208149,
+        "probe": 59392
+      },
+      "pool32": {
+        "found": 93,
+        "correct": 51,
+        "wrong": 8,
+        "abstain": 191,
+        "stopped": 31,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 3,
+        "reads": 178077,
+        "header": 46619,
+        "entry": 9094,
+        "probe": 122364,
+        "seconds": 0.09075328378821723
+      },
+      "materialized": {
+        "found": 99,
+        "correct": 52,
+        "wrong": 3,
+        "abstain": 195,
+        "stopped": 137,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 4,
+        "reads": 327533,
+        "header": 39682,
+        "entry": 286216,
+        "seconds": 0.13629679044242948,
+        "probe": 1635
+      },
+      "first": {
+        "found": 151,
+        "correct": 69,
+        "wrong": 14,
+        "abstain": 167,
+        "stopped": 129,
+        "wrong_in_truncated_search": 8,
+        "correct_in_truncated_search": 18,
+        "reads": 305362,
+        "header": 150692,
+        "entry": 72441,
+        "seconds": 0.15782374652917497,
+        "probe": 82229
+      },
+      "rare": {
+        "found": 157,
+        "correct": 66,
+        "wrong": 9,
+        "abstain": 175,
+        "stopped": 103,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 10,
+        "reads": 266008,
+        "header": 77823,
+        "entry": 44474,
+        "probe": 143711,
+        "seconds": 0.12633155175717548
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 95,
+          "losses": 6,
+          "exact_p": 1.0655959865887333e-21
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 28,
+          "losses": 3,
+          "exact_p": 4.649162292480469e-06
+        },
+        "decision_changes": 43
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 72,
+          "losses": 8,
+          "exact_p": 5.375095844566712e-14
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 20,
+          "losses": 5,
+          "exact_p": 0.004077315330505371
+        },
+        "decision_changes": 36
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 63,
+          "losses": 5,
+          "exact_p": 7.651062942926057e-14
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 17,
+          "losses": 3,
+          "exact_p": 0.0025768280029296875
+        },
+        "decision_changes": 26
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 22,
+          "losses": 16,
+          "exact_p": 0.417692190836533
+        },
+        "correct": {
+          "control": "first",
+          "gains": 7,
+          "losses": 10,
+          "exact_p": 0.629058837890625
+        },
+        "decision_changes": 23
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "mode": "literal",
+    "limit": 128,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 8,
+        "correct": 5,
+        "wrong": 1,
+        "abstain": 194,
+        "stopped": 142,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 20812,
+        "header": 12042,
+        "seconds": 0.04040755212190561,
+        "entry": 8704,
+        "probe": 66
+      },
+      "pool32": {
+        "found": 39,
+        "correct": 22,
+        "wrong": 0,
+        "abstain": 178,
+        "stopped": 72,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 2,
+        "reads": 16828,
+        "header": 14230,
+        "seconds": 0.021537749969866127,
+        "entry": 1891,
+        "probe": 707
+      },
+      "materialized": {
+        "found": 30,
+        "correct": 19,
+        "wrong": 0,
+        "abstain": 181,
+        "stopped": 119,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 2,
+        "reads": 19411,
+        "header": 13629,
+        "seconds": 0.020771235023858026,
+        "entry": 5749,
+        "probe": 33
+      },
+      "first": {
+        "found": 56,
+        "correct": 34,
+        "wrong": 1,
+        "abstain": 165,
+        "stopped": 121,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 15,
+        "reads": 19619,
+        "header": 17869,
+        "seconds": 0.028063655336154625,
+        "entry": 1276,
+        "probe": 474
+      },
+      "rare": {
+        "found": 45,
+        "correct": 26,
+        "wrong": 2,
+        "abstain": 172,
+        "stopped": 108,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 6,
+        "reads": 18635,
+        "header": 16523,
+        "seconds": 0.023503258009441197,
+        "entry": 1211,
+        "probe": 901
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 41,
+          "losses": 4,
+          "exact_p": 9.334883088740753e-09
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 23,
+          "losses": 2,
+          "exact_p": 1.9431114196777344e-05
+        },
+        "decision_changes": 28
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 18,
+          "losses": 12,
+          "exact_p": 0.361594608053565
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 10,
+          "losses": 6,
+          "exact_p": 0.454498291015625
+        },
+        "decision_changes": 18
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 18,
+          "losses": 3,
+          "exact_p": 0.0014896392822265625
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 9,
+          "losses": 2,
+          "exact_p": 0.0654296875
+        },
+        "decision_changes": 13
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 11,
+          "losses": 22,
+          "exact_p": 0.08014331245794892
+        },
+        "correct": {
+          "control": "first",
+          "gains": 6,
+          "losses": 14,
+          "exact_p": 0.11531829833984375
+        },
+        "decision_changes": 23
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "mode": "literal",
+    "limit": 512,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 33,
+        "correct": 18,
+        "wrong": 0,
+        "abstain": 182,
+        "stopped": 108,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 2,
+        "reads": 67514,
+        "header": 17505,
+        "seconds": 0.14787180777057074,
+        "entry": 49215,
+        "probe": 794
+      },
+      "pool32": {
+        "found": 69,
+        "correct": 33,
+        "wrong": 0,
+        "abstain": 167,
+        "stopped": 9,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 26189,
+        "header": 20931,
+        "seconds": 0.04197095797280781,
+        "entry": 2282,
+        "probe": 2976
+      },
+      "materialized": {
+        "found": 58,
+        "correct": 35,
+        "wrong": 1,
+        "abstain": 164,
+        "stopped": 92,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 7,
+        "reads": 58034,
+        "header": 19095,
+        "seconds": 0.0479950450535398,
+        "entry": 38766,
+        "probe": 173
+      },
+      "first": {
+        "found": 91,
+        "correct": 43,
+        "wrong": 1,
+        "abstain": 156,
+        "stopped": 79,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 13,
+        "reads": 54392,
+        "header": 44812,
+        "seconds": 0.08602443314157426,
+        "entry": 7102,
+        "probe": 2478
+      },
+      "rare": {
+        "found": 76,
+        "correct": 38,
+        "wrong": 2,
+        "abstain": 160,
+        "stopped": 75,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 10,
+        "reads": 52027,
+        "header": 29603,
+        "seconds": 0.06616294008563273,
+        "entry": 11677,
+        "probe": 10747
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 54,
+          "losses": 11,
+          "exact_p": 6.027539034309404e-08
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 24,
+          "losses": 4,
+          "exact_p": 0.00017999112606048584
+        },
+        "decision_changes": 30
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 34,
+          "losses": 27,
+          "exact_p": 0.4426260049464714
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 14,
+          "losses": 9,
+          "exact_p": 0.4048728942871094
+        },
+        "decision_changes": 25
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 28,
+          "losses": 10,
+          "exact_p": 0.0050976432976312935
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 9,
+          "losses": 6,
+          "exact_p": 0.60723876953125
+        },
+        "decision_changes": 16
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 14,
+          "losses": 29,
+          "exact_p": 0.03153949735315109
+        },
+        "correct": {
+          "control": "first",
+          "gains": 6,
+          "losses": 11,
+          "exact_p": 0.332305908203125
+        },
+        "decision_changes": 20
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "mode": "literal",
+    "limit": 2048,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 57,
+        "correct": 27,
+        "wrong": 3,
+        "abstain": 170,
+        "stopped": 39,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 0,
+        "reads": 173589,
+        "header": 30116,
+        "seconds": 0.41804786783177406,
+        "entry": 138586,
+        "probe": 4887
+      },
+      "pool32": {
+        "found": 69,
+        "correct": 33,
+        "wrong": 0,
+        "abstain": 167,
+        "stopped": 0,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 0,
+        "reads": 29499,
+        "header": 22907,
+        "seconds": 0.048326096119126305,
+        "entry": 2282,
+        "probe": 4310
+      },
+      "materialized": {
+        "found": 74,
+        "correct": 32,
+        "wrong": 0,
+        "abstain": 168,
+        "stopped": 71,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 1,
+        "reads": 184082,
+        "header": 29824,
+        "seconds": 0.11416811795788817,
+        "entry": 153717,
+        "probe": 541
+      },
+      "first": {
+        "found": 102,
+        "correct": 38,
+        "wrong": 3,
+        "abstain": 159,
+        "stopped": 49,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 3,
+        "reads": 150061,
+        "header": 118264,
+        "seconds": 0.2367047346488107,
+        "entry": 24336,
+        "probe": 7461
+      },
+      "rare": {
+        "found": 93,
+        "correct": 37,
+        "wrong": 1,
+        "abstain": 162,
+        "stopped": 55,
+        "wrong_in_truncated_search": 1,
+        "correct_in_truncated_search": 3,
+        "reads": 152783,
+        "header": 54459,
+        "seconds": 0.16205226647434756,
+        "entry": 50418,
+        "probe": 47906
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 48,
+          "losses": 12,
+          "exact_p": 3.183628737933597e-06
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 13,
+          "losses": 3,
+          "exact_p": 0.021270751953125
+        },
+        "decision_changes": 20
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 40,
+          "losses": 16,
+          "exact_p": 0.0018415547884925443
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 11,
+          "losses": 7,
+          "exact_p": 0.480682373046875
+        },
+        "decision_changes": 19
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 23,
+          "losses": 4,
+          "exact_p": 0.000310748815536499
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 8,
+          "losses": 3,
+          "exact_p": 0.2265625
+        },
+        "decision_changes": 12
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 11,
+          "losses": 20,
+          "exact_p": 0.14961278438568115
+        },
+        "correct": {
+          "control": "first",
+          "gains": 4,
+          "losses": 5,
+          "exact_p": 1.0
+        },
+        "decision_changes": 13
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "mode": "soft",
+    "limit": 128,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 7,
+        "correct": 4,
+        "wrong": 2,
+        "abstain": 194,
+        "stopped": 176,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 1,
+        "reads": 23888,
+        "header": 12183,
+        "seconds": 0.04444159980630502,
+        "entry": 11345,
+        "probe": 360
+      },
+      "pool32": {
+        "found": 44,
+        "correct": 36,
+        "wrong": 3,
+        "abstain": 161,
+        "stopped": 157,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 26,
+        "reads": 22850,
+        "header": 14913,
+        "seconds": 0.014161946368403733,
+        "entry": 5096,
+        "probe": 2841
+      },
+      "materialized": {
+        "found": 26,
+        "correct": 21,
+        "wrong": 1,
+        "abstain": 178,
+        "stopped": 159,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 5,
+        "reads": 23184,
+        "header": 12930,
+        "seconds": 0.010325277922675014,
+        "entry": 10220,
+        "probe": 34
+      },
+      "first": {
+        "found": 73,
+        "correct": 52,
+        "wrong": 6,
+        "abstain": 142,
+        "stopped": 155,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 36,
+        "reads": 23074,
+        "header": 17308,
+        "seconds": 0.013295985263539478,
+        "entry": 2693,
+        "probe": 3073
+      },
+      "rare": {
+        "found": 70,
+        "correct": 51,
+        "wrong": 9,
+        "abstain": 140,
+        "stopped": 147,
+        "wrong_in_truncated_search": 8,
+        "correct_in_truncated_search": 30,
+        "reads": 22647,
+        "header": 17418,
+        "seconds": 0.010597262909868732,
+        "entry": 1641,
+        "probe": 3588
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 66,
+          "losses": 3,
+          "exact_p": 1.857035033560328e-16
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 48,
+          "losses": 1,
+          "exact_p": 1.7763568394002505e-13
+        },
+        "decision_changes": 58
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 32,
+          "losses": 6,
+          "exact_p": 2.4342560209333897e-05
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 23,
+          "losses": 8,
+          "exact_p": 0.010673840530216694
+        },
+        "decision_changes": 40
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 46,
+          "losses": 2,
+          "exact_p": 8.363087999896379e-12
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 33,
+          "losses": 3,
+          "exact_p": 2.2721360437572002e-07
+        },
+        "decision_changes": 44
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 19,
+          "losses": 22,
+          "exact_p": 0.755228657504631
+        },
+        "correct": {
+          "control": "first",
+          "gains": 15,
+          "losses": 16,
+          "exact_p": 1.0
+        },
+        "decision_changes": 38
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "mode": "soft",
+    "limit": 512,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 31,
+        "correct": 25,
+        "wrong": 5,
+        "abstain": 170,
+        "stopped": 141,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 7,
+        "reads": 83689,
+        "header": 18349,
+        "entry": 58723,
+        "seconds": 0.15940921113360673,
+        "probe": 6617
+      },
+      "pool32": {
+        "found": 88,
+        "correct": 55,
+        "wrong": 9,
+        "abstain": 136,
+        "stopped": 88,
+        "wrong_in_truncated_search": 5,
+        "correct_in_truncated_search": 13,
+        "reads": 66757,
+        "header": 25613,
+        "entry": 6819,
+        "probe": 34325,
+        "seconds": 0.03874104667920619
+      },
+      "materialized": {
+        "found": 58,
+        "correct": 43,
+        "wrong": 1,
+        "abstain": 156,
+        "stopped": 131,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 13,
+        "reads": 77286,
+        "header": 17765,
+        "entry": 59287,
+        "probe": 234,
+        "seconds": 0.03329349681735039
+      },
+      "first": {
+        "found": 117,
+        "correct": 63,
+        "wrong": 4,
+        "abstain": 133,
+        "stopped": 120,
+        "wrong_in_truncated_search": 3,
+        "correct_in_truncated_search": 29,
+        "reads": 74567,
+        "header": 41393,
+        "entry": 15865,
+        "probe": 17309,
+        "seconds": 0.04131893362500705
+      },
+      "rare": {
+        "found": 115,
+        "correct": 59,
+        "wrong": 3,
+        "abstain": 138,
+        "stopped": 108,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 19,
+        "reads": 69493,
+        "header": 29897,
+        "entry": 8912,
+        "probe": 30684,
+        "seconds": 0.03330444198218174
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 93,
+          "losses": 9,
+          "exact_p": 9.977557876076285e-19
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 39,
+          "losses": 5,
+          "exact_p": 1.4051624930289108e-07
+        },
+        "decision_changes": 48
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 47,
+          "losses": 20,
+          "exact_p": 0.0013071686857636005
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 17,
+          "losses": 13,
+          "exact_p": 0.584664711728692
+        },
+        "decision_changes": 39
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 65,
+          "losses": 8,
+          "exact_p": 3.230981506909271e-12
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 24,
+          "losses": 8,
+          "exact_p": 0.0070003666914999485
+        },
+        "decision_changes": 34
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 23,
+          "losses": 25,
+          "exact_p": 0.8854334972865132
+        },
+        "correct": {
+          "control": "first",
+          "gains": 8,
+          "losses": 12,
+          "exact_p": 0.5034446716308594
+        },
+        "decision_changes": 24
+      }
+    }
+  },
+  {
+    "split": "validation",
+    "mode": "soft",
+    "limit": 2048,
+    "n": 200,
+    "arms": {
+      "legacy_pool": {
+        "found": 65,
+        "correct": 41,
+        "wrong": 9,
+        "abstain": 150,
+        "stopped": 61,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 0,
+        "reads": 235569,
+        "header": 37996,
+        "entry": 153562,
+        "seconds": 0.4522807901375927,
+        "probe": 44011
+      },
+      "pool32": {
+        "found": 97,
+        "correct": 55,
+        "wrong": 10,
+        "abstain": 135,
+        "stopped": 22,
+        "wrong_in_truncated_search": 2,
+        "correct_in_truncated_search": 2,
+        "reads": 134596,
+        "header": 36682,
+        "entry": 6819,
+        "probe": 91095,
+        "seconds": 0.06752188465907238
+      },
+      "materialized": {
+        "found": 94,
+        "correct": 54,
+        "wrong": 1,
+        "abstain": 145,
+        "stopped": 107,
+        "wrong_in_truncated_search": 0,
+        "correct_in_truncated_search": 15,
+        "reads": 258007,
+        "header": 31573,
+        "entry": 225388,
+        "probe": 1046,
+        "seconds": 0.1067289691127371
+      },
+      "first": {
+        "found": 135,
+        "correct": 66,
+        "wrong": 8,
+        "abstain": 126,
+        "stopped": 91,
+        "wrong_in_truncated_search": 7,
+        "correct_in_truncated_search": 18,
+        "reads": 231448,
+        "header": 115782,
+        "entry": 61028,
+        "probe": 54638,
+        "seconds": 0.12062728824093938
+      },
+      "rare": {
+        "found": 131,
+        "correct": 66,
+        "wrong": 5,
+        "abstain": 129,
+        "stopped": 85,
+        "wrong_in_truncated_search": 4,
+        "correct_in_truncated_search": 18,
+        "reads": 214742,
+        "header": 56226,
+        "entry": 33061,
+        "probe": 125455,
+        "seconds": 0.09802146861329675
+      }
+    },
+    "rare_vs": {
+      "legacy_pool": {
+        "found": {
+          "control": "legacy_pool",
+          "gains": 79,
+          "losses": 13,
+          "exact_p": 1.073374741074801e-12
+        },
+        "correct": {
+          "control": "legacy_pool",
+          "gains": 29,
+          "losses": 4,
+          "exact_p": 1.0928604751825333e-05
+        },
+        "decision_changes": 45
+      },
+      "pool32": {
+        "found": {
+          "control": "pool32",
+          "gains": 51,
+          "losses": 17,
+          "exact_p": 4.453448771493584e-05
+        },
+        "correct": {
+          "control": "pool32",
+          "gains": 21,
+          "losses": 10,
+          "exact_p": 0.07075554598122835
+        },
+        "decision_changes": 44
+      },
+      "materialized": {
+        "found": {
+          "control": "materialized",
+          "gains": 45,
+          "losses": 8,
+          "exact_p": 2.3683513772354559e-07
+        },
+        "correct": {
+          "control": "materialized",
+          "gains": 16,
+          "losses": 4,
+          "exact_p": 0.01181793212890625
+        },
+        "decision_changes": 23
+      },
+      "first": {
+        "found": {
+          "control": "first",
+          "gains": 17,
+          "losses": 21,
+          "exact_p": 0.6271025701571489
+        },
+        "correct": {
+          "control": "first",
+          "gains": 9,
+          "losses": 9,
+          "exact_p": 1.0
+        },
+        "decision_changes": 28
+      }
+    }
+  }
+]

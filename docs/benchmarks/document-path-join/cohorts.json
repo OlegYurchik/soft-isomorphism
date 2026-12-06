@@ -1,0 +1,15 @@
+{
+  "all_records": 5819752,
+  "validation_eligible": 207,
+  "validation_selected": 200,
+  "197_eligible": 367,
+  "197_no_shape": 7885,
+  "197_split_entity": 74,
+  "197_ambiguous_surface": 15,
+  "197_selected": 200,
+  "229_no_shape": 7612,
+  "229_eligible": 352,
+  "229_ambiguous_surface": 10,
+  "229_split_entity": 67,
+  "229_selected": 200
+}

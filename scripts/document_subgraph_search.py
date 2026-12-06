@@ -31,6 +31,15 @@ def better(previous, value):
 
 
 def spokes(graph, anchors, edges, slot, score, counts):
+    def headers(node, incoming):
+        return (
+            (p, len(v)) for p, v in graph.get(node, {}).items() if p.startswith("~") == incoming
+        )
+
+    return pool_from_spokes(anchors, edges, slot, score, counts, headers, lambda n, p: graph[n][p])
+
+
+def pool_from_spokes(anchors, edges, slot, score, counts, headers, read):
     tables = {}
     exact_tables = {}
     occupied = set(anchors)
@@ -41,16 +50,14 @@ def spokes(graph, anchors, edges, slot, score, counts):
         fixed = anchors[(t if incoming else h) - 2]
         table = {}
         literal = {}
-        for prop, values in graph.get(fixed, {}).items():
-            if prop.startswith("~") != incoming:
-                continue
-            if len(values) > CAP:
+        for prop, size in headers(fixed, incoming):
+            if size > CAP:
                 counts["skipped_large_lists"] += 1
                 continue
             p = prop.lstrip("~")
             weight = score(r, p)
-            counts["candidate_entries"] += len(values)
-            for x in values:
+            counts["candidate_entries"] += size
+            for x in read(fixed, prop):
                 if x.startswith('"') or x in occupied:
                     continue
                 fact = (x, p, fixed) if incoming else (fixed, p, x)
