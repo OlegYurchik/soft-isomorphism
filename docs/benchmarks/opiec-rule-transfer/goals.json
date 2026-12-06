@@ -1,0 +1,33 @@
+{
+  "membership": {
+    "member": ["dul:isMemberOf", ["memberOf", "~member"], ["be member of", "be a member of", "be member in"]],
+    "employs": ["~dbo:employer", ["~employer"], ["be employer of"]],
+    "employed": ["dbo:employer", ["employer"], ["be employ by", "be employed by"]]
+  },
+  "composition": {
+    "part": ["dul:isPartOf", ["isPartOf", "~hasPart", "~part"], ["be part of", "be a part of", "form part of"]],
+    "ingredient": ["~dbo:ingredient", ["~ingredient"], ["be ingredient of", "be an ingredient of"]]
+  },
+  "participation": {
+    "participates": ["dul:isParticipantIn", ["participateIn", "participantIn", "~participant"], ["participate in", "take part in", "be participant in", "be a participant in"]],
+    "guest": ["~dbo:guest", ["~guest"], ["be guest on", "be a guest on"]]
+  },
+  "proximity": {
+    "near": ["dul:nearTo", ["near", "nearby", "nearTo", "~near", "~nearby", "~nearTo"], ["be near", "be close to", "be next to"]],
+    "nearest": ["~dbo:nearestCity", ["~nearestCity"], ["be nearest city to", "be the nearest city to"]]
+  },
+  "creation": {
+    "created": ["dbo:creator", ["creator", "createdBy"], ["be create by", "be created by"]],
+    "creates": ["~dbo:creator", ["~creator", "~createdBy"], ["create", "be creator of"]],
+    "writes": ["~dbo:author", ["~author", "~writer"], ["write", "be author of", "be writer of"]],
+    "written": ["dbo:author", ["author", "writer"], ["be write by", "be written by"]]
+  },
+  "kinship": {
+    "parent": ["~dbo:parent", ["~parent", "child", "children"], ["be parent of", "be a parent of"]],
+    "child": ["dbo:parent", ["parent", "~child", "~children"], ["be child of", "be a child of"]],
+    "father": ["~dbo:father", ["~father"], ["be father of", "be the father of"]],
+    "mother": ["~dbo:mother", ["~mother"], ["be mother of", "be the mother of"]],
+    "sibling": ["dbo:sibling", ["sibling", "~sibling"], ["be sibling of"]],
+    "relative": ["dbo:relative", ["relative", "~relative"], ["be relative of", "be a relative of"]]
+  }
+}
