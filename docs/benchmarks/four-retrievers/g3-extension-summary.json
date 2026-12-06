@@ -1,0 +1,132 @@
+{
+  "n": 772,
+  "totals": {
+    "selected": {
+      "joint": 243,
+      "em": 422,
+      "evidence": 535,
+      "citation_em": 369,
+      "context_tokens": 190277,
+      "paid": 275511,
+      "empty": 0,
+      "format_error": 1,
+      "max_source": 256
+    },
+    "pair": {
+      "joint": 266,
+      "em": 438,
+      "evidence": 583,
+      "citation_em": 400,
+      "context_tokens": 190627,
+      "paid": 274871,
+      "empty": 0,
+      "format_error": 0,
+      "max_source": 256
+    },
+    "full": {
+      "joint": 335,
+      "em": 488,
+      "evidence": 611,
+      "citation_em": 473,
+      "context_tokens": 658788,
+      "paid": 756534,
+      "empty": 0,
+      "format_error": 4,
+      "max_source": 1839
+    },
+    "full_plus": {
+      "joint": 352,
+      "em": 499,
+      "evidence": 647,
+      "citation_em": 494,
+      "context_tokens": 665421,
+      "paid": 759732,
+      "empty": 0,
+      "format_error": 3,
+      "max_source": 1839
+    }
+  },
+  "comparisons": {
+    "full_plus_vs_full": {
+      "changed": 144,
+      "joint": {
+        "wins": 17,
+        "losses": 0,
+        "ties": 755,
+        "pp": 2.2020725388601035,
+        "exact_p": 1.52587890625e-05,
+        "paired_bootstrap_95_pp": [
+          1.16580310880829,
+          3.238341968911917
+        ]
+      },
+      "em": {
+        "wins": 11,
+        "losses": 0,
+        "ties": 761,
+        "pp": 1.4248704663212435,
+        "exact_p": 0.0009765625,
+        "paired_bootstrap_95_pp": [
+          0.6476683937823834,
+          2.33160621761658
+        ]
+      },
+      "evidence": {
+        "wins": 36,
+        "losses": 0,
+        "ties": 736,
+        "pp": 4.66321243523316,
+        "exact_p": 2.9103830456733704e-11,
+        "paired_bootstrap_95_pp": [
+          3.238341968911917,
+          6.217616580310881
+        ]
+      }
+    },
+    "pair_vs_selected": {
+      "changed": 222,
+      "joint": {
+        "wins": 33,
+        "losses": 10,
+        "ties": 729,
+        "pp": 2.9792746113989637,
+        "exact_p": 0.0006061066312668117,
+        "paired_bootstrap_95_pp": [
+          1.2953367875647668,
+          4.66321243523316
+        ]
+      },
+      "em": {
+        "wins": 24,
+        "losses": 8,
+        "ties": 740,
+        "pp": 2.0725388601036268,
+        "exact_p": 0.0070003666914999485,
+        "paired_bootstrap_95_pp": [
+          0.6476683937823834,
+          3.4974093264248705
+        ]
+      },
+      "evidence": {
+        "wins": 59,
+        "losses": 11,
+        "ties": 702,
+        "pp": 6.217616580310881,
+        "exact_p": 4.466174729063311e-09,
+        "paired_bootstrap_95_pp": [
+          4.1450777202072535,
+          8.290155440414507
+        ]
+      }
+    }
+  },
+  "candidate_counts": {
+    "base_count": 14675,
+    "expanded_count": 15920
+  },
+  "with_links": 707,
+  "primary_holm_p": {
+    "full_plus_vs_full": 3.0517578125e-05,
+    "pair_vs_selected": 0.0006061066312668117
+  }
+}
