@@ -124,6 +124,47 @@ def check_mgrag():
     (OUT / "mgrag-control.json").write_text(json.dumps(observed, indent=2) + "\n")
 
 
+def inspect_mgrag_unknown():
+    """Test a necessary node-matching condition on the frozen top five, without answer labels."""
+    import numpy as np
+    from four_retrievers_graphs import Encoder, query_structure, triples
+
+    documents, queries = corpus_inputs()
+    encoder = Encoder()
+    unknown = encoder.embed_query("?")
+    maxima = {}
+    with_unknown = 0
+    for row in load("mgrag"):
+        nodes, _ = query_structure(queries[row["qid"]])
+        if "?" not in nodes.values():
+            continue
+        with_unknown += 1
+        labels = sorted(
+            {
+                name
+                for doc in row["initial"]
+                for a, _, b, _ in triples(documents[doc])
+                for name in (a, b)
+            }
+        )
+        maximum = None
+        if labels:
+            vectors = encoder.encode(labels)
+            cosines = (vectors @ unknown) / (
+                np.linalg.norm(vectors, axis=1) * np.linalg.norm(unknown)
+            )
+            maximum = float(max(cosines))
+        maxima[row["qid"]] = maximum
+    eligible = sum(value is not None and value > 0.7 for value in maxima.values())
+    report = dict(
+        questions_with_unknown=with_unknown,
+        passing_unknown_node_threshold=eligible,
+        failing_unknown_node_threshold=with_unknown - eligible,
+        maximum_cosine_by_question=maxima,
+    )
+    (OUT / "mgrag-unknown.json").write_text(json.dumps(report, indent=2) + "\n")
+
+
 def retrieve(method):
     ids = split()
     c = Corpus(corpus_inputs(), ids)
@@ -182,6 +223,7 @@ if __name__ == "__main__":
             "gold-budget",
             "prime",
             "check-mgrag",
+            "inspect-mgrag-unknown",
             "calibrate",
             "retrieve",
             "read",
@@ -200,6 +242,8 @@ if __name__ == "__main__":
         prime_embeddings()
     elif a.stage == "check-mgrag":
         check_mgrag()
+    elif a.stage == "inspect-mgrag-unknown":
+        inspect_mgrag_unknown()
     elif a.stage == "calibrate":
         calibrate("confirmation/simgrag")
     elif a.stage == "retrieve":

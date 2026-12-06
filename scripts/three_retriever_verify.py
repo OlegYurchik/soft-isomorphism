@@ -52,6 +52,7 @@ def verify():
         totals = {arm: Counter() for arm in ("selected", "expanded", "pair")}
         flips = Counter()
         evidence_transitions = Counter()
+        answer_transitions = Counter()
         examples = {"win": [], "loss": []}
         outside = 0
         for q in ids:
@@ -99,7 +100,7 @@ def verify():
                     and {src[i] for i in cites} == {tuple(r) for r in text_refs[q]}
                 )
                 assert success == exact_text
-                observed[arm] = (success, ev)
+                observed[arm] = (success, ev, em)
                 official = dec[q]["arms"][arm]
                 assert (success, em, ev, cost, source_tokens) == tuple(
                     official[k] for k in ("joint", "em", "evidence", "paid", "context_tokens")
@@ -125,6 +126,10 @@ def verify():
             flips[delta] += 1
             if delta:
                 group = "win" if delta > 0 else "loss"
+                if observed["selected"][2] == observed["pair"][2]:
+                    answer_transitions[group + "_answer_already_correct"] += 1
+                else:
+                    answer_transitions[group + "_answer_correctness_changed"] += 1
                 evidence_transitions[group + "_new_support"] += int(
                     not observed["selected"][1] and observed["pair"][1]
                 )
@@ -145,7 +150,12 @@ def verify():
                 t[k] == v["totals"][arm][k]
                 for k in ("joint", "em", "evidence", "paid", "empty", "format_error")
             )
-        checks[m] = dict(arms=totals, transitions=evidence_transitions, examples=examples)
+        checks[m] = dict(
+            arms=totals,
+            transitions=evidence_transitions,
+            strict_flips_by_answer=answer_transitions,
+            examples=examples,
+        )
         if m == "mgrag":
             groups = {
                 "before_fifth": [qid for qid, row in raw.items() if len(row["visited"]) < 5],
@@ -190,6 +200,8 @@ def verify():
         n=len(ids),
         covered=len(cut),
         missing_gold_article_counts=missing_titles,
+        grounded_edge_mentions=sum(len(doc["triples"]) for doc in documents.values()),
+        sentences_attached_to_extracted_facts=len(represented),
         all_gold_sentences_attached_to_extracted_facts=sum(
             set(map(tuple, references)) <= represented for _, references in refs.values()
         ),
