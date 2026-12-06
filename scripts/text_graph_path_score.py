@@ -56,7 +56,9 @@ def score(group):
     if qa:
         metered_contexts(group, plan, predictions, empty)
     tokenizer = Tokenizer.from_file(str(TOKENIZER))
-    examples, gold = load_hotpot_split(PARQUET, split_path(group), group)
+    examples, gold = load_hotpot_split(
+        PARQUET, split_path(group), group, require_available_support=group not in CONFIRM_GROUPS
+    )
     key_ids = {tuple(key): int(i) for i, key in plan["source_keys"].items()}
     assert len(key_ids) == len(plan["source_keys"])
     rows = []

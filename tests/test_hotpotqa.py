@@ -44,6 +44,8 @@ def test_validate_row_rejects_missing_supporting_sentence() -> None:
     row["supporting_facts"]["sent_id"] = [3]
     with pytest.raises(ValueError, match="absent"):
         _validate_row(row)
+    _, gold = _validate_row(row, require_available_support=False)
+    assert gold.supporting_facts == frozenset({("Book", 3)})
 
 
 def test_bm25_prefers_question_terms_and_is_deterministic() -> None:

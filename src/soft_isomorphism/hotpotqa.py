@@ -32,7 +32,9 @@ class HotpotGold:
     supporting_facts: frozenset[tuple[str, int]]
 
 
-def _validate_row(row: dict) -> tuple[HotpotInput, HotpotGold]:
+def _validate_row(
+    row: dict, *, require_available_support: bool = True
+) -> tuple[HotpotInput, HotpotGold]:
     identifier = row.get("id")
     question = row.get("question")
     answer = row.get("answer")
@@ -70,7 +72,7 @@ def _validate_row(row: dict) -> tuple[HotpotInput, HotpotGold]:
     except (TypeError, ValueError) as exc:
         raise ValueError("invalid supporting fact") from exc
     available = {(sentence.title, sentence.sent_id) for sentence in sentences}
-    if not facts <= available:
+    if require_available_support and not facts <= available:
         raise ValueError("supporting fact is absent from contexts")
     return (
         HotpotInput(identifier, question, tuple(sentences)),
@@ -84,6 +86,8 @@ def load_hotpot_split(
     split: str,
     limit: int | None = None,
     offset: int = 0,
+    *,
+    require_available_support: bool = True,
 ) -> tuple[list[HotpotInput], dict[str, HotpotGold]]:
     try:
         import pyarrow.parquet as pq
@@ -112,7 +116,9 @@ def load_hotpot_split(
         raise ValueError(f"parquet is missing {len(missing)} selected ids")
     inputs, gold = [], {}
     for identifier in selected:
-        method_input, evaluation = _validate_row(indexed[identifier])
+        method_input, evaluation = _validate_row(
+            indexed[identifier], require_available_support=require_available_support
+        )
         inputs.append(method_input)
         gold[identifier] = evaluation
     return inputs, gold
