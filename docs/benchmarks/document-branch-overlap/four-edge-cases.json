@@ -1,0 +1,1289 @@
+[
+  {
+    "sources": [
+      [
+        "test",
+        "web_nlg_en-test-671"
+      ],
+      [
+        "test",
+        "web_nlg_en-test-1273"
+      ],
+      [
+        "test",
+        "web_nlg_en-test-298"
+      ],
+      [
+        "test",
+        "web_nlg_en-test-1100"
+      ]
+    ],
+    "anchors": [
+      "Dessert",
+      "Raisin",
+      "Mexican_peso"
+    ],
+    "edges": [
+      [
+        0,
+        "country",
+        1
+      ],
+      [
+        0,
+        "course",
+        2
+      ],
+      [
+        0,
+        "ingredient",
+        3
+      ],
+      [
+        1,
+        "currency",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Raisin"
+        ],
+        [
+          "Mexico",
+          "currency",
+          "Mexican_peso"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Apple_dumpling",
+          "Bank_of_Mexico"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Apple_dumpling",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Apple_dumpling",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Bank_of_Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Capirotada",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Capirotada",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Capirotada",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Cajeta",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Cajeta",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cajeta",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Apple_dumpling",
+          "United_States"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Apple_dumpling",
+            "country",
+            "United_States"
+          ],
+          [
+            "Apple_dumpling",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Apple_dumpling",
+            "ingredient",
+            "Raisin"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sources": [
+      [
+        "test",
+        "web_nlg_en-test-671"
+      ],
+      [
+        "test",
+        "web_nlg_en-test-1273"
+      ],
+      [
+        "test",
+        "web_nlg_en-test-1100"
+      ]
+    ],
+    "anchors": [
+      "Dessert",
+      "Raisin",
+      "Mexicans"
+    ],
+    "edges": [
+      [
+        0,
+        "country",
+        1
+      ],
+      [
+        0,
+        "course",
+        2
+      ],
+      [
+        0,
+        "ingredient",
+        3
+      ],
+      [
+        1,
+        "demonym",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Raisin"
+        ],
+        [
+          "Mexico",
+          "demonym",
+          "Mexicans"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Apple_dumpling",
+          "Mexico"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Apple_dumpling",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Apple_dumpling",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Capirotada",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Capirotada",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Capirotada",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Cajeta",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Cajeta",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cajeta",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Apple_dumpling",
+          "United_States"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Apple_dumpling",
+            "country",
+            "United_States"
+          ],
+          [
+            "Apple_dumpling",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Apple_dumpling",
+            "ingredient",
+            "Raisin"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sources": [
+      [
+        "test",
+        "web_nlg_en-test-752"
+      ]
+    ],
+    "anchors": [
+      "Dessert",
+      "Condensed_milk",
+      "Mexican_peso"
+    ],
+    "edges": [
+      [
+        0,
+        "country",
+        1
+      ],
+      [
+        0,
+        "course",
+        2
+      ],
+      [
+        0,
+        "ingredient",
+        3
+      ],
+      [
+        1,
+        "currency",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Condensed_milk"
+        ],
+        [
+          "Mexico",
+          "currency",
+          "Mexican_peso"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Besan_barfi",
+          "Bank_of_Mexico"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Besan_barfi",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Besan_barfi",
+            "ingredient",
+            "Condensed_milk"
+          ],
+          [
+            "Bank_of_Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Cocadas",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Cocadas",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cocadas",
+            "ingredient",
+            "Condensed_milk"
+          ],
+          [
+            "Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Cajeta",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Cajeta",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cajeta",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Besan_barfi",
+          "India"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Besan_barfi",
+            "country",
+            "India"
+          ],
+          [
+            "Besan_barfi",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Besan_barfi",
+            "ingredient",
+            "Condensed_milk"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sources": [
+      [
+        "test",
+        "web_nlg_en-test-752"
+      ]
+    ],
+    "anchors": [
+      "Dessert",
+      "Condensed_milk",
+      "Mexicans"
+    ],
+    "edges": [
+      [
+        0,
+        "country",
+        1
+      ],
+      [
+        0,
+        "course",
+        2
+      ],
+      [
+        0,
+        "ingredient",
+        3
+      ],
+      [
+        1,
+        "demonym",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Condensed_milk"
+        ],
+        [
+          "Mexico",
+          "demonym",
+          "Mexicans"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Besan_barfi",
+          "Mexico"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Besan_barfi",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Besan_barfi",
+            "ingredient",
+            "Condensed_milk"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Cocadas",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Cocadas",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cocadas",
+            "ingredient",
+            "Condensed_milk"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Cajeta",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Cajeta",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cajeta",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Besan_barfi",
+          "India"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Besan_barfi",
+            "country",
+            "India"
+          ],
+          [
+            "Besan_barfi",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Besan_barfi",
+            "ingredient",
+            "Condensed_milk"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sources": [
+      [
+        "test",
+        "web_nlg_en-test-1100"
+      ]
+    ],
+    "anchors": [
+      "Dessert",
+      "Raisin",
+      "Silvano_Aureoles_Conejo"
+    ],
+    "edges": [
+      [
+        0,
+        "country",
+        1
+      ],
+      [
+        0,
+        "course",
+        2
+      ],
+      [
+        0,
+        "ingredient",
+        3
+      ],
+      [
+        1,
+        "leader",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Raisin"
+        ],
+        [
+          "Mexico",
+          "leader",
+          "Silvano_Aureoles_Conejo"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Apple_dumpling",
+          "Mexico"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Apple_dumpling",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Apple_dumpling",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "leader",
+            "Silvano_Aureoles_Conejo"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Capirotada",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Capirotada",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Capirotada",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "leader",
+            "Silvano_Aureoles_Conejo"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Cajeta",
+          "Mexico"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Cajeta",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Cajeta",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Mexico",
+            "leader",
+            "Silvano_Aureoles_Conejo"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Apple_dumpling",
+          "United_States"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Apple_dumpling",
+            "country",
+            "United_States"
+          ],
+          [
+            "Apple_dumpling",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Apple_dumpling",
+            "ingredient",
+            "Raisin"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sources": [
+      [
+        "validation",
+        "web_nlg_en-validation-1633"
+      ]
+    ],
+    "anchors": [
+      "Pietro_Canonica",
+      "\"Bronze\"",
+      "Ankara"
+    ],
+    "edges": [
+      [
+        0,
+        "location",
+        1
+      ],
+      [
+        0,
+        "designer",
+        2
+      ],
+      [
+        0,
+        "material",
+        3
+      ],
+      [
+        1,
+        "capital",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Atatürk_Monument_(İzmir)",
+        "Turkey"
+      ],
+      "facts": [
+        [
+          "Atatürk_Monument_(İzmir)",
+          "location",
+          "Turkey"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "designer",
+          "Pietro_Canonica"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "material",
+          "\"Bronze\""
+        ],
+        [
+          "Turkey",
+          "capital",
+          "Ankara"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Atatürk_Monument_(İzmir)",
+          "Anatolia_Eyalet"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(İzmir)",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "material",
+            "\"Bronze\""
+          ],
+          [
+            "Anatolia_Eyalet",
+            "capital",
+            "Ankara"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Atatürk_Monument_(Mersin)",
+          "Turkey"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(Mersin)",
+            "location",
+            "Turkey"
+          ],
+          [
+            "Atatürk_Monument_(Mersin)",
+            "material",
+            "\"Bronze\""
+          ],
+          [
+            "Turkey",
+            "capital",
+            "Ankara"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Republic_Monument",
+          "Turkey"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Republic_Monument",
+            "location",
+            "Turkey"
+          ],
+          [
+            "Republic_Monument",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Turkey",
+            "capital",
+            "Ankara"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Atatürk_Monument_(İzmir)",
+          "İzmir"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(İzmir)",
+            "location",
+            "İzmir"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "material",
+            "\"Bronze\""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "sources": [
+      [
+        "validation",
+        "web_nlg_en-validation-1633"
+      ]
+    ],
+    "anchors": [
+      "Pietro_Canonica",
+      "\"Bronze\"",
+      "Ahmet_Davutoğlu"
+    ],
+    "edges": [
+      [
+        0,
+        "location",
+        1
+      ],
+      [
+        0,
+        "designer",
+        2
+      ],
+      [
+        0,
+        "material",
+        3
+      ],
+      [
+        1,
+        "leader",
+        4
+      ]
+    ],
+    "answer": {
+      "pair": [
+        "Atatürk_Monument_(İzmir)",
+        "Turkey"
+      ],
+      "facts": [
+        [
+          "Atatürk_Monument_(İzmir)",
+          "location",
+          "Turkey"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "designer",
+          "Pietro_Canonica"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "material",
+          "\"Bronze\""
+        ],
+        [
+          "Turkey",
+          "leader",
+          "Ahmet_Davutoğlu"
+        ]
+      ]
+    },
+    "alternatives": [
+      {
+        "missing_edge": 0,
+        "pair": [
+          "Atatürk_Monument_(İzmir)",
+          "Grand_National_Assembly_of_Turkey"
+        ],
+        "supported_edges": [
+          1,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(İzmir)",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "material",
+            "\"Bronze\""
+          ],
+          [
+            "Grand_National_Assembly_of_Turkey",
+            "leader",
+            "Ahmet_Davutoğlu"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 1,
+        "pair": [
+          "Atatürk_Monument_(Mersin)",
+          "Turkey"
+        ],
+        "supported_edges": [
+          0,
+          2,
+          3
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(Mersin)",
+            "location",
+            "Turkey"
+          ],
+          [
+            "Atatürk_Monument_(Mersin)",
+            "material",
+            "\"Bronze\""
+          ],
+          [
+            "Turkey",
+            "leader",
+            "Ahmet_Davutoğlu"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 2,
+        "pair": [
+          "Republic_Monument",
+          "Turkey"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          3
+        ],
+        "facts": [
+          [
+            "Republic_Monument",
+            "location",
+            "Turkey"
+          ],
+          [
+            "Republic_Monument",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Turkey",
+            "leader",
+            "Ahmet_Davutoğlu"
+          ]
+        ]
+      },
+      {
+        "missing_edge": 3,
+        "pair": [
+          "Atatürk_Monument_(İzmir)",
+          "İzmir"
+        ],
+        "supported_edges": [
+          0,
+          1,
+          2
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(İzmir)",
+            "location",
+            "İzmir"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "material",
+            "\"Bronze\""
+          ]
+        ]
+      }
+    ]
+  }
+]

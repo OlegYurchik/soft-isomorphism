@@ -1,0 +1,42 @@
+{
+  "test": {
+    "rows": 1779,
+    "source_graphs": 1779,
+    "shape_3": 368,
+    "shape_5": 62,
+    "selected_3": 90,
+    "selected_5": 17
+  },
+  "validation": {
+    "rows": 1667,
+    "source_graphs": 1665,
+    "shape_3": 401,
+    "shape_5": 30,
+    "selected_3": 201,
+    "selected_5": 19
+  },
+  "227": {
+    "articles_with_retained_extractions": 8208,
+    "assembly_no_shape": 7756,
+    "assembly_split_entity": 73,
+    "assembly_ambiguous_surface": 23,
+    "assembly_eligible": 356,
+    "source_graphs": 356,
+    "shape_3": 356,
+    "shape_5": 12,
+    "selected_3": 200,
+    "selected_5": 12
+  },
+  "239": {
+    "articles_with_retained_extractions": 8075,
+    "assembly_eligible": 374,
+    "source_graphs": 374,
+    "shape_3": 374,
+    "assembly_no_shape": 7612,
+    "assembly_ambiguous_surface": 14,
+    "assembly_split_entity": 75,
+    "shape_5": 19,
+    "selected_3": 200,
+    "selected_5": 19
+  }
+}
