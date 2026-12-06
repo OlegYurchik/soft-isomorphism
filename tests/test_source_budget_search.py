@@ -2,8 +2,25 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from source_budget_search import search  # noqa: E402
+from source_budget_search import Graph, search  # noqa: E402
+
+
+def test_local_relations_keep_ninth_predicate_but_preserve_similarity_threshold():
+    np = pytest.importorskip("numpy")
+    graph = object.__new__(Graph)
+    graph.predicates = [f"predicate-{i}" for i in range(10)]
+    similarities = [0.98, 0.93, 0.89, 0.81, 0.75, 0.70, 0.64, 0.61, 0.58, 0.57]
+    graph.vector = np.array(similarities)[:, None]
+    graph.encoder = SimpleNamespace(
+        np=np, cache={"relation": np.array([1.0])}, encode_many=lambda _: None
+    )
+    strict = graph.predicates_for("relation")
+    local = graph.predicates_for("relation", None)
+    assert set(strict) == set(graph.predicates[:8])
+    assert local == {**strict, "predicate-8": 420}
 
 
 def test_shared_passage_and_longer_path_survive_partial_cost_bound():

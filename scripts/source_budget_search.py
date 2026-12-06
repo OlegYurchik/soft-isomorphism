@@ -105,17 +105,21 @@ class Graph:
         }
 
     @lru_cache(maxsize=8192)
-    def predicates_for(self, label):
+    def predicates_for(self, label, top_k=8):
         self.encoder.encode_many({label})
         sims = self.vector @ self.encoder.cache[label]
-        ids = sims.argsort()[-8:][::-1]
+        ids = (
+            self.encoder.np.flatnonzero(sims >= 0.58)
+            if top_k is None
+            else sims.argsort()[-top_k:][::-1]
+        )
         return {
             self.predicates[i]: max(0, round(1000 * (1 - float(sims[i]))))
             for i in ids
             if sims[i] >= 0.58
         }
 
-    def plan(self, graph, *, soft_labels=False):
+    def plan(self, graph, *, soft_labels=False, local_relations=False):
         if not graph or not graph["edges"]:
             return None
         labels = {n["id"]: n["label"] for n in graph["nodes"]}
@@ -160,7 +164,7 @@ class Graph:
             if backwards:
                 a, b = b, a
             rel = norm(edge["relation"])
-            rules = [(self.predicates_for(rel),)]
+            rules = [(self.predicates_for(rel, None if local_relations else 8),)]
             composition = COMPOSITIONS.get(rel)
             if composition and edge["polarity"] == "positive":
                 seq = tuple({r: 0 for r in choices} for choices in composition)

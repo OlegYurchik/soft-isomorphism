@@ -22,11 +22,7 @@ from tokenizers import Tokenizer
 from soft_isomorphism.hotpotqa import answer_metrics
 
 
-def main():
-    paragraphs, queries, splits, gold = dataset()
-    texts = json.loads((ROOT / "sources.json").read_text())
-    ids = {tuple(t[0]): i for i, t in enumerate(texts)}
-    tok = Tokenizer.from_file(str(ROOT / "reader-tokenizer.json"))
+def make_retriever(paragraphs, ids):
     adj = defaultdict(lambda: defaultdict(set))
     sources = defaultdict(set)
     for doc in paragraphs.values():
@@ -58,6 +54,59 @@ def main():
     }
     with patch.dict(sys.modules, adapters):
         retriever = author_module("source_budget_simgrag", "src/retriever.py").Retriever(cfg, graph)
+    return retriever, sources
+
+
+def retrieve_sources(query, retriever, sources, blocks, tok, budget=256):
+    result = []
+    status = "no_query"
+    begin = time.monotonic()
+    if query["valid"]:
+        labels = {
+            n["id"]: ("UNKNOWN " + n["id"] if n["label"] == "?" else norm(n["label"]))
+            for n in query["graph"]["nodes"]
+        }
+        pattern = [
+            (
+                labels[e["source"]],
+                ("" if e["polarity"] == "positive" else "not ") + norm(e["relation"]),
+                labels[e["target"]],
+            )
+            for e in query["graph"]["edges"]
+        ]
+        try:
+            result = retriever.retrieve(pattern, mode="greedy")["results"]
+            status = "searched"
+        except Exception as exc:
+            if "time out" not in str(exc) and "No similar nodes" not in str(exc):
+                raise
+            status = str(exc)
+    chosen = ()
+    graphs = []
+    for _, edges, _ in result:
+        graphs.append(edges)
+        choices = [sorted(sources[tuple(e)]) for e in edges]
+        if not all(choices):
+            raise ValueError("Missing physical source")
+        feasible = []
+        for combination in product(*choices):
+            paid = tuple(sorted(set(combination)))
+            size = len(tok.encode("".join(blocks[i] for i in paid), add_special_tokens=False).ids)
+            if size <= budget:
+                feasible.append((size, paid))
+        if feasible:
+            chosen = min(feasible)[1]
+            break
+    return dict(status=status, sources=chosen, graphs=graphs, seconds=time.monotonic() - begin)
+
+
+def main():
+    paragraphs, queries, splits, gold = dataset()
+    texts = json.loads((ROOT / "sources.json").read_text())
+    ids = {tuple(t[0]): i for i, t in enumerate(texts)}
+    tok = Tokenizer.from_file(str(ROOT / "reader-tokenizer.json"))
+    retriever, sources = make_retriever(paragraphs, ids)
+    blocks = [t[1] for t in texts]
     plans = read_jsonl(ROOT / "simgrag.jsonl")
     done = {v["qid"] for v in plans}
     for split in ("evaluation", "musique"):
@@ -65,54 +114,8 @@ def main():
             if qid in done:
                 continue
             query = queries[qid]
-            result = []
-            status = "no_query"
-            begin = time.monotonic()
-            if query["valid"]:
-                labels = {
-                    n["id"]: ("UNKNOWN " + n["id"] if n["label"] == "?" else norm(n["label"]))
-                    for n in query["graph"]["nodes"]
-                }
-                pattern = [
-                    (
-                        labels[e["source"]],
-                        ("" if e["polarity"] == "positive" else "not ") + norm(e["relation"]),
-                        labels[e["target"]],
-                    )
-                    for e in query["graph"]["edges"]
-                ]
-                try:
-                    result = retriever.retrieve(pattern, mode="greedy")["results"]
-                    status = "searched"
-                except Exception as exc:
-                    if "time out" not in str(exc) and "No similar nodes" not in str(exc):
-                        raise
-                    status = str(exc)
-            chosen = ()
-            graphs = []
-            for _, edges, _ in result:
-                graphs.append(edges)
-                choices = [sorted(sources[tuple(e)]) for e in edges]
-                if not all(choices):
-                    raise ValueError("Missing physical source")
-                feasible = []
-                for combination in product(*choices):
-                    paid = tuple(sorted(set(combination)))
-                    size = len(
-                        tok.encode("".join(texts[i][1] for i in paid), add_special_tokens=False).ids
-                    )
-                    if size <= 256:
-                        feasible.append((size, paid))
-                if feasible:
-                    chosen = min(feasible)[1]
-                    break
             row = dict(
-                split=split,
-                qid=qid,
-                status=status,
-                sources=chosen,
-                graphs=graphs,
-                seconds=time.monotonic() - begin,
+                split=split, qid=qid, **retrieve_sources(query, retriever, sources, blocks, tok)
             )
             append_jsonl(ROOT / "simgrag.jsonl", row)
             plans.append(row)

@@ -223,10 +223,12 @@ def read_answers():
     return {r["key"]: r for r in rows}
 
 
-def read_one(task, *, key):
+def read_one(task, *, key, record_invalid=False):
     cachekey, question, blocks = task
     user = question + "\nSources:\n" + "".join(blocks)
+    usages = []
     for attempt in range(3):
+        raw = None
         try:
             raw, usage, seconds = call_model(
                 "https://api.duckduck.cloud",
@@ -237,6 +239,7 @@ def read_one(task, *, key):
                 api_key=key,
                 timeout=60,
             )
+            usages.append(usage)
             obj = json.loads(raw)
             if (
                 not isinstance(obj, dict)
@@ -244,15 +247,29 @@ def read_one(task, *, key):
                 or not isinstance(obj.get("citations"), list)
             ):
                 raise ValueError("Invalid answer format")
-            return dict(
+            result = dict(
                 key=cachekey,
                 answer=obj["answer"].strip(),
                 citations=obj["citations"],
                 usage=usage,
                 seconds=seconds,
             )
-        except (OSError, ValueError):
+            if record_invalid and len(usages) > 1:
+                result["attempt_usage"] = usages
+            return result
+        except (OSError, ValueError) as exc:
             if attempt == 2:
+                if record_invalid and isinstance(exc, ValueError) and raw is not None:
+                    return dict(
+                        key=cachekey,
+                        answer="",
+                        citations=[],
+                        usage=usage,
+                        seconds=seconds,
+                        format_error=type(exc).__name__,
+                        raw=raw,
+                        attempt_usage=usages,
+                    )
                 raise
             time.sleep(2**attempt)
 

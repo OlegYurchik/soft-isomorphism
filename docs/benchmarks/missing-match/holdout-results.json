@@ -1,0 +1,181 @@
+{
+  "n": 100,
+  "nodes": 14390,
+  "edges": 15562,
+  "totals": {
+    "strict": {
+      "full": 0,
+      "ref_complete": 0,
+      "em": 0,
+      "answer_f1": 0.0,
+      "joint": 0,
+      "paid": 0,
+      "actual": 0,
+      "answered": 0,
+      "nonempty_without_em": 0
+    },
+    "names": {
+      "full": 1,
+      "ref_complete": 0,
+      "em": 0,
+      "answer_f1": 0.0,
+      "joint": 0,
+      "paid": 166,
+      "actual": 70,
+      "answered": 1,
+      "nonempty_without_em": 1
+    },
+    "local": {
+      "full": 1,
+      "ref_complete": 0,
+      "em": 1,
+      "answer_f1": 1.0,
+      "joint": 0,
+      "paid": 180,
+      "actual": 76,
+      "answered": 1,
+      "nonempty_without_em": 0
+    },
+    "both": {
+      "full": 2,
+      "ref_complete": 0,
+      "em": 1,
+      "answer_f1": 1.0,
+      "joint": 0,
+      "paid": 346,
+      "actual": 146,
+      "answered": 2,
+      "nonempty_without_em": 1
+    },
+    "bm25": {
+      "full": 100,
+      "ref_complete": 9,
+      "em": 34,
+      "answer_f1": 45.39161236424394,
+      "joint": 3,
+      "paid": 36359,
+      "actual": 25058,
+      "answered": 78,
+      "nonempty_without_em": 44
+    },
+    "simgrag": {
+      "full": 84,
+      "ref_complete": 0,
+      "em": 7,
+      "answer_f1": 11.427417027417027,
+      "joint": 0,
+      "paid": 14702,
+      "actual": 6689,
+      "answered": 32,
+      "nonempty_without_em": 25
+    },
+    "strict_else_bm25": {
+      "full": 100,
+      "ref_complete": 9,
+      "em": 34,
+      "answer_f1": 45.39161236424394,
+      "joint": 3,
+      "paid": 36359,
+      "actual": 25058,
+      "answered": 78,
+      "nonempty_without_em": 44
+    },
+    "both_else_bm25": {
+      "full": 100,
+      "ref_complete": 9,
+      "em": 33,
+      "answer_f1": 44.39161236424394,
+      "joint": 3,
+      "paid": 36002,
+      "actual": 24694,
+      "answered": 78,
+      "nonempty_without_em": 45
+    }
+  },
+  "graph_reads": {
+    "strict": {
+      "edges": 50,
+      "sources": 0,
+      "edges_cap": 0,
+      "sources_cap": 0
+    },
+    "names": {
+      "edges": 172,
+      "sources": 2,
+      "edges_cap": 0,
+      "sources_cap": 0
+    },
+    "local": {
+      "edges": 131,
+      "sources": 2,
+      "edges_cap": 0,
+      "sources_cap": 0
+    },
+    "both": {
+      "edges": 253,
+      "sources": 38,
+      "edges_cap": 0,
+      "sources_cap": 0
+    }
+  },
+  "names_vs_strict": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0,
+    "changed": 1
+  },
+  "local_vs_strict": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0,
+    "changed": 1
+  },
+  "both_vs_strict": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0,
+    "changed": 2
+  },
+  "all_reference_indexed": 14,
+  "index_coverage": {
+    "index_paragraphs": 2924,
+    "raw_sentences": 11246,
+    "indexed_sentences": 7623,
+    "all_gold_in_articles": 33,
+    "all_gold_indexed": 14,
+    "all_gold_indexed_and_valid_query": 14
+  },
+  "repair_vs_simgrag": {
+    "returned": 2,
+    "identical_sources": 2,
+    "identical_reader": 2
+  },
+  "extraction": {
+    "query": {
+      "recorded_calls": 100,
+      "valid": 87,
+      "recorded_tokens": 35817,
+      "invalid_reasons": {
+        "ValueError: query graph must contain exactly one '?' node": 5,
+        "ValueError: quote is not an exact substring": 3,
+        "JSONDecodeError: Unterminated string starting at: line 66 column 16 (char 1388)": 1,
+        "ValueError: invalid edge endpoints": 3,
+        "ValueError: node has no surface name grounded in the claim": 1
+      }
+    },
+    "context": {
+      "recorded_calls": 297,
+      "valid": 246,
+      "recorded_tokens": 270567,
+      "invalid_reasons": {
+        "ValueError: invalid edge endpoints": 13,
+        "ValueError: node label is not grounded in title or paragraph": 6,
+        "ValueError: quote is not an exact sentence substring": 30,
+        "ValueError: invalid node label": 1,
+        "ValueError: invalid node id": 1
+      }
+    }
+  },
+  "calls_new": 286,
+  "actual_new_tokens": 59386
+}
