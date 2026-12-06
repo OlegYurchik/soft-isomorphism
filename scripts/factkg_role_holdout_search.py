@@ -10,12 +10,10 @@ from collections import defaultdict
 from types import SimpleNamespace
 from unittest.mock import patch
 
-import networkx as nx
 from factkg_e1_pilot import digest, read_jsonl
 from factkg_e4_experiment import OnnxRelationEncoder, relation_text
 from factkg_role_holdout_inputs import FROZEN, OUT
 from factkg_simgrag_certificate import AUTHOR, author_module
-from factkg_simgrag_paired import ExactL2, Nomic
 
 ARMS = ("simgrag", "weak", "role", "random", "uniform")
 
@@ -33,6 +31,9 @@ class CountedNeighbors(list):
 
 def author_search(pattern, facts, enc):
     """Trace the author's own DFS order so query roles refer to the matched edge."""
+    import networkx as nx
+    from factkg_simgrag_paired import ExactL2
+
     start = time.perf_counter()
     reads = [0]
     matches, errors = [], []
@@ -218,7 +219,12 @@ def run(stage):
     path = OUT / ("simgrag.jsonl" if stage == "base" else "runs.jsonl")
     done = {r["id"] for r in read_jsonl(path)} if path.exists() else set()
     authors = {} if stage == "base" else {r["id"]: r for r in read_jsonl(OUT / "simgrag.jsonl")}
-    model = Nomic() if stage == "base" else OnnxRelationEncoder()
+    if stage == "base":
+        from factkg_simgrag_paired import Nomic
+
+        model = Nomic()
+    else:
+        model = OnnxRelationEncoder()
     with path.open("a") as out:
         for i, case in enumerate(raw):
             uid = case["id"]
