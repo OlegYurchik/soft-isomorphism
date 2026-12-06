@@ -1,0 +1,1102 @@
+{
+  "opiec-197/soft": {
+    "documents": 34,
+    "base_status": {
+      "complete": 34
+    },
+    "ambiguous": 0,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 0,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 34,
+      "retained_gold": 0,
+      "reads": 849,
+      "mean_reads": 24.97,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 34,
+      "retained_gold": 0,
+      "reads": 849,
+      "mean_reads": 24.97,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 34,
+      "retained_gold": 0,
+      "reads": 849,
+      "mean_reads": 24.97,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 34,
+      "retained_gold": 0,
+      "reads": 849,
+      "mean_reads": 24.97,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "opiec-229/soft": {
+    "documents": 47,
+    "base_status": {
+      "complete": 46,
+      "read_limit": 1
+    },
+    "ambiguous": 0,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 0,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 47,
+      "retained_gold": 0,
+      "reads": 17102,
+      "mean_reads": 363.87,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 47,
+      "retained_gold": 0,
+      "reads": 17102,
+      "mean_reads": 363.87,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 47,
+      "retained_gold": 0,
+      "reads": 17102,
+      "mean_reads": 363.87,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 47,
+      "retained_gold": 0,
+      "reads": 17102,
+      "mean_reads": 363.87,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "opiec-A/soft": {
+    "documents": 51,
+    "base_status": {
+      "read_limit": 2,
+      "complete": 49
+    },
+    "ambiguous": 1,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 0,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 51,
+      "retained_gold": 0,
+      "reads": 17415,
+      "mean_reads": 341.47,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 51,
+      "retained_gold": 0,
+      "reads": 17441,
+      "mean_reads": 341.98,
+      "extra_reads": 26,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 51,
+      "retained_gold": 0,
+      "reads": 17489,
+      "mean_reads": 342.92,
+      "extra_reads": 74,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 51,
+      "retained_gold": 0,
+      "reads": 17489,
+      "mean_reads": 342.92,
+      "extra_reads": 74,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "opiec-B/soft": {
+    "documents": 53,
+    "base_status": {
+      "complete": 53
+    },
+    "ambiguous": 0,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 0,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 53,
+      "retained_gold": 0,
+      "reads": 1273,
+      "mean_reads": 24.02,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 53,
+      "retained_gold": 0,
+      "reads": 1273,
+      "mean_reads": 24.02,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 53,
+      "retained_gold": 0,
+      "reads": 1273,
+      "mean_reads": 24.02,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 53,
+      "retained_gold": 0,
+      "reads": 1273,
+      "mean_reads": 24.02,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "opiec-all/soft": {
+    "documents": 185,
+    "base_status": {
+      "read_limit": 3,
+      "complete": 182
+    },
+    "ambiguous": 1,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 0,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 185,
+      "retained_gold": 0,
+      "reads": 36639,
+      "mean_reads": 198.05,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 185,
+      "retained_gold": 0,
+      "reads": 36665,
+      "mean_reads": 198.19,
+      "extra_reads": 26,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 185,
+      "retained_gold": 0,
+      "reads": 36713,
+      "mean_reads": 198.45,
+      "extra_reads": 74,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 185,
+      "retained_gold": 0,
+      "reads": 36713,
+      "mean_reads": 198.45,
+      "extra_reads": 74,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-dev/literal": {
+    "documents": 17,
+    "base_status": {
+      "complete": 17
+    },
+    "ambiguous": 1,
+    "gold_among_ambiguous": 1,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 11,
+    "base": {
+      "correct": 10,
+      "wrong": 2,
+      "abstain": 5,
+      "retained_gold": 11,
+      "reads": 3530,
+      "mean_reads": 207.65,
+      "extra_reads": 0,
+      "unique_with_whole_document": 11,
+      "correct_with_whole_document": 9
+    },
+    "first": {
+      "correct": 10,
+      "wrong": 2,
+      "abstain": 5,
+      "retained_gold": 10,
+      "reads": 3537,
+      "mean_reads": 208.06,
+      "extra_reads": 7,
+      "unique_with_whole_document": 11,
+      "correct_with_whole_document": 9
+    },
+    "rare": {
+      "correct": 10,
+      "wrong": 2,
+      "abstain": 5,
+      "retained_gold": 11,
+      "reads": 3541,
+      "mean_reads": 208.29,
+      "extra_reads": 11,
+      "unique_with_whole_document": 11,
+      "correct_with_whole_document": 9
+    },
+    "bound": {
+      "correct": 10,
+      "wrong": 2,
+      "abstain": 5,
+      "retained_gold": 11,
+      "reads": 3541,
+      "mean_reads": 208.29,
+      "extra_reads": 11,
+      "unique_with_whole_document": 11,
+      "correct_with_whole_document": 9
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 1,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-dev/soft": {
+    "documents": 17,
+    "base_status": {
+      "complete": 16,
+      "read_limit": 1
+    },
+    "ambiguous": 3,
+    "gold_among_ambiguous": 2,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 10,
+    "base": {
+      "correct": 8,
+      "wrong": 2,
+      "abstain": 7,
+      "retained_gold": 10,
+      "reads": 17106,
+      "mean_reads": 1006.24,
+      "extra_reads": 0,
+      "unique_with_whole_document": 8,
+      "correct_with_whole_document": 7
+    },
+    "first": {
+      "correct": 8,
+      "wrong": 2,
+      "abstain": 7,
+      "retained_gold": 10,
+      "reads": 17139,
+      "mean_reads": 1008.18,
+      "extra_reads": 33,
+      "unique_with_whole_document": 8,
+      "correct_with_whole_document": 7
+    },
+    "rare": {
+      "correct": 8,
+      "wrong": 2,
+      "abstain": 7,
+      "retained_gold": 10,
+      "reads": 17419,
+      "mean_reads": 1024.65,
+      "extra_reads": 313,
+      "unique_with_whole_document": 8,
+      "correct_with_whole_document": 7
+    },
+    "bound": {
+      "correct": 8,
+      "wrong": 2,
+      "abstain": 7,
+      "retained_gold": 10,
+      "reads": 17419,
+      "mean_reads": 1024.65,
+      "extra_reads": 313,
+      "unique_with_whole_document": 8,
+      "correct_with_whole_document": 7
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 1,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-dev-new/literal": {
+    "documents": 3,
+    "base_status": {
+      "complete": 3
+    },
+    "ambiguous": 0,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 2,
+    "base": {
+      "correct": 2,
+      "wrong": 1,
+      "abstain": 0,
+      "retained_gold": 2,
+      "reads": 993,
+      "mean_reads": 331.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 2
+    },
+    "first": {
+      "correct": 2,
+      "wrong": 1,
+      "abstain": 0,
+      "retained_gold": 2,
+      "reads": 993,
+      "mean_reads": 331.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 2
+    },
+    "rare": {
+      "correct": 2,
+      "wrong": 1,
+      "abstain": 0,
+      "retained_gold": 2,
+      "reads": 993,
+      "mean_reads": 331.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 2
+    },
+    "bound": {
+      "correct": 2,
+      "wrong": 1,
+      "abstain": 0,
+      "retained_gold": 2,
+      "reads": 993,
+      "mean_reads": 331.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 2
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-dev-new/soft": {
+    "documents": 3,
+    "base_status": {
+      "complete": 3
+    },
+    "ambiguous": 1,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 2,
+    "base": {
+      "correct": 2,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 2,
+      "reads": 3702,
+      "mean_reads": 1234.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 2,
+      "correct_with_whole_document": 2
+    },
+    "first": {
+      "correct": 2,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 2,
+      "reads": 3713,
+      "mean_reads": 1237.67,
+      "extra_reads": 11,
+      "unique_with_whole_document": 2,
+      "correct_with_whole_document": 2
+    },
+    "rare": {
+      "correct": 2,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 2,
+      "reads": 3723,
+      "mean_reads": 1241.0,
+      "extra_reads": 21,
+      "unique_with_whole_document": 2,
+      "correct_with_whole_document": 2
+    },
+    "bound": {
+      "correct": 2,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 2,
+      "reads": 3723,
+      "mean_reads": 1241.0,
+      "extra_reads": 21,
+      "unique_with_whole_document": 2,
+      "correct_with_whole_document": 2
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 1,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-test/literal": {
+    "documents": 72,
+    "base_status": {
+      "complete": 54,
+      "read_limit": 16,
+      "pair_limit": 2
+    },
+    "ambiguous": 13,
+    "gold_among_ambiguous": 12,
+    "any_clue_can_isolate_gold": 2,
+    "base_gold_present": 29,
+    "base": {
+      "correct": 17,
+      "wrong": 2,
+      "abstain": 53,
+      "retained_gold": 29,
+      "reads": 193749,
+      "mean_reads": 2690.96,
+      "extra_reads": 0,
+      "unique_with_whole_document": 14,
+      "correct_with_whole_document": 13
+    },
+    "first": {
+      "correct": 19,
+      "wrong": 2,
+      "abstain": 51,
+      "retained_gold": 25,
+      "reads": 194081,
+      "mean_reads": 2695.57,
+      "extra_reads": 332,
+      "unique_with_whole_document": 16,
+      "correct_with_whole_document": 15
+    },
+    "rare": {
+      "correct": 19,
+      "wrong": 2,
+      "abstain": 51,
+      "retained_gold": 26,
+      "reads": 194254,
+      "mean_reads": 2697.97,
+      "extra_reads": 505,
+      "unique_with_whole_document": 16,
+      "correct_with_whole_document": 15
+    },
+    "bound": {
+      "correct": 19,
+      "wrong": 2,
+      "abstain": 51,
+      "retained_gold": 26,
+      "reads": 194252,
+      "mean_reads": 2697.94,
+      "extra_reads": 503,
+      "unique_with_whole_document": 16,
+      "correct_with_whole_document": 15
+    },
+    "bound_vs_rare": {
+      "different_edges": 2,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 2,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-test/soft": {
+    "documents": 72,
+    "base_status": {
+      "complete": 50,
+      "read_limit": 19,
+      "pair_limit": 3
+    },
+    "ambiguous": 25,
+    "gold_among_ambiguous": 22,
+    "any_clue_can_isolate_gold": 5,
+    "base_gold_present": 36,
+    "base": {
+      "correct": 14,
+      "wrong": 1,
+      "abstain": 57,
+      "retained_gold": 36,
+      "reads": 213672,
+      "mean_reads": 2967.67,
+      "extra_reads": 0,
+      "unique_with_whole_document": 12,
+      "correct_with_whole_document": 11
+    },
+    "first": {
+      "correct": 17,
+      "wrong": 1,
+      "abstain": 54,
+      "retained_gold": 30,
+      "reads": 214777,
+      "mean_reads": 2983.01,
+      "extra_reads": 1105,
+      "unique_with_whole_document": 15,
+      "correct_with_whole_document": 14
+    },
+    "rare": {
+      "correct": 19,
+      "wrong": 2,
+      "abstain": 51,
+      "retained_gold": 33,
+      "reads": 214758,
+      "mean_reads": 2982.75,
+      "extra_reads": 1086,
+      "unique_with_whole_document": 15,
+      "correct_with_whole_document": 14
+    },
+    "bound": {
+      "correct": 18,
+      "wrong": 2,
+      "abstain": 52,
+      "retained_gold": 32,
+      "reads": 215005,
+      "mean_reads": 2986.18,
+      "extra_reads": 1333,
+      "unique_with_whole_document": 15,
+      "correct_with_whole_document": 14
+    },
+    "bound_vs_rare": {
+      "different_edges": 11,
+      "gains": 0,
+      "losses": 1
+    },
+    "bound_vs_first": {
+      "different_edges": 4,
+      "gains": 1,
+      "losses": 0
+    }
+  },
+  "web-test-new/literal": {
+    "documents": 7,
+    "base_status": {
+      "read_limit": 1,
+      "complete": 6
+    },
+    "ambiguous": 2,
+    "gold_among_ambiguous": 2,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 3,
+    "base": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 3,
+      "reads": 13792,
+      "mean_reads": 1970.29,
+      "extra_reads": 0,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 2,
+      "reads": 13838,
+      "mean_reads": 1976.86,
+      "extra_reads": 46,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 3,
+      "reads": 13905,
+      "mean_reads": 1986.43,
+      "extra_reads": 113,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 3,
+      "reads": 13903,
+      "mean_reads": 1986.14,
+      "extra_reads": 111,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 1,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 1,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-test-new/soft": {
+    "documents": 7,
+    "base_status": {
+      "complete": 6,
+      "pair_limit": 1
+    },
+    "ambiguous": 4,
+    "gold_among_ambiguous": 3,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 4,
+    "base": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 4,
+      "reads": 20290,
+      "mean_reads": 2898.57,
+      "extra_reads": 0,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 3,
+      "reads": 20589,
+      "mean_reads": 2941.29,
+      "extra_reads": 299,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 4,
+      "reads": 20454,
+      "mean_reads": 2922.0,
+      "extra_reads": 164,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "bound": {
+      "correct": 1,
+      "wrong": 1,
+      "abstain": 5,
+      "retained_gold": 3,
+      "reads": 20674,
+      "mean_reads": 2953.43,
+      "extra_reads": 384,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 0
+    },
+    "bound_vs_rare": {
+      "different_edges": 3,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-train/literal": {
+    "documents": 31,
+    "base_status": {
+      "complete": 27,
+      "read_limit": 4
+    },
+    "ambiguous": 7,
+    "gold_among_ambiguous": 7,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 16,
+    "base": {
+      "correct": 9,
+      "wrong": 0,
+      "abstain": 22,
+      "retained_gold": 16,
+      "reads": 41856,
+      "mean_reads": 1350.19,
+      "extra_reads": 0,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 3
+    },
+    "first": {
+      "correct": 9,
+      "wrong": 0,
+      "abstain": 22,
+      "retained_gold": 14,
+      "reads": 42045,
+      "mean_reads": 1356.29,
+      "extra_reads": 189,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 3
+    },
+    "rare": {
+      "correct": 9,
+      "wrong": 0,
+      "abstain": 22,
+      "retained_gold": 15,
+      "reads": 42223,
+      "mean_reads": 1362.03,
+      "extra_reads": 367,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 3
+    },
+    "bound": {
+      "correct": 9,
+      "wrong": 0,
+      "abstain": 22,
+      "retained_gold": 15,
+      "reads": 42245,
+      "mean_reads": 1362.74,
+      "extra_reads": 389,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 3
+    },
+    "bound_vs_rare": {
+      "different_edges": 2,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 3,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-train/soft": {
+    "documents": 31,
+    "base_status": {
+      "complete": 25,
+      "read_limit": 6
+    },
+    "ambiguous": 10,
+    "gold_among_ambiguous": 9,
+    "any_clue_can_isolate_gold": 2,
+    "base_gold_present": 15,
+    "base": {
+      "correct": 6,
+      "wrong": 0,
+      "abstain": 25,
+      "retained_gold": 15,
+      "reads": 73000,
+      "mean_reads": 2354.84,
+      "extra_reads": 0,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 3
+    },
+    "first": {
+      "correct": 7,
+      "wrong": 0,
+      "abstain": 24,
+      "retained_gold": 12,
+      "reads": 73341,
+      "mean_reads": 2365.84,
+      "extra_reads": 341,
+      "unique_with_whole_document": 3,
+      "correct_with_whole_document": 3
+    },
+    "rare": {
+      "correct": 8,
+      "wrong": 0,
+      "abstain": 23,
+      "retained_gold": 13,
+      "reads": 73545,
+      "mean_reads": 2372.42,
+      "extra_reads": 545,
+      "unique_with_whole_document": 4,
+      "correct_with_whole_document": 4
+    },
+    "bound": {
+      "correct": 8,
+      "wrong": 0,
+      "abstain": 23,
+      "retained_gold": 13,
+      "reads": 73545,
+      "mean_reads": 2372.42,
+      "extra_reads": 545,
+      "unique_with_whole_document": 4,
+      "correct_with_whole_document": 4
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 4,
+      "gains": 1,
+      "losses": 0
+    }
+  },
+  "web-train-new/literal": {
+    "documents": 2,
+    "base_status": {
+      "complete": 2
+    },
+    "ambiguous": 0,
+    "gold_among_ambiguous": 0,
+    "any_clue_can_isolate_gold": 0,
+    "base_gold_present": 1,
+    "base": {
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 1,
+      "reads": 168,
+      "mean_reads": 84.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 1
+    },
+    "first": {
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 1,
+      "reads": 168,
+      "mean_reads": 84.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 1
+    },
+    "rare": {
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 1,
+      "reads": 168,
+      "mean_reads": 84.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 1
+    },
+    "bound": {
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 1,
+      "reads": 168,
+      "mean_reads": 84.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 1
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "web-train-new/soft": {
+    "documents": 2,
+    "base_status": {
+      "complete": 2
+    },
+    "ambiguous": 1,
+    "gold_among_ambiguous": 1,
+    "any_clue_can_isolate_gold": 1,
+    "base_gold_present": 1,
+    "base": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 2,
+      "retained_gold": 1,
+      "reads": 566,
+      "mean_reads": 283.0,
+      "extra_reads": 0,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "first": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 2,
+      "retained_gold": 1,
+      "reads": 749,
+      "mean_reads": 374.5,
+      "extra_reads": 183,
+      "unique_with_whole_document": 0,
+      "correct_with_whole_document": 0
+    },
+    "rare": {
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 1,
+      "reads": 713,
+      "mean_reads": 356.5,
+      "extra_reads": 147,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 1
+    },
+    "bound": {
+      "correct": 1,
+      "wrong": 0,
+      "abstain": 1,
+      "retained_gold": 1,
+      "reads": 713,
+      "mean_reads": 356.5,
+      "extra_reads": 147,
+      "unique_with_whole_document": 1,
+      "correct_with_whole_document": 1
+    },
+    "bound_vs_rare": {
+      "different_edges": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "bound_vs_first": {
+      "different_edges": 1,
+      "gains": 1,
+      "losses": 0
+    }
+  }
+}

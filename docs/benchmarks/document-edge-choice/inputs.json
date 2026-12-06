@@ -1,0 +1,94 @@
+{
+  "cohorts": {
+    "web-test": {
+      "source_entries": 310,
+      "fully_ordered": 295,
+      "eligible": 111,
+      "new_to_previous": 7,
+      "selected": 72
+    },
+    "web-dev": {
+      "source_entries": 161,
+      "fully_ordered": 131,
+      "eligible": 56,
+      "new_to_previous": 3,
+      "selected": 17
+    },
+    "web-train": {
+      "source_entries": 1300,
+      "fully_ordered": 1154,
+      "eligible": 454,
+      "new_to_previous": 2,
+      "selected": 31
+    },
+    "opiec-A": {
+      "source_entries": 250,
+      "selected": 51
+    },
+    "opiec-B": {
+      "source_entries": 250,
+      "selected": 53
+    },
+    "opiec-197": {
+      "source_entries": 200,
+      "selected": 34
+    },
+    "opiec-229": {
+      "source_entries": 200,
+      "selected": 47
+    }
+  },
+  "sha256": {
+    "test/5triples/Airport.xml": "2536fece6f4c89d2cede20e3c9bfe5e74c98d574d27fb66e618ec85bd9af0352",
+    "test/5triples/Artist.xml": "797ceebdb666f0e6240e99423921624b0e5b6ebcc008688c42de1b06399e53e2",
+    "test/5triples/Astronaut.xml": "a4578828564350de471eed811f00e047f71f2aac77f24ae7ceaf37b52d311103",
+    "test/5triples/Athlete.xml": "b9e05bb875b72be1d3fff69efef37fad6b70752ffab106d7638479bba2c7a503",
+    "test/5triples/Building.xml": "8ee9a71c48fa01d991e25e48efda777b0f515f6db5850d2065894751e1ac229b",
+    "test/5triples/CelestialBody.xml": "e968d4ee6e12a9f7d650a3f435c7d72de180d557ea7b497e405a43cc16f39fd5",
+    "test/5triples/City.xml": "e829df919a0bcb6c7ec9669643661e218d934e5a0202e395873880a153fbc335",
+    "test/5triples/ComicsCharacter.xml": "9852779c2fc97daf18e776f774d6c265f4bf24bba82b0084c63846c4ab7b3e15",
+    "test/5triples/Food.xml": "fa34e1ce5890f4c141836b75ed71b0a5cf58f3002b19b2ca45d087e18f017291",
+    "test/5triples/MeanOfTransportation.xml": "22b1330c5865fbc713184b970327472eaa0646525d1ec6edd0354cd28af3119e",
+    "test/5triples/Monument.xml": "f7dd4040e6cb73e391b4e1bdbb19837364b3f83c4289fc0b9aa8037ef04c76aa",
+    "test/5triples/Politician.xml": "0907ffcf49ea633eddcc8b6b3a9ee245bd5b5100da055ed01dbde8cb7fbac3f8",
+    "test/5triples/SportsTeam.xml": "52c5706881b0ebda45dfcfc0c05ab678c061d09184f411005019942022fc25c4",
+    "test/5triples/University.xml": "b90b3ef092cfb3f56d51e6869ba6c0654c27a97e8a66669439897141058f0c1b",
+    "test/5triples/WrittenWork.xml": "2f32075389784eb9b8b753885dfbac7662095377b2051be83c049ba512aff74a",
+    "test/6triples/Astronaut.xml": "71abeca3fce69ee89e7c61d1e044f20b7864191bcaa68851fb944a1ee81602ed",
+    "test/6triples/Monument.xml": "68d86234a4380a1670cc2011d277a79079ffc8b392db671653c538a926aa972c",
+    "test/6triples/University.xml": "047904aa7a31829a1a1eee29f8c8ebfa081c953bab37520896cee7fb68be425a",
+    "test/7triples/Astronaut.xml": "33387d3fd4b919434645654a441ce50295a7336248e65009261cf9f3a53958ba",
+    "test/7triples/Monument.xml": "97b18673b536b0268fd74c36ca4a8eb6ea232f8b55454cb41058ef9057eed940",
+    "test/7triples/University.xml": "013e4b300d11f0e58955a2e6c7aabac5b0650922f7de6e0baccde4571da0a7a6",
+    "dev/5triples/Airport.xml": "5649d174a0218a5a1a513b78f6436513fe3ae2fb227a5b0134b9661bf3dba8c7",
+    "dev/5triples/Astronaut.xml": "7b5015de135f4a5dcd9cf3900d5763cbe5157c522cefce32b18f7da757f020d7",
+    "dev/5triples/Building.xml": "81bdcbd0fae65babf2e3254831cb44dbd09d7b0761031c6078920f3486d1ee43",
+    "dev/5triples/ComicsCharacter.xml": "61e039b2e83451e3d613c20b5c83d8525a8074dee6bc5ccb0e2bd3df3076d378",
+    "dev/5triples/Food.xml": "2e831845bfc8facf9d4b36528d699138c53818b07b163069d100cc0f109b6288",
+    "dev/5triples/Monument.xml": "7fb3fdb0eedab0cdcc5bdcfe9f5e77a6e381754c791f2b540a41434065b9ab89",
+    "dev/5triples/SportsTeam.xml": "8516250a07bec016df46ffde94c65c8e5bb1818b33b4e3c9f95b2c5a3a99df49",
+    "dev/5triples/University.xml": "eb9e52985e675592d1c26b246bf5182569f2f3cf5bede7f5548a3ca8447e53e2",
+    "dev/5triples/WrittenWork.xml": "2b6e00d403809c4fd249580554ee573b81856e01a1be1fc704cc6bd8e52999f3",
+    "dev/6triples/Astronaut.xml": "d94137a0cd17cfc02e8d471cd543e13f170c37db6db420b6b02ca67778faa0f8",
+    "dev/6triples/Monument.xml": "c8e6d08672990f20abe616ee37d50ef739dc9d346c5477bfd9f278dc492ee0af",
+    "dev/6triples/University.xml": "7caa4870697cdb9325d31fdb495560b309929621b1e21f6a222b6629bde64e48",
+    "dev/7triples/Astronaut.xml": "47332d99264a18536f65ba14671c41a1c3d0e133a421786c670fd0b3d4c61057",
+    "dev/7triples/Monument.xml": "5ec9af9dd4d4722992f355c1beec3abd76b4a9a9fcd3a198b60bdd89e3717197",
+    "dev/7triples/University.xml": "a1bc817cb67da5f60ea5b298e4dbc4cd4c6109c2e7c936f2a6cd1f4a07b33a37",
+    "train/5triples/Airport.xml": "0f4f8f4824059819aa81815da3559e4d80df5958be128fb432d1af8cb1cdc444",
+    "train/5triples/Astronaut.xml": "0ad46f42ea01f71cb0005bd66a30322ffe036bf59c4936eb35b879c7b913a3c1",
+    "train/5triples/Building.xml": "30f597d9a56b36447411b2169d3f14ad5a2ad7b598f6eda785130778c333032b",
+    "train/5triples/ComicsCharacter.xml": "000b0aada67a8ec4660c193fb9ce6abad4334c6ed96621116264b09becc5a6d6",
+    "train/5triples/Food.xml": "f371d40956c673a3c1a159321f2a22aab1a5003f1232e3730f877bc14e793a39",
+    "train/5triples/Monument.xml": "6ee73ffc311ebe4ad1986939afd72843bcce5f82558c056e9c170a769fff353e",
+    "train/5triples/SportsTeam.xml": "dfb8360f9aba41c488afdbe0f9c9020016488ac00bbf1fb1fb8b218f5c59670e",
+    "train/5triples/University.xml": "8c7098b128ea575b3c345e3ffdece36a8fdf87353884529eb8137e7f95af5433",
+    "train/5triples/WrittenWork.xml": "a136ac253aa0302ca02653660329895646d4a5075b910ac9a12bf17fd84d1b1a",
+    "train/6triples/Astronaut.xml": "c39355f6764a831aeb53749ddc033ac129fcdefd722ab2591f2e47e20b4e69b2",
+    "train/6triples/Monument.xml": "51b195a3751ddf51ef7dacd5ae57870f227078c2168702942e19d6f117f27b1c",
+    "train/6triples/University.xml": "10e0df858ac0471e7890c24b3d736366e1c0be5c95f693cbf710df39451e41a0",
+    "train/7triples/Astronaut.xml": "db2ae58230c879815e35cfafbbc10cb8fd4b4e25356b398b6c539b81e466a7bb",
+    "train/7triples/Monument.xml": "07bc1ea53135916770fe716ce9afee102d84df73f1e4fa060211582a733b730d",
+    "train/7triples/University.xml": "db8c67a6eca4a50405f749420cdf02e0272d2385fdcd21a777d22689c74e08e5"
+  }
+}
