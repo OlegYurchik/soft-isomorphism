@@ -1,0 +1,514 @@
+{
+  "W000": {
+    "source": "web_nlg_en-test-298",
+    "text_hash": "4e4ffa3a1c9ea8437bb1009cd398c0e5ec4ef88c29ae1446aad25d1a7ddaf6de",
+    "phrases": [
+      "found in the country of",
+      "served for dessert as this course",
+      "contains",
+      "uses this currency"
+    ]
+  },
+  "W001": {
+    "source": "web_nlg_en-test-1100",
+    "text_hash": "3de6a9a147c068b0dbc68bc91e71757bc2e25f2ac8f2b718b1d7626b9ffccf4f",
+    "phrases": [
+      "found in the country of",
+      "served as this course",
+      "contains",
+      "its people are called"
+    ]
+  },
+  "W002": {
+    "source": "web_nlg_en-test-752",
+    "text_hash": "d9666d059b93481283341752cdc8c7efcb326443819b7c0c4ced5545980c38ea",
+    "phrases": [
+      "food found in this country",
+      "served at this course",
+      "made with",
+      "the money in use is"
+    ]
+  },
+  "W003": {
+    "source": "web_nlg_en-test-752",
+    "text_hash": "d9666d059b93481283341752cdc8c7efcb326443819b7c0c4ced5545980c38ea",
+    "phrases": [
+      "food found in this country",
+      "served at this course",
+      "made with",
+      "the people there are called"
+    ]
+  },
+  "W004": {
+    "source": "web_nlg_en-test-1100",
+    "text_hash": "3de6a9a147c068b0dbc68bc91e71757bc2e25f2ac8f2b718b1d7626b9ffccf4f",
+    "phrases": [
+      "a dessert found in this country",
+      "served as this course",
+      "contains",
+      "is led by"
+    ]
+  },
+  "W005": {
+    "source": "web_nlg_en-validation-1633",
+    "text_hash": "f3497219f4c5dd3613f1fccccd545611ebd864db0d58b65714ea4c81ba0fe5e5",
+    "phrases": [
+      "can be found in",
+      "was designed by",
+      "is made of",
+      "has as its capital city"
+    ]
+  },
+  "W006": {
+    "source": "web_nlg_en-validation-1633",
+    "text_hash": "f3497219f4c5dd3613f1fccccd545611ebd864db0d58b65714ea4c81ba0fe5e5",
+    "phrases": [
+      "can be found in",
+      "was designed by",
+      "is made of",
+      "the country's leader is"
+    ]
+  },
+  "W007": {
+    "source": "web_nlg_en-test-1410",
+    "text_hash": "8274dd8c15aad27c93789d35c7995f1c55bb15ec0eadb902f91cf0fd4e781b4a",
+    "phrases": [
+      "was distributed by",
+      "was directed by",
+      "stars",
+      "has as one of its key people"
+    ]
+  },
+  "W008": {
+    "source": "web_nlg_en-test-1323",
+    "text_hash": "11b8802cb19bdc4ad153661826af0645829d269d4b95256f2502eee7b530a114",
+    "phrases": [
+      "is located in",
+      "the building was designed by",
+      "is owned by",
+      "is in the country of"
+    ]
+  },
+  "W009": {
+    "source": "web_nlg_en-test-29",
+    "text_hash": "130d3c12d0c503ae53909fa2e10397f8846411cb0d177c04e61f3d92142089fd",
+    "phrases": [
+      "has the nationality of",
+      "was born in",
+      "attended this school",
+      "has as its national language"
+    ]
+  },
+  "W010": {
+    "source": "web_nlg_en-test-1301",
+    "text_hash": "0bfac29a8abcde7ef01b1b3197238e198303de60bf8c2a3cfc831d7f119de250",
+    "phrases": [],
+    "exclude": "В тексте говорится о жителях Турции, этническая принадлежность группы с указанным мировоззрением не установлена."
+  },
+  "W011": {
+    "source": "web_nlg_en-test-0",
+    "text_hash": "cc0fdb9456bddf84e7e2b7d80e97ab6f8dee17aab3c1ab29dcf593bda099500b",
+    "phrases": [
+      "plays in this league",
+      "plays at this ground",
+      "is nicknamed",
+      "is a league from this country"
+    ]
+  },
+  "W012": {
+    "source": "web_nlg_en-test-1117",
+    "text_hash": "06570ca8679a6376d31eaa70f2c6a7795b41ff79a8dedb533976dfc5abab0a2f",
+    "phrases": [
+      "has its headquarters in",
+      "has as one of its leaders",
+      "has as one of its leaders",
+      "has its headquarters in"
+    ]
+  },
+  "W013": {
+    "source": "web_nlg_en-test-1478",
+    "text_hash": "7ca131136491f58a62432aeff191c486c5d5825df0a949f6f7635e2446c628e6",
+    "phrases": [],
+    "exclude": "«Is home to» не сообщает, что птица является официальной птицей штата."
+  },
+  "W014": {
+    "source": "web_nlg_en-test-528",
+    "text_hash": "cd9a589eeea4109c5213b46c9c4b2d23cdd122bad1c3dbe2c09e65052396d0f3",
+    "phrases": [
+      "is based in this city",
+      "is affiliated with",
+      "its director is",
+      "was founded by"
+    ]
+  },
+  "W015": {
+    "source": "web_nlg_en-test-353",
+    "text_hash": "5a3e811802245c2f7b43537d7f78a426c8451b56279c97b74ff88b83470213ca",
+    "phrases": [
+      "is assembled in",
+      "is a city in this state",
+      "is a city in this county",
+      "is manufactured by"
+    ]
+  },
+  "W016": {
+    "source": "web_nlg_en-test-685",
+    "text_hash": "9658f518c1735ab28d6fc1ae9cd47500f0ad55fc314985a014a06c9ca5793718",
+    "phrases": [
+      "is located in this country",
+      "is based in this city",
+      "produces products in",
+      "one of its leaders has this title"
+    ]
+  },
+  "W017": {
+    "source": "web_nlg_en-test-571",
+    "text_hash": "54eba9d59ca98210a000dfa1cd430e218fc276479fed9951e7858012b9a91b5f",
+    "phrases": [],
+    "exclude": "Фраза «at the time of» указывает на период, а не место основания."
+  },
+  "W018": {
+    "source": "web_nlg_en-test-1608",
+    "text_hash": "790510b62e16c7c504421c748ecdec4126e7f80aabcc846364cf1f37178013ea",
+    "phrases": [],
+    "exclude": "Владение альбомом Universal Music Group не устанавливает выпуск этим лейблом."
+  },
+  "W019": {
+    "source": "web_nlg_en-test-1454",
+    "text_hash": "23a11f0019efea039d423772691311b9f1a6d49a6a86a5658e6d53f8d405a74e",
+    "phrases": [
+      "was preceded by",
+      "was written by",
+      "has as its sequel",
+      "belongs to the literary genre"
+    ]
+  },
+  "W020": {
+    "source": "web_nlg_en-test-545",
+    "text_hash": "782d2c7846c7e951c029ac96f4cc3ac760d7b1b5be32fb7e307b9c2e1e357c5f",
+    "phrases": [
+      "was born in",
+      "was married to",
+      "was succeeded by",
+      "has an ethnic group called"
+    ]
+  },
+  "W021": {
+    "source": "web_nlg_en-test-588",
+    "text_hash": "8a32367afa736fb0864931fddc9d1f30de94865081f92a7e1af5d24d8a5cc882",
+    "phrases": [
+      "was born in",
+      "is within this province",
+      "is within this municipality",
+      "took part in this mission"
+    ]
+  },
+  "W022": {
+    "source": "web_nlg_en-test-1021",
+    "text_hash": "534ba0c4f13eb172185d418e2d099c9b08799cacb6425938a9b04ad819405e0a",
+    "phrases": [
+      "graduated from",
+      "was born in",
+      "had as doctoral advisor",
+      "has as chancellor"
+    ]
+  },
+  "W023": {
+    "source": "web_nlg_en-test-1515",
+    "text_hash": "d662b55a9a6c96bb42ced09fa88722f169eb97c821141b6587c4dd80dd57e28f",
+    "phrases": [
+      "stars",
+      "was married to",
+      "was married to",
+      "stars"
+    ]
+  },
+  "W024": {
+    "source": "web_nlg_en-test-1187",
+    "text_hash": "5f20484eaa6d35c8e4eaafbd960037d98ceae6c6a994f228d5805e92aa432144",
+    "phrases": [
+      "is located in this country",
+      "is led by",
+      "is also known as",
+      "is located in this city"
+    ]
+  },
+  "W025": {
+    "source": "web_nlg_en-test-455",
+    "text_hash": "127a942f4433ca017e5faa4d9669d4e8955d08aa6649825ce142e319e0e2540a",
+    "phrases": [
+      "is an album in this genre",
+      "has as a subgenre",
+      "has as a subgenre",
+      "is an album in this genre"
+    ]
+  },
+  "W026": {
+    "source": "web_nlg_en-validation-1539",
+    "text_hash": "c1cfd86a2a81223d958e3bd256c25a8adab8745abc6b6787fe257614f4d8f37e",
+    "phrases": [],
+    "exclude": "То, что людям нравится блюдо, само по себе не устанавливает название жителей страны."
+  },
+  "W027": {
+    "source": "web_nlg_en-validation-1435",
+    "text_hash": "5437c45508196a318e9c27a14f52eb5b356a10e50216cfbd96ae788a8e780b55",
+    "phrases": [
+      "is a city in this country",
+      "is a country where this language is spoken",
+      "has as a political leader",
+      "died in"
+    ]
+  },
+  "W028": {
+    "source": "web_nlg_en-validation-1594",
+    "text_hash": "b4af9fd7f8923a764da242f0f10c2657807bf47312e8c7f84da8575f85d5c475",
+    "phrases": [
+      "was born in this country",
+      "has as its language",
+      "is led by",
+      "was born in this city"
+    ]
+  },
+  "W029": {
+    "source": "web_nlg_en-validation-1595",
+    "text_hash": "2f3ef67c9c676ef1703013314f3b417a4549d39a5c8e29d9b84a7bc6320adf20",
+    "phrases": [
+      "is a national of",
+      "uses this currency",
+      "is led by",
+      "belongs to this political party"
+    ]
+  },
+  "W030": {
+    "source": "web_nlg_en-validation-1302",
+    "text_hash": "a4decf0eb7f1c74bde94a891883d684281fec9b3d2c4156752f0b422e51587cb",
+    "phrases": [
+      "is located in",
+      "is led by",
+      "the official leader holds this post",
+      "is dedicated to"
+    ]
+  },
+  "W031": {
+    "source": "web_nlg_en-validation-1653",
+    "text_hash": "a5205b4114050814f71c47c5a70169096692fa4c3d566f6d8dfa394e25130e86",
+    "phrases": [],
+    "exclude": "Отбор члена экипажа организацией не устанавливает, что она управляла миссией."
+  },
+  "W032": {
+    "source": "web_nlg_en-validation-1489",
+    "text_hash": "9a5720fa0cfd8b63756284a754f042c9a6a45c6b28718b7a537d0eb5d6b30f5d",
+    "phrases": [
+      "is part of",
+      "is a state where this language is spoken",
+      "has as its biggest city",
+      "is in this country"
+    ]
+  },
+  "W033": {
+    "source": "web_nlg_en-validation-1192",
+    "text_hash": "0e9b2f68e76ff64e4b30ac53cee3dcf63fc4f2276a22a61dd761b6ca698e19ed",
+    "phrases": [],
+    "exclude": "Ассамблея названа руководящим органом, а не наименованием должности."
+  },
+  "W034": {
+    "source": "web_nlg_en-validation-1463",
+    "text_hash": "e2302a1732b56da20f131373f3557859755fb2eae0a4b5364fbd3166f28d1356",
+    "phrases": [
+      "is located in this country",
+      "has as its capital city",
+      "has as its leader",
+      "is located at"
+    ]
+  },
+  "W035": {
+    "source": "web_nlg_en-validation-1104",
+    "text_hash": "ee45c3d2fa22fb45c0d7912726596cf395f3325ca85cc329521a3a39403739de",
+    "phrases": [],
+    "exclude": "Текст меняет направление производности музыкальных жанров и не устанавливает все четыре условия."
+  },
+  "W036": {
+    "source": "web_nlg_en-validation-1456",
+    "text_hash": "2a9372e12b50f59aad009f9e5bb7e6a8f9ab4170ac15ee50333494434a4e620c",
+    "phrases": [],
+    "exclude": "Стадион назван местом матчей, а не городом."
+  },
+  "W037": {
+    "source": "web_nlg_en-validation-1550",
+    "text_hash": "f6ff9a64924aabfa578b290d13ac918025953718d3680a3bf9f9580559bcabf6",
+    "phrases": [
+      "is a dish that comes from",
+      "is a country where this language is spoken",
+      "has as one of its leaders",
+      "is available across this area"
+    ]
+  },
+  "W038": {
+    "source": "web_nlg_en-validation-1106",
+    "text_hash": "a81e08ceb0fba1a460f7e731c4259d7ddfb2ead6226e18b6c57c05d71b930237",
+    "phrases": [
+      "was once signed to",
+      "performs this kind of music",
+      "was once signed to",
+      "has its home in"
+    ]
+  },
+  "W039": {
+    "source": "web_nlg_en-validation-1437",
+    "text_hash": "3ae606d6031288a5fa1cee16306cecc335db641b20e2d37d963bb005b7b4e0ab",
+    "phrases": [
+      "was a crew member of",
+      "was born in",
+      "has the nationality of",
+      "was operated by"
+    ]
+  },
+  "W040": {
+    "source": "web_nlg_en-validation-1585",
+    "text_hash": "51d5d142f7a38c56866b576bc5fbedb983f39fb130dc9bc7b1e0dc7fff5015c7",
+    "phrases": [
+      "was succeeded by",
+      "died in",
+      "was married to",
+      "was born in"
+    ]
+  },
+  "W041": {
+    "source": "web_nlg_en-validation-1417",
+    "text_hash": "afc28b96eec0ac046700ddf022e31d5e3b8c0dd53d928acf0383e24d49ea3cd3",
+    "phrases": [
+      "performs in this genre",
+      "has as a musical fusion",
+      "has its stylistic origins in",
+      "performs as a"
+    ]
+  },
+  "W042": {
+    "source": "web_nlg_en-validation-1536",
+    "text_hash": "5cd8bc62902f4dd007cba7f09f08d7f5ad9bf559a128ef5d482c35650c470f5e",
+    "phrases": [],
+    "exclude": "«Colombian cuisine» обозначает кухню; это не страна, как задано свойством country."
+  },
+  "W043": {
+    "source": "web_nlg_en-validation-1636",
+    "text_hash": "61ed580523872d3bd6a37bd911a71f87eb37e0094f07a8080bb6c766b04b51bb",
+    "phrases": [],
+    "exclude": "Текст указывает расположение в охраняемой территории; её статус именно как района не следует."
+  },
+  "W044": {
+    "source": "web_nlg_en-validation-1415",
+    "text_hash": "7bffa2c3266914de21546485e6f1758c4cd0e8a7b1568b5c0607af7b09f0a3c4",
+    "phrases": [
+      "makes music in this genre",
+      "gave rise to",
+      "originated from",
+      "died in"
+    ]
+  },
+  "W045": {
+    "source": "web_nlg_en-validation-1474",
+    "text_hash": "00b80eb3a8e26a973ce7d09b0a0f604699640bdca4cd3a3846f0d4a4204ac1c0",
+    "phrases": [],
+    "exclude": "Стадион находится в городе; в разметке этого ребра город входит в стадион."
+  },
+  "W046": {
+    "source": "web_nlg_en-validation-1448",
+    "text_hash": "af12c9d270c45ce37cca6366543f1cc60e88323957477fbe81e3363e4da1f8ff",
+    "phrases": [
+      "made his debut with",
+      "plays in this city",
+      "is owned by",
+      "used to play for"
+    ]
+  },
+  "W047": {
+    "source": "web_nlg_en-validation-1528",
+    "text_hash": "f637e62a5fd5d3c6726642779ed587f15421b2729b283545c3825dd9f2466dc3",
+    "phrases": [
+      "is a food found in this country",
+      "has as its capital",
+      "includes people of this ethnic group",
+      "is a food found in this region"
+    ]
+  },
+  "W048": {
+    "source": "web_nlg_en-validation-1511",
+    "text_hash": "dfb74c453cc2c318ffe3fdbb09a10e8aae862b2d1b87aafb74031f58cd273cc1",
+    "phrases": [
+      "is part of this county",
+      "is located in this country",
+      "is a city in this state",
+      "has as its county seat"
+    ]
+  },
+  "W049": {
+    "source": "web_nlg_en-validation-1431",
+    "text_hash": "75c69d3f2231813e61f619db345060e7b855b49b72280e8386fca41ffe4d88dc",
+    "phrases": [],
+    "exclude": "Предложение сообщает место рождения, но не сообщает о смерти в Парагвае."
+  },
+  "W050": {
+    "source": "web_nlg_en-validation-1582",
+    "text_hash": "886f49fcd9e2cf54c0bf1335eb2fd7691da3c72e8e2acd43546517e674193739",
+    "phrases": [],
+    "exclude": "Работа в Палате представителей не устанавливает занятие выборной должности."
+  },
+  "W051": {
+    "source": "web_nlg_en-validation-1564",
+    "text_hash": "19c3656f56ef35a0fa19eb6e6b4ba89bc336527041ebaf7c3e0532ced6227191",
+    "phrases": [],
+    "exclude": "Производитель двигателя назван поставщиком; это не тип силовой установки."
+  },
+  "W052": {
+    "source": "web_nlg_en-validation-1577",
+    "text_hash": "cfe0b4da4d3cd0413e77704516fffdd1b67061142636ec9fa957192abf72ee9b",
+    "phrases": [
+      "was succeeded by",
+      "was born in",
+      "was a member of this party",
+      "attended this university"
+    ]
+  },
+  "W053": {
+    "source": "web_nlg_en-validation-1464",
+    "text_hash": "16ec2349db9101b8d1878464a85808dd06b612dcbf9bf97a92fef7f439ce5285",
+    "phrases": [
+      "is located in this country",
+      "has as its main ethnic group",
+      "has as its leader",
+      "is located in"
+    ]
+  },
+  "W054": {
+    "source": "web_nlg_en-validation-1446",
+    "text_hash": "4ce0eb32393c829db119ff10431922fd22edb2090f38af40551d373f7e7c8056",
+    "phrases": [
+      "studied at",
+      "died in",
+      "is no longer alive",
+      "is affiliated with"
+    ]
+  },
+  "W055": {
+    "source": "web_nlg_en-validation-1544",
+    "text_hash": "03f74df8e9e72b64bd292b25becd9643b399b239395c72e0b5ccb513d9fdee81",
+    "phrases": [],
+    "exclude": "Популярность в странах региона не устанавливает распространение по всей территории Индонезии."
+  },
+  "W056": {
+    "source": "web_nlg_en-validation-1400",
+    "text_hash": "9eb6da4e8257bf2138800c3fd44f369af4240d0b31a79b31359b8ee1c3212b33",
+    "phrases": [
+      "is situated in",
+      "is in this country",
+      "is part of",
+      "serves this city"
+    ]
+  },
+  "W057": {
+    "source": "web_nlg_en-validation-1610",
+    "text_hash": "e1e2e03d8ff4cc5af023267680895417508f406305b33bc66a3c5d577e0cbb56",
+    "phrases": [],
+    "exclude": "Не установлено, что The Violet Keystone является продолжением именно Into Battle; значение страны в разметке — люди."
+  }
+}
