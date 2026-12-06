@@ -71,11 +71,12 @@ def score(name):
     answer = load(name + "-answers")
     inputs = load(name + "-inputs")
     empty = load(calibration_file(name))
-    gold = (
-        load("g3-extension-references")
-        if name == "g3-extension"
-        else load("evaluation-references")["g3-release" if article_level else "common"]
-    )
+    if name.startswith("confirmation/"):
+        gold = load("confirmation/references")
+    elif name == "g3-extension":
+        gold = load("g3-extension-references")
+    else:
+        gold = load("evaluation-references")["g3-release" if article_level else "common"]
     assert raw.keys() == inputs.keys() == questions.keys() == gold.keys()
     rows = []
 
@@ -152,10 +153,10 @@ def score(name):
             k: sum(r[k] for r in raw.values()) for k in ("base_count", "expanded_count")
         }
         out["with_links"] = sum(bool(r["edges"]) for r in raw.values())
-    if name == "mgrag":
+    if name in {"mgrag", "confirmation/mgrag"}:
         out["stopped"] = sum(r["stopped"] for r in raw.values())
         out["stopped_before_fifth"] = sum(len(r["visited"]) < 5 for r in raw.values())
-    if name == "simgrag-transfer":
+    if name in {"simgrag-transfer", "confirmation/simgrag"}:
         out["statuses"] = dict(Counter(r["status"] for r in raw.values()))
     archive(name + "-decisions", rows)
     return out

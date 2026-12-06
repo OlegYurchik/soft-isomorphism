@@ -20,6 +20,8 @@ SERVER = "https://api.duckduck.cloud"
 
 
 def items(name):
+    if name.startswith("confirmation/"):
+        return load("confirmation/questions"), load("confirmation/sources")
     if name in {"g3-release", "g3-extension"}:
         question_file = "release-questions" if name == "g3-release" else "g3-extension-questions"
         return {k: v["question"] for k, v in load(question_file).items()}, load("release-sources")
@@ -65,6 +67,8 @@ def empty_prompt(k, question, auth):
 
 
 def calibration_file(name):
+    if name.startswith("confirmation/"):
+        return "confirmation/empty"
     return {"g3-release": "empty-release", "g3-extension": "empty-g3-extension"}.get(
         name, "empty-common"
     )

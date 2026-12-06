@@ -20,7 +20,7 @@ IDS = json.loads((OUT / "split.json").read_text())["comparison"]
 
 
 def archive(name, value):
-    if name in {"sources", "release-sources"}:
+    if name in {"sources", "release-sources", "confirmation/sources"}:
         # Preserve numeric sentence IDs while keeping each corpus file small enough for Git.
         parts = []
         for start in range(0, len(value), 4000):
@@ -38,7 +38,7 @@ def archive(name, value):
 def load(name):
     with gzip.open(OUT / (name + ".json.gz"), "rt") as file:
         value = json.load(file)
-    if name in {"sources", "release-sources"} and isinstance(value, dict):
+    if name in {"sources", "release-sources", "confirmation/sources"} and isinstance(value, dict):
         sentences = [sentence for part in value["parts"] for sentence in load(part)]
         if len(sentences) != value["count"]:
             raise ValueError(f"Incomplete sentence index: {name}")
@@ -47,9 +47,9 @@ def load(name):
 
 
 class Corpus:
-    def __init__(self):
-        self.docs, queries = restore()
-        self.queries = {qid: queries[qid] for qid in IDS}
+    def __init__(self, inputs=None, ids=IDS):
+        self.docs, queries = restore() if inputs is None else inputs
+        self.queries = {qid: queries[qid] for qid in ids}
         self.doc_ids = sorted(self.docs)
         keys = {
             (d["title"], j, s.strip())
@@ -94,8 +94,8 @@ def transfer(index, ranker, question, candidates, *, witness=False):
 
 
 def write_arm(name, producer, ids=IDS):
-    WORK.mkdir(parents=True, exist_ok=True)
     file = WORK / (name + ".jsonl")
+    file.parent.mkdir(parents=True, exist_ok=True)
     rows = {r["qid"]: r for r in read_jsonl(file)}
     for qid in ids:
         if qid in rows:

@@ -1,0 +1,32 @@
+{
+  "positive": {
+    "stopped": true,
+    "visited": [
+      "a"
+    ],
+    "initial": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  },
+  "empty": {
+    "stopped": false,
+    "visited": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "initial": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ]
+  }
+}
