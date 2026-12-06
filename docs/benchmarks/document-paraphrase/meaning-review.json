@@ -1,0 +1,272 @@
+[
+  {
+    "id": "W019",
+    "facts": [
+      [
+        "The_Fellowship_of_the_Ring",
+        "precededBy",
+        "The_Hobbit"
+      ],
+      [
+        "The_Fellowship_of_the_Ring",
+        "author",
+        "J._R._R._Tolkien"
+      ],
+      [
+        "The_Fellowship_of_the_Ring",
+        "subsequentWork",
+        "The_Two_Towers"
+      ],
+      [
+        "The_Hobbit",
+        "genre",
+        "Juvenile_fantasy"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "subsequentWork или обратное precededBy подтверждает последовательность книг. genre с тем же значением подтверждает жанр книги."
+  },
+  {
+    "id": "W019",
+    "facts": [
+      [
+        "The_Fellowship_of_the_Ring",
+        "precededBy",
+        "The_Hobbit"
+      ],
+      [
+        "The_Fellowship_of_the_Ring",
+        "author",
+        "J._R._R._Tolkien"
+      ],
+      [
+        "The_Two_Towers",
+        "precededBy",
+        "The_Fellowship_of_the_Ring"
+      ],
+      [
+        "The_Hobbit",
+        "genre",
+        "Juvenile_fantasy"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "subsequentWork или обратное precededBy подтверждает последовательность книг. genre с тем же значением подтверждает жанр книги."
+  },
+  {
+    "id": "W021",
+    "facts": [
+      [
+        "Nie_Haisheng",
+        "birthPlace",
+        "Zaoyang"
+      ],
+      [
+        "Zaoyang",
+        "subdivisionName",
+        "Hubei"
+      ],
+      [
+        "Zaoyang",
+        "subdivisionName",
+        "Xiangyang"
+      ],
+      [
+        "Nie_Haisheng",
+        "mission",
+        "Shenzhou_10"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "Обе записи subdivisionName указывают административные территории Цзаояна, названные в тексте. Связи места рождения и участия в миссии сохранены."
+  },
+  {
+    "id": "W034",
+    "facts": [
+      [
+        "Adisham_Hall",
+        "location",
+        "Sri_Lanka"
+      ],
+      [
+        "Sri_Lanka",
+        "capital",
+        "Sri_Jayawardenepura_Kotte"
+      ],
+      [
+        "Sri_Lanka",
+        "leader",
+        "Ranil_Wickremesinghe"
+      ],
+      [
+        "Adisham_Hall",
+        "location",
+        "Haputale"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "location связывает здание с той же страной и тем же населённым пунктом. Остальные факты про столицу и руководителя совпадают."
+  },
+  {
+    "id": "W037",
+    "facts": [
+      [
+        "Beef_kway_teow",
+        "region",
+        "Singapore"
+      ],
+      [
+        "Singapore",
+        "language",
+        "English_language"
+      ],
+      [
+        "Singapore",
+        "leader",
+        "Halimah_Yacob"
+      ],
+      [
+        "Beef_kway_teow",
+        "region",
+        "\"Nationwide in Singapore and Indonesia\""
+      ]
+    ],
+    "judgment": "uncertain",
+    "reason": "region связывает блюдо с Сингапуром. Для выражения comes from остаётся различие между происхождением блюда и регионом его распространения."
+  },
+  {
+    "id": "W038",
+    "facts": [
+      [
+        "Alison_O'Donnell",
+        "label",
+        "Deram_Records"
+      ],
+      [
+        "Alison_O'Donnell",
+        "genre",
+        "Jazz"
+      ],
+      [
+        "Alison_O'Donnell",
+        "label",
+        "Fruits_de_Mer_Records"
+      ],
+      [
+        "Deram_Records",
+        "location",
+        "London"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "Оба значения label называют упомянутые в тексте музыкальные лейблы артистки. В проверяемом запросе нет дат контракта."
+  },
+  {
+    "id": "W039",
+    "facts": [
+      [
+        "Apollo_12",
+        "crewMembers",
+        "Alan_Bean"
+      ],
+      [
+        "Alan_Bean",
+        "birthPlace",
+        "Wheeler,_Texas"
+      ],
+      [
+        "Alan_Bean",
+        "nationality",
+        "United_States"
+      ],
+      [
+        "Apollo_12",
+        "operator",
+        "NASA"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "Обратное ребро crewMembers прямо называет Алана Бина членом экипажа Apollo 12."
+  },
+  {
+    "id": "W056",
+    "facts": [
+      [
+        "Appleton_International_Airport",
+        "location",
+        "Greenville,_Wisconsin"
+      ],
+      [
+        "Greenville,_Wisconsin",
+        "country",
+        "United_States"
+      ],
+      [
+        "Greenville,_Wisconsin",
+        "subdivisionName",
+        "Menasha_(town),_Wisconsin"
+      ],
+      [
+        "Appleton_International_Airport",
+        "city",
+        "Appleton,_Wisconsin"
+      ]
+    ],
+    "judgment": "uncertain",
+    "reason": "Свойство city у аэропорта указывает Эпплтон. Из одной этой метки неясно, означает ли это обслуживаемый город или местоположение."
+  },
+  {
+    "id": "W015",
+    "facts": [
+      [
+        "Pontiac_Rageous",
+        "assembly",
+        "Detroit"
+      ],
+      [
+        "Detroit",
+        "subdivisionName",
+        "Michigan"
+      ],
+      [
+        "Detroit",
+        "subdivisionName",
+        "Wayne_County,_Michigan"
+      ],
+      [
+        "Pontiac_Rageous",
+        "manufacturer",
+        "Pontiac"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "Сборка и производитель совпадают. Административные свойства либо сведения о крупнейшем городе штата и центре округа помещают Детройт в названные штат и округ."
+  },
+  {
+    "id": "W015",
+    "facts": [
+      [
+        "Pontiac_Rageous",
+        "assembly",
+        "Detroit"
+      ],
+      [
+        "Michigan",
+        "largestCity",
+        "Detroit"
+      ],
+      [
+        "Wayne_County,_Michigan",
+        "countySeat",
+        "Detroit"
+      ],
+      [
+        "Pontiac_Rageous",
+        "manufacturer",
+        "Pontiac"
+      ]
+    ],
+    "judgment": "supported",
+    "reason": "Сборка и производитель совпадают. Административные свойства либо сведения о крупнейшем городе штата и центре округа помещают Детройт в названные штат и округ."
+  }
+]

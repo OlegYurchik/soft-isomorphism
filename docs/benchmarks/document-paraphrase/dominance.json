@@ -1,0 +1,4569 @@
+[
+  {
+    "id": "W000",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "distances": [
+        0.7966564103055549,
+        0.872244310268083,
+        0.9374428413768456,
+        0.520413273855511
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Raisin"
+        ],
+        [
+          "Mexico",
+          "currency",
+          "Mexican_peso"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Bionico",
+          "Mexico"
+        ],
+        "facts": [
+          [
+            "Bionico",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Bionico",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Bionico",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ],
+        "distances": [
+          0.7966564103055549,
+          0.872244310268083,
+          0.9374428413768456,
+          0.520413273855511
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W001",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "distances": [
+        0.7966564103055549,
+        0.6810559713900175,
+        0.9374428413768456,
+        1.2061646940278359
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Raisin"
+        ],
+        [
+          "Mexico",
+          "demonym",
+          "Mexicans"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Bionico",
+          "Mexico"
+        ],
+        "facts": [
+          [
+            "Bionico",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Bionico",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Bionico",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ],
+        "distances": [
+          0.7966564103055549,
+          0.6810559713900175,
+          0.9374428413768456,
+          1.2061646940278359
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W002",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "distances": [
+        0.8924317354654194,
+        0.7139043419975888,
+        1.0549229676928114,
+        0.842513166885043
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Condensed_milk"
+        ],
+        [
+          "Mexico",
+          "currency",
+          "Mexican_peso"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Bionico",
+          "Mexico"
+        ],
+        "facts": [
+          [
+            "Bionico",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Bionico",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Bionico",
+            "ingredient",
+            "Condensed_milk"
+          ],
+          [
+            "Mexico",
+            "currency",
+            "Mexican_peso"
+          ]
+        ],
+        "distances": [
+          0.8924317354654194,
+          0.7139043419975888,
+          1.0549229676928114,
+          0.842513166885043
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W003",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "distances": [
+        0.8924317354654194,
+        0.7139043419975888,
+        1.0549229676928114,
+        1.1887016741439418
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Condensed_milk"
+        ],
+        [
+          "Mexico",
+          "demonym",
+          "Mexicans"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Bionico",
+          "Mexico"
+        ],
+        "facts": [
+          [
+            "Bionico",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Bionico",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Bionico",
+            "ingredient",
+            "Condensed_milk"
+          ],
+          [
+            "Mexico",
+            "demonym",
+            "Mexicans"
+          ]
+        ],
+        "distances": [
+          0.8924317354654194,
+          0.7139043419975888,
+          1.0549229676928114,
+          1.1887016741439418
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W004",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Bionico",
+        "Mexico"
+      ],
+      "distances": [
+        0.9367786493310786,
+        0.6810559713900175,
+        0.9374428413768456,
+        0.8049624075315955
+      ],
+      "facts": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "ingredient",
+          "Raisin"
+        ],
+        [
+          "Mexico",
+          "leader",
+          "Silvano_Aureoles_Conejo"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Bionico",
+          "Mexico"
+        ],
+        "facts": [
+          [
+            "Bionico",
+            "country",
+            "Mexico"
+          ],
+          [
+            "Bionico",
+            "course",
+            "Dessert"
+          ],
+          [
+            "Bionico",
+            "ingredient",
+            "Raisin"
+          ],
+          [
+            "Mexico",
+            "leader",
+            "Silvano_Aureoles_Conejo"
+          ]
+        ],
+        "distances": [
+          0.9367786493310786,
+          0.6810559713900175,
+          0.9374428413768456,
+          0.8049624075315955
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W005",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Atatürk_Monument_(İzmir)",
+        "Turkey"
+      ],
+      "distances": [
+        0.953141759506213,
+        0.7246085935521603,
+        0.9934183130994367,
+        0.7171723839989006
+      ],
+      "facts": [
+        [
+          "Atatürk_Monument_(İzmir)",
+          "location",
+          "Turkey"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "designer",
+          "Pietro_Canonica"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "material",
+          "\"Bronze\""
+        ],
+        [
+          "Turkey",
+          "capital",
+          "Ankara"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Atatürk_Monument_(İzmir)",
+          "Turkey"
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(İzmir)",
+            "location",
+            "Turkey"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "material",
+            "\"Bronze\""
+          ],
+          [
+            "Turkey",
+            "capital",
+            "Ankara"
+          ]
+        ],
+        "distances": [
+          0.953141759506213,
+          0.7246085935521603,
+          0.9934183130994367,
+          0.7171723839989006
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W006",
+    "group": "seven",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Atatürk_Monument_(İzmir)",
+        "Turkey"
+      ],
+      "distances": [
+        0.953141759506213,
+        0.7246085935521603,
+        0.9934183130994367,
+        0.6967777500806344
+      ],
+      "facts": [
+        [
+          "Atatürk_Monument_(İzmir)",
+          "location",
+          "Turkey"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "designer",
+          "Pietro_Canonica"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "material",
+          "\"Bronze\""
+        ],
+        [
+          "Turkey",
+          "leader",
+          "Ahmet_Davutoğlu"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Atatürk_Monument_(İzmir)",
+          "Turkey"
+        ],
+        "facts": [
+          [
+            "Atatürk_Monument_(İzmir)",
+            "location",
+            "Turkey"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "designer",
+            "Pietro_Canonica"
+          ],
+          [
+            "Atatürk_Monument_(İzmir)",
+            "material",
+            "\"Bronze\""
+          ],
+          [
+            "Turkey",
+            "leader",
+            "Ahmet_Davutoğlu"
+          ]
+        ],
+        "distances": [
+          0.953141759506213,
+          0.7246085935521603,
+          0.9934183130994367,
+          0.6967777500806344
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W007",
+    "group": "test",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Super_Capers",
+        "Lionsgate"
+      ],
+      "distances": [
+        0.8175134041763448,
+        0.7079085497496515,
+        0.8869479383137043,
+        0.8921293303170925
+      ],
+      "facts": [
+        [
+          "Super_Capers",
+          "distributor",
+          "Lionsgate"
+        ],
+        [
+          "Super_Capers",
+          "director",
+          "Ray_Griggs_(director)"
+        ],
+        [
+          "Super_Capers",
+          "starring",
+          "Michael_Rooker"
+        ],
+        [
+          "Lionsgate",
+          "keyPerson",
+          "Jon_Feltheimer"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Super_Capers",
+        "Lions_Gate_Entertainment"
+      ],
+      "facts": [
+        [
+          "Super_Capers",
+          "distributor",
+          "Lions_Gate_Entertainment"
+        ],
+        [
+          "Super_Capers",
+          "director",
+          "Ray_Griggs_(director)"
+        ],
+        [
+          "Super_Capers",
+          "starring",
+          "Michael_Rooker"
+        ],
+        [
+          "Lions_Gate_Entertainment",
+          "keyPerson",
+          "Jon_Feltheimer"
+        ]
+      ],
+      "distances": [
+        0.8175134041763448,
+        0.7079085497496515,
+        0.8869479383137043,
+        0.8921293303170925
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Super_Capers",
+          "Lionsgate"
+        ],
+        "facts": [
+          [
+            "Super_Capers",
+            "distributor",
+            "Lionsgate"
+          ],
+          [
+            "Super_Capers",
+            "director",
+            "Ray_Griggs_(director)"
+          ],
+          [
+            "Super_Capers",
+            "starring",
+            "Michael_Rooker"
+          ],
+          [
+            "Lionsgate",
+            "keyPerson",
+            "Jon_Feltheimer"
+          ]
+        ],
+        "distances": [
+          0.8175134041763448,
+          0.7079085497496515,
+          0.8869479383137043,
+          0.8921293303170925
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Super_Capers",
+          "Lions_Gate_Entertainment"
+        ],
+        "facts": [
+          [
+            "Super_Capers",
+            "distributor",
+            "Lions_Gate_Entertainment"
+          ],
+          [
+            "Super_Capers",
+            "director",
+            "Ray_Griggs_(director)"
+          ],
+          [
+            "Super_Capers",
+            "starring",
+            "Michael_Rooker"
+          ],
+          [
+            "Lions_Gate_Entertainment",
+            "keyPerson",
+            "Jon_Feltheimer"
+          ]
+        ],
+        "distances": [
+          0.8175134041763448,
+          0.7079085497496515,
+          0.8869479383137043,
+          0.8921293303170925
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W008",
+    "group": "test",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Alan_B._Miller_Hall",
+        "Virginia"
+      ],
+      "distances": [
+        0.5977478455808226,
+        0.8504964472647711,
+        0.7420881104427094,
+        0.7184660806898734
+      ],
+      "facts": [
+        [
+          "Alan_B._Miller_Hall",
+          "location",
+          "Virginia"
+        ],
+        [
+          "Alan_B._Miller_Hall",
+          "architect",
+          "Robert_A._M._Stern"
+        ],
+        [
+          "Alan_B._Miller_Hall",
+          "owner",
+          "College_of_William_&_Mary"
+        ],
+        [
+          "Virginia",
+          "country",
+          "United_States"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Alan_B._Miller_Hall",
+        "Williamsburg,_Virginia"
+      ],
+      "facts": [
+        [
+          "Alan_B._Miller_Hall",
+          "location",
+          "Williamsburg,_Virginia"
+        ],
+        [
+          "Alan_B._Miller_Hall",
+          "architect",
+          "Robert_A._M._Stern"
+        ],
+        [
+          "Alan_B._Miller_Hall",
+          "owner",
+          "College_of_William_&_Mary"
+        ],
+        [
+          "Williamsburg,_Virginia",
+          "country",
+          "United_States"
+        ]
+      ],
+      "distances": [
+        0.5977478455808226,
+        0.8504964472647711,
+        0.7420881104427094,
+        0.7184660806898734
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Alan_B._Miller_Hall",
+          "Virginia"
+        ],
+        "facts": [
+          [
+            "Alan_B._Miller_Hall",
+            "location",
+            "Virginia"
+          ],
+          [
+            "Alan_B._Miller_Hall",
+            "architect",
+            "Robert_A._M._Stern"
+          ],
+          [
+            "Alan_B._Miller_Hall",
+            "owner",
+            "College_of_William_&_Mary"
+          ],
+          [
+            "Virginia",
+            "country",
+            "United_States"
+          ]
+        ],
+        "distances": [
+          0.5977478455808226,
+          0.8504964472647711,
+          0.7420881104427094,
+          0.7184660806898734
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Alan_B._Miller_Hall",
+          "Williamsburg,_Virginia"
+        ],
+        "facts": [
+          [
+            "Alan_B._Miller_Hall",
+            "location",
+            "Williamsburg,_Virginia"
+          ],
+          [
+            "Alan_B._Miller_Hall",
+            "architect",
+            "Robert_A._M._Stern"
+          ],
+          [
+            "Alan_B._Miller_Hall",
+            "owner",
+            "College_of_William_&_Mary"
+          ],
+          [
+            "Williamsburg,_Virginia",
+            "country",
+            "United_States"
+          ]
+        ],
+        "distances": [
+          0.5977478455808226,
+          0.8504964472647711,
+          0.7420881104427094,
+          0.7184660806898734
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W009",
+    "group": "test",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Liselotte_Grschebina",
+        "Israel"
+      ],
+      "distances": [
+        0.5638099887167396,
+        0.7733225110820454,
+        1.0711404980809138,
+        0.8069760269518241
+      ],
+      "facts": [
+        [
+          "Liselotte_Grschebina",
+          "nationality",
+          "Israel"
+        ],
+        [
+          "Liselotte_Grschebina",
+          "birthPlace",
+          "Karlsruhe"
+        ],
+        [
+          "Liselotte_Grschebina",
+          "training",
+          "School_of_Applied_Arts_in_Stuttgart"
+        ],
+        [
+          "Israel",
+          "language",
+          "Modern_Hebrew"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Liselotte_Grschebina",
+          "Israel"
+        ],
+        "facts": [
+          [
+            "Liselotte_Grschebina",
+            "nationality",
+            "Israel"
+          ],
+          [
+            "Liselotte_Grschebina",
+            "birthPlace",
+            "Karlsruhe"
+          ],
+          [
+            "Liselotte_Grschebina",
+            "training",
+            "School_of_Applied_Arts_in_Stuttgart"
+          ],
+          [
+            "Israel",
+            "language",
+            "Modern_Hebrew"
+          ]
+        ],
+        "distances": [
+          0.5638099887167396,
+          0.7733225110820454,
+          1.0711404980809138,
+          0.8069760269518241
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W011",
+    "group": "test",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Agremiação_Sportiva_Arapiraquense",
+        "Campeonato_Brasileiro_Série_C"
+      ],
+      "distances": [
+        0.663182786658207,
+        0.7723809549275277,
+        0.4950261380297887,
+        0.9609165344432272
+      ],
+      "facts": [
+        [
+          "Agremiação_Sportiva_Arapiraquense",
+          "league",
+          "Campeonato_Brasileiro_Série_C"
+        ],
+        [
+          "Agremiação_Sportiva_Arapiraquense",
+          "ground",
+          "Estádio_Municipal_Coaracy_da_Mata_Fonseca"
+        ],
+        [
+          "Agremiação_Sportiva_Arapiraquense",
+          "nickname",
+          "\"''Alvinegro\""
+        ],
+        [
+          "Campeonato_Brasileiro_Série_C",
+          "country",
+          "Brazil"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Agremiação_Sportiva_Arapiraquense",
+          "Campeonato_Brasileiro_Série_C"
+        ],
+        "facts": [
+          [
+            "Agremiação_Sportiva_Arapiraquense",
+            "league",
+            "Campeonato_Brasileiro_Série_C"
+          ],
+          [
+            "Agremiação_Sportiva_Arapiraquense",
+            "ground",
+            "Estádio_Municipal_Coaracy_da_Mata_Fonseca"
+          ],
+          [
+            "Agremiação_Sportiva_Arapiraquense",
+            "nickname",
+            "\"''Alvinegro\""
+          ],
+          [
+            "Campeonato_Brasileiro_Série_C",
+            "country",
+            "Brazil"
+          ]
+        ],
+        "distances": [
+          0.663182786658207,
+          0.7723809549275277,
+          0.4950261380297887,
+          0.9609165344432272
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W012",
+    "group": "test",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Philippines",
+        "GMA_New_Media"
+      ],
+      "distances": [
+        0.8393878497789727,
+        0.6965504031459405,
+        0.6965504031459405,
+        0.8393878497789727
+      ],
+      "facts": [
+        [
+          "GMA_New_Media",
+          "location",
+          "Philippines"
+        ],
+        [
+          "Philippines",
+          "leader",
+          "Aquilino_Pimentel_III"
+        ],
+        [
+          "Philippines",
+          "leader",
+          "Rodrigo_Duterte"
+        ],
+        [
+          "GMA_New_Media",
+          "location",
+          "Quezon_City"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Philippines",
+        "Akbayan_Youth"
+      ],
+      "facts": [
+        [
+          "Akbayan_Youth",
+          "headquarters",
+          "Philippines"
+        ],
+        [
+          "Philippines",
+          "leader",
+          "Aquilino_Pimentel_III"
+        ],
+        [
+          "Philippines",
+          "leader",
+          "Rodrigo_Duterte"
+        ],
+        [
+          "Akbayan_Youth",
+          "headquarters",
+          "Quezon_City"
+        ]
+      ],
+      "distances": [
+        0.618865087190529,
+        0.6965504031459405,
+        0.6965504031459405,
+        0.618865087190529
+      ]
+    },
+    "pair_only": {
+      "status": "dominated",
+      "best_gold": {
+        "pair": [
+          "Philippines",
+          "GMA_New_Media"
+        ],
+        "facts": [
+          [
+            "GMA_New_Media",
+            "location",
+            "Philippines"
+          ],
+          [
+            "Philippines",
+            "leader",
+            "Aquilino_Pimentel_III"
+          ],
+          [
+            "Philippines",
+            "leader",
+            "Rodrigo_Duterte"
+          ],
+          [
+            "GMA_New_Media",
+            "location",
+            "Quezon_City"
+          ]
+        ],
+        "distances": [
+          0.8393878497789727,
+          0.6965504031459405,
+          0.6965504031459405,
+          0.8393878497789727
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Philippines",
+          "Akbayan_Youth"
+        ],
+        "facts": [
+          [
+            "Akbayan_Youth",
+            "headquarters",
+            "Philippines"
+          ],
+          [
+            "Philippines",
+            "leader",
+            "Aquilino_Pimentel_III"
+          ],
+          [
+            "Philippines",
+            "leader",
+            "Rodrigo_Duterte"
+          ],
+          [
+            "Akbayan_Youth",
+            "headquarters",
+            "Quezon_City"
+          ]
+        ],
+        "distances": [
+          0.618865087190529,
+          0.6965504031459405,
+          0.6965504031459405,
+          0.618865087190529
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W014",
+    "group": "test",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Acharya_Institute_of_Technology",
+        "Bangalore"
+      ],
+      "distances": [
+        0.833182241729839,
+        0.6169879928885835,
+        0.5831316332424469,
+        0.6996867568918076
+      ],
+      "facts": [
+        [
+          "Acharya_Institute_of_Technology",
+          "city",
+          "Bangalore"
+        ],
+        [
+          "Acharya_Institute_of_Technology",
+          "affiliation",
+          "Visvesvaraya_Technological_University"
+        ],
+        [
+          "Acharya_Institute_of_Technology",
+          "director",
+          "\"Dr. G. P. Prabhukumar\""
+        ],
+        [
+          "Bangalore",
+          "founder",
+          "Kempe_Gowda_I"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Acharya_Institute_of_Technology",
+          "Bangalore"
+        ],
+        "facts": [
+          [
+            "Acharya_Institute_of_Technology",
+            "city",
+            "Bangalore"
+          ],
+          [
+            "Acharya_Institute_of_Technology",
+            "affiliation",
+            "Visvesvaraya_Technological_University"
+          ],
+          [
+            "Acharya_Institute_of_Technology",
+            "director",
+            "\"Dr. G. P. Prabhukumar\""
+          ],
+          [
+            "Bangalore",
+            "founder",
+            "Kempe_Gowda_I"
+          ]
+        ],
+        "distances": [
+          0.833182241729839,
+          0.6169879928885835,
+          0.5831316332424469,
+          0.6996867568918076
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W015",
+    "group": "test",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Detroit",
+        "Pontiac_Rageous"
+      ],
+      "distances": [
+        0.7122291317765113,
+        1.1846396983330578,
+        1.1628009693667922,
+        0.6983355266366655
+      ],
+      "facts": [
+        [
+          "Pontiac_Rageous",
+          "assembly",
+          "Detroit"
+        ],
+        [
+          "Detroit",
+          "isPartOf",
+          "Michigan"
+        ],
+        [
+          "Detroit",
+          "isPartOf",
+          "Wayne_County,_Michigan"
+        ],
+        [
+          "Pontiac_Rageous",
+          "manufacturer",
+          "Pontiac"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Detroit",
+        "Pontiac_Rageous"
+      ],
+      "facts": [
+        [
+          "Pontiac_Rageous",
+          "assembly",
+          "Detroit"
+        ],
+        [
+          "Detroit",
+          "subdivisionName",
+          "Michigan"
+        ],
+        [
+          "Detroit",
+          "isPartOf",
+          "Wayne_County,_Michigan"
+        ],
+        [
+          "Pontiac_Rageous",
+          "manufacturer",
+          "Pontiac"
+        ]
+      ],
+      "distances": [
+        0.7122291317765113,
+        1.1625262882992962,
+        1.1628009693667922,
+        0.6983355266366655
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Detroit",
+          "Pontiac_Rageous"
+        ],
+        "facts": [
+          [
+            "Pontiac_Rageous",
+            "assembly",
+            "Detroit"
+          ],
+          [
+            "Detroit",
+            "subdivisionName",
+            "Michigan"
+          ],
+          [
+            "Detroit",
+            "subdivisionName",
+            "Wayne_County,_Michigan"
+          ],
+          [
+            "Pontiac_Rageous",
+            "manufacturer",
+            "Pontiac"
+          ]
+        ],
+        "distances": [
+          0.7122291317765113,
+          1.1625262882992962,
+          1.116945520617786,
+          0.6983355266366655
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W016",
+    "group": "test",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Hypermarcas",
+        "Brazil"
+      ],
+      "distances": [
+        0.7217311402021447,
+        0.8572953463197693,
+        0.812425536631577,
+        0.7276030851523122
+      ],
+      "facts": [
+        [
+          "Hypermarcas",
+          "location",
+          "Brazil"
+        ],
+        [
+          "Hypermarcas",
+          "location",
+          "São_Paulo"
+        ],
+        [
+          "Hypermarcas",
+          "product",
+          "Healthcare"
+        ],
+        [
+          "Brazil",
+          "leaderTitle",
+          "\"President of the Supreme Federal Court\""
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Hypermarcas",
+          "Brazil"
+        ],
+        "facts": [
+          [
+            "Hypermarcas",
+            "location",
+            "Brazil"
+          ],
+          [
+            "Hypermarcas",
+            "location",
+            "São_Paulo"
+          ],
+          [
+            "Hypermarcas",
+            "product",
+            "Healthcare"
+          ],
+          [
+            "Brazil",
+            "leaderTitle",
+            "\"President of the Supreme Federal Court\""
+          ]
+        ],
+        "distances": [
+          0.7217311402021447,
+          0.8572953463197693,
+          0.812425536631577,
+          0.7276030851523122
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W019",
+    "group": "test",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "The_Fellowship_of_the_Ring",
+        "The_Hobbit"
+      ],
+      "distances": [
+        0.6158654261457149,
+        0.8582180211159566,
+        1.1274292996013855,
+        0.730637719506201
+      ],
+      "facts": [
+        [
+          "The_Fellowship_of_the_Ring",
+          "precededBy",
+          "The_Hobbit"
+        ],
+        [
+          "The_Fellowship_of_the_Ring",
+          "author",
+          "J._R._R._Tolkien"
+        ],
+        [
+          "The_Fellowship_of_the_Ring",
+          "followedBy",
+          "The_Two_Towers"
+        ],
+        [
+          "The_Hobbit",
+          "literaryGenre",
+          "Juvenile_fantasy"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "The_Fellowship_of_the_Ring",
+        "The_Hobbit"
+      ],
+      "facts": [
+        [
+          "The_Fellowship_of_the_Ring",
+          "precededBy",
+          "The_Hobbit"
+        ],
+        [
+          "The_Fellowship_of_the_Ring",
+          "author",
+          "J._R._R._Tolkien"
+        ],
+        [
+          "The_Fellowship_of_the_Ring",
+          "subsequentWork",
+          "The_Two_Towers"
+        ],
+        [
+          "The_Hobbit",
+          "literaryGenre",
+          "Juvenile_fantasy"
+        ]
+      ],
+      "distances": [
+        0.6158654261457149,
+        0.8582180211159566,
+        1.1186083847859754,
+        0.730637719506201
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "The_Fellowship_of_the_Ring",
+          "The_Hobbit"
+        ],
+        "facts": [
+          [
+            "The_Fellowship_of_the_Ring",
+            "precededBy",
+            "The_Hobbit"
+          ],
+          [
+            "The_Fellowship_of_the_Ring",
+            "author",
+            "J._R._R._Tolkien"
+          ],
+          [
+            "The_Fellowship_of_the_Ring",
+            "subsequentWork",
+            "The_Two_Towers"
+          ],
+          [
+            "The_Hobbit",
+            "genre",
+            "Juvenile_fantasy"
+          ]
+        ],
+        "distances": [
+          0.6158654261457149,
+          0.8582180211159566,
+          1.1186083847859754,
+          0.6898849906992838
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W020",
+    "group": "test",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Abraham_A._Ribicoff",
+        "United_States"
+      ],
+      "distances": [
+        0.7733225110820454,
+        0.8147344675049586,
+        0.7659754826728119,
+        0.6091513590143971
+      ],
+      "facts": [
+        [
+          "Abraham_A._Ribicoff",
+          "birthPlace",
+          "United_States"
+        ],
+        [
+          "Abraham_A._Ribicoff",
+          "spouse",
+          "\"Ruth Ribicoff\""
+        ],
+        [
+          "Abraham_A._Ribicoff",
+          "successor",
+          "Anthony_J._Celebrezze"
+        ],
+        [
+          "United_States",
+          "ethnicGroup",
+          "African_Americans"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Abraham_A._Ribicoff",
+          "United_States"
+        ],
+        "facts": [
+          [
+            "Abraham_A._Ribicoff",
+            "birthPlace",
+            "United_States"
+          ],
+          [
+            "Abraham_A._Ribicoff",
+            "spouse",
+            "\"Ruth Ribicoff\""
+          ],
+          [
+            "Abraham_A._Ribicoff",
+            "successor",
+            "Anthony_J._Celebrezze"
+          ],
+          [
+            "United_States",
+            "ethnicGroup",
+            "African_Americans"
+          ]
+        ],
+        "distances": [
+          0.7733225110820454,
+          0.8147344675049586,
+          0.7659754826728119,
+          0.6091513590143971
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W021",
+    "group": "test",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Zaoyang",
+        "Nie_Haisheng"
+      ],
+      "distances": [
+        0.7733225110820454,
+        1.1082636679837643,
+        1.109619919511209,
+        0.5790236936968954
+      ],
+      "facts": [
+        [
+          "Nie_Haisheng",
+          "birthPlace",
+          "Zaoyang"
+        ],
+        [
+          "Zaoyang",
+          "isPartOf",
+          "Hubei"
+        ],
+        [
+          "Zaoyang",
+          "isPartOf",
+          "Xiangyang"
+        ],
+        [
+          "Nie_Haisheng",
+          "mission",
+          "Shenzhou_10"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Zaoyang",
+        "Nie_Haisheng"
+      ],
+      "facts": [
+        [
+          "Nie_Haisheng",
+          "birthPlace",
+          "Zaoyang"
+        ],
+        [
+          "Zaoyang",
+          "subdivisionName",
+          "Hubei"
+        ],
+        [
+          "Zaoyang",
+          "isPartOf",
+          "Xiangyang"
+        ],
+        [
+          "Nie_Haisheng",
+          "mission",
+          "Shenzhou_10"
+        ]
+      ],
+      "distances": [
+        0.7733225110820454,
+        1.0736516391879316,
+        1.109619919511209,
+        0.5790236936968954
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Zaoyang",
+          "Nie_Haisheng"
+        ],
+        "facts": [
+          [
+            "Nie_Haisheng",
+            "birthPlace",
+            "Zaoyang"
+          ],
+          [
+            "Zaoyang",
+            "subdivisionName",
+            "Hubei"
+          ],
+          [
+            "Zaoyang",
+            "subdivisionName",
+            "Xiangyang"
+          ],
+          [
+            "Nie_Haisheng",
+            "mission",
+            "Shenzhou_10"
+          ]
+        ],
+        "distances": [
+          0.7733225110820454,
+          1.0736516391879316,
+          1.0783835391326357,
+          0.5790236936968954
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W022",
+    "group": "test",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Brandon_Carter",
+        "University_of_Cambridge"
+      ],
+      "distances": [
+        1.1465276290818494,
+        0.7733225110820454,
+        0.7601101052685378,
+        0.4682500239116135
+      ],
+      "facts": [
+        [
+          "Brandon_Carter",
+          "almaMater",
+          "University_of_Cambridge"
+        ],
+        [
+          "Brandon_Carter",
+          "birthPlace",
+          "England"
+        ],
+        [
+          "Brandon_Carter",
+          "doctoralAdvisor",
+          "Dennis_William_Sciama"
+        ],
+        [
+          "University_of_Cambridge",
+          "chancellor",
+          "David_Sainsbury,_Baron_Sainsbury_of_Turville"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Brandon_Carter",
+          "University_of_Cambridge"
+        ],
+        "facts": [
+          [
+            "Brandon_Carter",
+            "almaMater",
+            "University_of_Cambridge"
+          ],
+          [
+            "Brandon_Carter",
+            "birthPlace",
+            "England"
+          ],
+          [
+            "Brandon_Carter",
+            "doctoralAdvisor",
+            "Dennis_William_Sciama"
+          ],
+          [
+            "University_of_Cambridge",
+            "chancellor",
+            "David_Sainsbury,_Baron_Sainsbury_of_Turville"
+          ]
+        ],
+        "distances": [
+          1.1465276290818494,
+          0.7733225110820454,
+          0.7601101052685378,
+          0.4682500239116135
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W023",
+    "group": "test",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "John_Mills",
+        "It's_Great_to_Be_Young_(1956_film)"
+      ],
+      "distances": [
+        0.8869479383137043,
+        0.8147344675049586,
+        0.8147344675049586,
+        0.8869479383137043
+      ],
+      "facts": [
+        [
+          "It's_Great_to_Be_Young_(1956_film)",
+          "starring",
+          "John_Mills"
+        ],
+        [
+          "John_Mills",
+          "spouse",
+          "Aileen_Raymond"
+        ],
+        [
+          "John_Mills",
+          "spouse",
+          "Mary_Hayley_Bell"
+        ],
+        [
+          "It's_Great_to_Be_Young_(1956_film)",
+          "starring",
+          "Cecil_Parker"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "John_Mills",
+        "I_Was_Monty's_Double_(film)"
+      ],
+      "facts": [
+        [
+          "I_Was_Monty's_Double_(film)",
+          "starring",
+          "John_Mills"
+        ],
+        [
+          "John_Mills",
+          "spouse",
+          "Aileen_Raymond"
+        ],
+        [
+          "John_Mills",
+          "spouse",
+          "Mary_Hayley_Bell"
+        ],
+        [
+          "I_Was_Monty's_Double_(film)",
+          "starring",
+          "Cecil_Parker"
+        ]
+      ],
+      "distances": [
+        0.8869479383137043,
+        0.8147344675049586,
+        0.8147344675049586,
+        0.8869479383137043
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "John_Mills",
+          "It's_Great_to_Be_Young_(1956_film)"
+        ],
+        "facts": [
+          [
+            "It's_Great_to_Be_Young_(1956_film)",
+            "starring",
+            "John_Mills"
+          ],
+          [
+            "John_Mills",
+            "spouse",
+            "Aileen_Raymond"
+          ],
+          [
+            "John_Mills",
+            "spouse",
+            "Mary_Hayley_Bell"
+          ],
+          [
+            "It's_Great_to_Be_Young_(1956_film)",
+            "starring",
+            "Cecil_Parker"
+          ]
+        ],
+        "distances": [
+          0.8869479383137043,
+          0.8147344675049586,
+          0.8147344675049586,
+          0.8869479383137043
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "John_Mills",
+          "I_Was_Monty's_Double_(film)"
+        ],
+        "facts": [
+          [
+            "I_Was_Monty's_Double_(film)",
+            "starring",
+            "John_Mills"
+          ],
+          [
+            "John_Mills",
+            "spouse",
+            "Aileen_Raymond"
+          ],
+          [
+            "John_Mills",
+            "spouse",
+            "Mary_Hayley_Bell"
+          ],
+          [
+            "I_Was_Monty's_Double_(film)",
+            "starring",
+            "Cecil_Parker"
+          ]
+        ],
+        "distances": [
+          0.8869479383137043,
+          0.8147344675049586,
+          0.8147344675049586,
+          0.8869479383137043
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W024",
+    "group": "test",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "France",
+        "University_of_Burgundy"
+      ],
+      "distances": [
+        0.83890601746614,
+        0.8049624075315955,
+        1.10458786446299,
+        0.8068638970566306
+      ],
+      "facts": [
+        [
+          "University_of_Burgundy",
+          "country",
+          "France"
+        ],
+        [
+          "France",
+          "leader",
+          "Claude_Bartolone"
+        ],
+        [
+          "France",
+          "longName",
+          "\"French Republic\""
+        ],
+        [
+          "University_of_Burgundy",
+          "city",
+          "Dijon"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "France",
+        "1984_French_Grand_Prix"
+      ],
+      "facts": [
+        [
+          "1984_French_Grand_Prix",
+          "location",
+          "France"
+        ],
+        [
+          "France",
+          "leader",
+          "Claude_Bartolone"
+        ],
+        [
+          "France",
+          "longName",
+          "\"French Republic\""
+        ],
+        [
+          "1984_French_Grand_Prix",
+          "location",
+          "Dijon"
+        ]
+      ],
+      "distances": [
+        0.7217311402021447,
+        0.8049624075315955,
+        1.10458786446299,
+        0.7173139489759113
+      ]
+    },
+    "pair_only": {
+      "status": "dominated",
+      "best_gold": {
+        "pair": [
+          "France",
+          "University_of_Burgundy"
+        ],
+        "facts": [
+          [
+            "University_of_Burgundy",
+            "country",
+            "France"
+          ],
+          [
+            "France",
+            "leader",
+            "Claude_Bartolone"
+          ],
+          [
+            "France",
+            "longName",
+            "\"French Republic\""
+          ],
+          [
+            "University_of_Burgundy",
+            "city",
+            "Dijon"
+          ]
+        ],
+        "distances": [
+          0.83890601746614,
+          0.8049624075315955,
+          1.10458786446299,
+          0.8068638970566306
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "France",
+          "1984_French_Grand_Prix"
+        ],
+        "facts": [
+          [
+            "1984_French_Grand_Prix",
+            "location",
+            "France"
+          ],
+          [
+            "France",
+            "leader",
+            "Claude_Bartolone"
+          ],
+          [
+            "France",
+            "longName",
+            "\"French Republic\""
+          ],
+          [
+            "1984_French_Grand_Prix",
+            "location",
+            "Dijon"
+          ]
+        ],
+        "distances": [
+          0.7217311402021447,
+          0.8049624075315955,
+          1.10458786446299,
+          0.7173139489759113
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W025",
+    "group": "test",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Sludge_metal",
+        "Nord_(Year_of_No_Light_album)"
+      ],
+      "distances": [
+        0.7381599366966568,
+        0.7930628152311993,
+        0.7930628152311993,
+        0.7381599366966568
+      ],
+      "facts": [
+        [
+          "Nord_(Year_of_No_Light_album)",
+          "genre",
+          "Sludge_metal"
+        ],
+        [
+          "Sludge_metal",
+          "musicSubgenre",
+          "Southern_sludge"
+        ],
+        [
+          "Sludge_metal",
+          "musicSubgenre",
+          "Stoner_sludge"
+        ],
+        [
+          "Nord_(Year_of_No_Light_album)",
+          "genre",
+          "Post-metal"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Sludge_metal",
+        "5ive_(American_band)"
+      ],
+      "facts": [
+        [
+          "5ive_(American_band)",
+          "genre",
+          "Sludge_metal"
+        ],
+        [
+          "Sludge_metal",
+          "musicSubgenre",
+          "Southern_sludge"
+        ],
+        [
+          "Sludge_metal",
+          "musicSubgenre",
+          "Stoner_sludge"
+        ],
+        [
+          "5ive_(American_band)",
+          "genre",
+          "Post-metal"
+        ]
+      ],
+      "distances": [
+        0.7381599366966568,
+        0.7930628152311993,
+        0.7930628152311993,
+        0.7381599366966568
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Sludge_metal",
+          "Nord_(Year_of_No_Light_album)"
+        ],
+        "facts": [
+          [
+            "Nord_(Year_of_No_Light_album)",
+            "genre",
+            "Sludge_metal"
+          ],
+          [
+            "Sludge_metal",
+            "musicSubgenre",
+            "Southern_sludge"
+          ],
+          [
+            "Sludge_metal",
+            "musicSubgenre",
+            "Stoner_sludge"
+          ],
+          [
+            "Nord_(Year_of_No_Light_album)",
+            "genre",
+            "Post-metal"
+          ]
+        ],
+        "distances": [
+          0.7381599366966568,
+          0.7930628152311993,
+          0.7930628152311993,
+          0.7381599366966568
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Sludge_metal",
+          "5ive_(American_band)"
+        ],
+        "facts": [
+          [
+            "5ive_(American_band)",
+            "genre",
+            "Sludge_metal"
+          ],
+          [
+            "Sludge_metal",
+            "musicSubgenre",
+            "Southern_sludge"
+          ],
+          [
+            "Sludge_metal",
+            "musicSubgenre",
+            "Stoner_sludge"
+          ],
+          [
+            "5ive_(American_band)",
+            "genre",
+            "Post-metal"
+          ]
+        ],
+        "distances": [
+          0.7381599366966568,
+          0.7930628152311993,
+          0.7930628152311993,
+          0.7381599366966568
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W027",
+    "group": "validation",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Uruguay",
+        "Montevideo"
+      ],
+      "distances": [
+        0.8502211198980193,
+        0.8632070932427426,
+        0.6994243937445463,
+        1.0134886353678443
+      ],
+      "facts": [
+        [
+          "Montevideo",
+          "country",
+          "Uruguay"
+        ],
+        [
+          "Uruguay",
+          "language",
+          "Spanish_language"
+        ],
+        [
+          "Uruguay",
+          "leader",
+          "Raúl_Fernando_Sendic_Rodríguez"
+        ],
+        [
+          "Alfredo_Zitarrosa",
+          "deathPlace",
+          "Montevideo"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Uruguay",
+          "Montevideo"
+        ],
+        "facts": [
+          [
+            "Montevideo",
+            "country",
+            "Uruguay"
+          ],
+          [
+            "Uruguay",
+            "language",
+            "Spanish_language"
+          ],
+          [
+            "Uruguay",
+            "leader",
+            "Raúl_Fernando_Sendic_Rodríguez"
+          ],
+          [
+            "Alfredo_Zitarrosa",
+            "deathPlace",
+            "Montevideo"
+          ]
+        ],
+        "distances": [
+          0.8502211198980193,
+          0.8632070932427426,
+          0.6994243937445463,
+          1.0134886353678443
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W028",
+    "group": "validation",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Austria",
+        "Alfons_Gorbach"
+      ],
+      "distances": [
+        0.8425966079516873,
+        0.6490036664368406,
+        0.8049624075315955,
+        0.8526242487800219
+      ],
+      "facts": [
+        [
+          "Alfons_Gorbach",
+          "birthPlace",
+          "Austria"
+        ],
+        [
+          "Austria",
+          "language",
+          "Austrian_German"
+        ],
+        [
+          "Austria",
+          "leader",
+          "Doris_Bures"
+        ],
+        [
+          "Alfons_Gorbach",
+          "birthPlace",
+          "Imst"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Austria",
+          "Alfons_Gorbach"
+        ],
+        "facts": [
+          [
+            "Alfons_Gorbach",
+            "birthPlace",
+            "Austria"
+          ],
+          [
+            "Austria",
+            "language",
+            "Austrian_German"
+          ],
+          [
+            "Austria",
+            "leader",
+            "Doris_Bures"
+          ],
+          [
+            "Alfons_Gorbach",
+            "birthPlace",
+            "Imst"
+          ]
+        ],
+        "distances": [
+          0.8425966079516873,
+          0.6490036664368406,
+          0.8049624075315955,
+          0.8526242487800219
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W029",
+    "group": "validation",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Netherlands",
+        "Ab_Klink"
+      ],
+      "distances": [
+        0.8583104909863477,
+        0.520413273855511,
+        0.8049624075315955,
+        0.8913232174582021
+      ],
+      "facts": [
+        [
+          "Ab_Klink",
+          "nationality",
+          "Netherlands"
+        ],
+        [
+          "Netherlands",
+          "currency",
+          "Euro"
+        ],
+        [
+          "Netherlands",
+          "leader",
+          "Mark_Rutte"
+        ],
+        [
+          "Ab_Klink",
+          "party",
+          "Christian_Democratic_Appeal"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Netherlands",
+        "Alice_Besseling"
+      ],
+      "facts": [
+        [
+          "Alice_Besseling",
+          "nationality",
+          "Netherlands"
+        ],
+        [
+          "Netherlands",
+          "currency",
+          "Euro"
+        ],
+        [
+          "Netherlands",
+          "leader",
+          "Mark_Rutte"
+        ],
+        [
+          "Alice_Besseling",
+          "party",
+          "Christian_Democratic_Appeal"
+        ]
+      ],
+      "distances": [
+        0.8583104909863477,
+        0.520413273855511,
+        0.8049624075315955,
+        0.8913232174582021
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Netherlands",
+          "Ab_Klink"
+        ],
+        "facts": [
+          [
+            "Ab_Klink",
+            "nationality",
+            "Netherlands"
+          ],
+          [
+            "Netherlands",
+            "currency",
+            "Euro"
+          ],
+          [
+            "Netherlands",
+            "leader",
+            "Mark_Rutte"
+          ],
+          [
+            "Ab_Klink",
+            "party",
+            "Christian_Democratic_Appeal"
+          ]
+        ],
+        "distances": [
+          0.8583104909863477,
+          0.520413273855511,
+          0.8049624075315955,
+          0.8913232174582021
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Netherlands",
+          "Alice_Besseling"
+        ],
+        "facts": [
+          [
+            "Alice_Besseling",
+            "nationality",
+            "Netherlands"
+          ],
+          [
+            "Netherlands",
+            "currency",
+            "Euro"
+          ],
+          [
+            "Netherlands",
+            "leader",
+            "Mark_Rutte"
+          ],
+          [
+            "Alice_Besseling",
+            "party",
+            "Christian_Democratic_Appeal"
+          ]
+        ],
+        "distances": [
+          0.8583104909863477,
+          0.520413273855511,
+          0.8049624075315955,
+          0.8913232174582021
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W030",
+    "group": "validation",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Azerbaijan",
+        "Baku_Turkish_Martyrs'_Memorial"
+      ],
+      "distances": [
+        0.5977478455808226,
+        0.8049624075315955,
+        0.920329301353676,
+        0.4983162245104677
+      ],
+      "facts": [
+        [
+          "Baku_Turkish_Martyrs'_Memorial",
+          "location",
+          "Azerbaijan"
+        ],
+        [
+          "Azerbaijan",
+          "leader",
+          "Artur_Rasizade"
+        ],
+        [
+          "Azerbaijan",
+          "leaderTitle",
+          "Prime_Minister_of_Azerbaijan"
+        ],
+        [
+          "Baku_Turkish_Martyrs'_Memorial",
+          "dedicatedTo",
+          "\"Ottoman Army soldiers killed in the Battle of Baku\""
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Azerbaijan",
+          "Baku_Turkish_Martyrs'_Memorial"
+        ],
+        "facts": [
+          [
+            "Baku_Turkish_Martyrs'_Memorial",
+            "location",
+            "Azerbaijan"
+          ],
+          [
+            "Azerbaijan",
+            "leader",
+            "Artur_Rasizade"
+          ],
+          [
+            "Azerbaijan",
+            "leaderTitle",
+            "Prime_Minister_of_Azerbaijan"
+          ],
+          [
+            "Baku_Turkish_Martyrs'_Memorial",
+            "dedicatedTo",
+            "\"Ottoman Army soldiers killed in the Battle of Baku\""
+          ]
+        ],
+        "distances": [
+          0.5977478455808226,
+          0.8049624075315955,
+          0.920329301353676,
+          0.4983162245104677
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W032",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Texas",
+        "Abilene,_Texas"
+      ],
+      "distances": [
+        1.1016669257698004,
+        0.8722530912463143,
+        0.6675217231330319,
+        0.7846239097773605
+      ],
+      "facts": [
+        [
+          "Abilene,_Texas",
+          "isPartOf",
+          "Texas"
+        ],
+        [
+          "Texas",
+          "language",
+          "Spanish_language"
+        ],
+        [
+          "Texas",
+          "largestCity",
+          "Houston"
+        ],
+        [
+          "Abilene,_Texas",
+          "country",
+          "United_States"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Texas",
+        "2015_Wings_of_Strength_Rising_Phoenix_World_Championships"
+      ],
+      "facts": [
+        [
+          "2015_Wings_of_Strength_Rising_Phoenix_World_Championships",
+          "location",
+          "Texas"
+        ],
+        [
+          "Texas",
+          "language",
+          "Spanish_language"
+        ],
+        [
+          "Texas",
+          "largestCity",
+          "Houston"
+        ],
+        [
+          "2015_Wings_of_Strength_Rising_Phoenix_World_Championships",
+          "country",
+          "United_States"
+        ]
+      ],
+      "distances": [
+        1.0497906067369644,
+        0.8722530912463143,
+        0.6675217231330319,
+        0.7846239097773605
+      ]
+    },
+    "pair_only": {
+      "status": "dominated",
+      "best_gold": {
+        "pair": [
+          "Texas",
+          "Abilene,_Texas"
+        ],
+        "facts": [
+          [
+            "Abilene,_Texas",
+            "isPartOf",
+            "Texas"
+          ],
+          [
+            "Texas",
+            "language",
+            "Spanish_language"
+          ],
+          [
+            "Texas",
+            "largestCity",
+            "Houston"
+          ],
+          [
+            "Abilene,_Texas",
+            "country",
+            "United_States"
+          ]
+        ],
+        "distances": [
+          1.1016669257698004,
+          0.8722530912463143,
+          0.6675217231330319,
+          0.7846239097773605
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Texas",
+          "2015_Wings_of_Strength_Rising_Phoenix_World_Championships"
+        ],
+        "facts": [
+          [
+            "2015_Wings_of_Strength_Rising_Phoenix_World_Championships",
+            "location",
+            "Texas"
+          ],
+          [
+            "Texas",
+            "language",
+            "Spanish_language"
+          ],
+          [
+            "Texas",
+            "largestCity",
+            "Houston"
+          ],
+          [
+            "2015_Wings_of_Strength_Rising_Phoenix_World_Championships",
+            "country",
+            "United_States"
+          ]
+        ],
+        "distances": [
+          1.0497906067369644,
+          0.8722530912463143,
+          0.6675217231330319,
+          0.7846239097773605
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W034",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Sri_Lanka",
+        "Adisham_Hall"
+      ],
+      "distances": [
+        0.83890601746614,
+        0.7171723839989006,
+        0.6535619907382638,
+        0.5934683483074814
+      ],
+      "facts": [
+        [
+          "Adisham_Hall",
+          "country",
+          "Sri_Lanka"
+        ],
+        [
+          "Sri_Lanka",
+          "capital",
+          "Sri_Jayawardenepura_Kotte"
+        ],
+        [
+          "Sri_Lanka",
+          "leader",
+          "Ranil_Wickremesinghe"
+        ],
+        [
+          "Adisham_Hall",
+          "location",
+          "Haputale"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Sri_Lanka",
+        "Adisham_Hall"
+      ],
+      "facts": [
+        [
+          "Adisham_Hall",
+          "location",
+          "Sri_Lanka"
+        ],
+        [
+          "Sri_Lanka",
+          "capital",
+          "Sri_Jayawardenepura_Kotte"
+        ],
+        [
+          "Sri_Lanka",
+          "leader",
+          "Ranil_Wickremesinghe"
+        ],
+        [
+          "Adisham_Hall",
+          "location",
+          "Haputale"
+        ]
+      ],
+      "distances": [
+        0.7217311402021447,
+        0.7171723839989006,
+        0.6535619907382638,
+        0.5934683483074814
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Sri_Lanka",
+          "Adisham_Hall"
+        ],
+        "facts": [
+          [
+            "Adisham_Hall",
+            "location",
+            "Sri_Lanka"
+          ],
+          [
+            "Sri_Lanka",
+            "capital",
+            "Sri_Jayawardenepura_Kotte"
+          ],
+          [
+            "Sri_Lanka",
+            "leader",
+            "Ranil_Wickremesinghe"
+          ],
+          [
+            "Adisham_Hall",
+            "location",
+            "Haputale"
+          ]
+        ],
+        "distances": [
+          0.7217311402021447,
+          0.7171723839989006,
+          0.6535619907382638,
+          0.5934683483074814
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W037",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Singapore",
+        "Beef_kway_teow"
+      ],
+      "distances": [
+        1.1472450345418828,
+        0.8632070932427426,
+        0.6965504031459405,
+        0.9081128803660001
+      ],
+      "facts": [
+        [
+          "Beef_kway_teow",
+          "country",
+          "Singapore"
+        ],
+        [
+          "Singapore",
+          "language",
+          "English_language"
+        ],
+        [
+          "Singapore",
+          "leader",
+          "Halimah_Yacob"
+        ],
+        [
+          "Beef_kway_teow",
+          "region",
+          "\"Nationwide in Singapore and Indonesia\""
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Singapore",
+        "Beef_kway_teow"
+      ],
+      "facts": [
+        [
+          "Beef_kway_teow",
+          "region",
+          "Singapore"
+        ],
+        [
+          "Singapore",
+          "language",
+          "English_language"
+        ],
+        [
+          "Singapore",
+          "leader",
+          "Halimah_Yacob"
+        ],
+        [
+          "Beef_kway_teow",
+          "region",
+          "\"Nationwide in Singapore and Indonesia\""
+        ]
+      ],
+      "distances": [
+        1.1404709907966506,
+        0.8632070932427426,
+        0.6965504031459405,
+        0.9081128803660001
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Singapore",
+          "Beef_kway_teow"
+        ],
+        "facts": [
+          [
+            "Beef_kway_teow",
+            "region",
+            "Singapore"
+          ],
+          [
+            "Singapore",
+            "language",
+            "English_language"
+          ],
+          [
+            "Singapore",
+            "leader",
+            "Halimah_Yacob"
+          ],
+          [
+            "Beef_kway_teow",
+            "region",
+            "\"Nationwide in Singapore and Indonesia\""
+          ]
+        ],
+        "distances": [
+          1.1404709907966506,
+          0.8632070932427426,
+          0.6965504031459405,
+          0.9081128803660001
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W038",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Alison_O'Donnell",
+        "Deram_Records"
+      ],
+      "distances": [
+        1.053263402158635,
+        0.9935344054317451,
+        1.053263402158635,
+        0.9419935934715528
+      ],
+      "facts": [
+        [
+          "Alison_O'Donnell",
+          "recordLabel",
+          "Deram_Records"
+        ],
+        [
+          "Alison_O'Donnell",
+          "genre",
+          "Jazz"
+        ],
+        [
+          "Alison_O'Donnell",
+          "recordLabel",
+          "Fruits_de_Mer_Records"
+        ],
+        [
+          "Deram_Records",
+          "location",
+          "London"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Alison_O'Donnell",
+        "Deram_Records"
+      ],
+      "facts": [
+        [
+          "Alison_O'Donnell",
+          "label",
+          "Deram_Records"
+        ],
+        [
+          "Alison_O'Donnell",
+          "genre",
+          "Jazz"
+        ],
+        [
+          "Alison_O'Donnell",
+          "recordLabel",
+          "Fruits_de_Mer_Records"
+        ],
+        [
+          "Deram_Records",
+          "location",
+          "London"
+        ]
+      ],
+      "distances": [
+        0.9971559134716518,
+        0.9935344054317451,
+        1.053263402158635,
+        0.9419935934715528
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Alison_O'Donnell",
+          "Deram_Records"
+        ],
+        "facts": [
+          [
+            "Alison_O'Donnell",
+            "label",
+            "Deram_Records"
+          ],
+          [
+            "Alison_O'Donnell",
+            "genre",
+            "Jazz"
+          ],
+          [
+            "Alison_O'Donnell",
+            "label",
+            "Fruits_de_Mer_Records"
+          ],
+          [
+            "Deram_Records",
+            "location",
+            "London"
+          ]
+        ],
+        "distances": [
+          0.9971559134716518,
+          0.9935344054317451,
+          0.9971559134716518,
+          0.9419935934715528
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W039",
+    "group": "validation",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Alan_Bean",
+        "Apollo_12"
+      ],
+      "distances": [
+        1.0501239521796493,
+        0.7733225110820454,
+        0.5638099887167396,
+        0.864186636369985
+      ],
+      "facts": [
+        [
+          "Alan_Bean",
+          "mission",
+          "Apollo_12"
+        ],
+        [
+          "Alan_Bean",
+          "birthPlace",
+          "Wheeler,_Texas"
+        ],
+        [
+          "Alan_Bean",
+          "nationality",
+          "United_States"
+        ],
+        [
+          "Apollo_12",
+          "operator",
+          "NASA"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Alan_Bean",
+        "Skylab_3"
+      ],
+      "facts": [
+        [
+          "Alan_Bean",
+          "mission",
+          "Skylab_3"
+        ],
+        [
+          "Alan_Bean",
+          "birthPlace",
+          "Wheeler,_Texas"
+        ],
+        [
+          "Alan_Bean",
+          "nationality",
+          "United_States"
+        ],
+        [
+          "Skylab_3",
+          "operator",
+          "NASA"
+        ]
+      ],
+      "distances": [
+        1.0501239521796493,
+        0.7733225110820454,
+        0.5638099887167396,
+        0.864186636369985
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Alan_Bean",
+          "Apollo_12"
+        ],
+        "facts": [
+          [
+            "Alan_Bean",
+            "mission",
+            "Apollo_12"
+          ],
+          [
+            "Alan_Bean",
+            "birthPlace",
+            "Wheeler,_Texas"
+          ],
+          [
+            "Alan_Bean",
+            "nationality",
+            "United_States"
+          ],
+          [
+            "Apollo_12",
+            "operator",
+            "NASA"
+          ]
+        ],
+        "distances": [
+          1.0501239521796493,
+          0.7733225110820454,
+          0.5638099887167396,
+          0.864186636369985
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Alan_Bean",
+          "Skylab_3"
+        ],
+        "facts": [
+          [
+            "Alan_Bean",
+            "mission",
+            "Skylab_3"
+          ],
+          [
+            "Alan_Bean",
+            "birthPlace",
+            "Wheeler,_Texas"
+          ],
+          [
+            "Alan_Bean",
+            "nationality",
+            "United_States"
+          ],
+          [
+            "Skylab_3",
+            "operator",
+            "NASA"
+          ]
+        ],
+        "distances": [
+          1.0501239521796493,
+          0.7733225110820454,
+          0.5638099887167396,
+          0.864186636369985
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W040",
+    "group": "validation",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Albert_B._White",
+        "William_M._O._Dawson"
+      ],
+      "distances": [
+        0.7659754826728119,
+        1.0134886353678443,
+        0.8147344675049586,
+        0.7733225110820454
+      ],
+      "facts": [
+        [
+          "Albert_B._White",
+          "successor",
+          "William_M._O._Dawson"
+        ],
+        [
+          "Albert_B._White",
+          "deathPlace",
+          "Parkersburg,_West_Virginia"
+        ],
+        [
+          "Albert_B._White",
+          "spouse",
+          "Agnes_Ward_White"
+        ],
+        [
+          "William_M._O._Dawson",
+          "birthPlace",
+          "Bloomington,_Maryland"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Albert_B._White",
+          "William_M._O._Dawson"
+        ],
+        "facts": [
+          [
+            "Albert_B._White",
+            "successor",
+            "William_M._O._Dawson"
+          ],
+          [
+            "Albert_B._White",
+            "deathPlace",
+            "Parkersburg,_West_Virginia"
+          ],
+          [
+            "Albert_B._White",
+            "spouse",
+            "Agnes_Ward_White"
+          ],
+          [
+            "William_M._O._Dawson",
+            "birthPlace",
+            "Bloomington,_Maryland"
+          ]
+        ],
+        "distances": [
+          0.7659754826728119,
+          1.0134886353678443,
+          0.8147344675049586,
+          0.7733225110820454
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W041",
+    "group": "validation",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Rock_music",
+        "Alan_Frew"
+      ],
+      "distances": [
+        0.6953852326145802,
+        0.862343084186809,
+        0.819009090517524,
+        1.081509571119505
+      ],
+      "facts": [
+        [
+          "Alan_Frew",
+          "genre",
+          "Rock_music"
+        ],
+        [
+          "Rock_music",
+          "musicFusionGenre",
+          "Bhangra_(music)"
+        ],
+        [
+          "Rock_music",
+          "stylisticOrigin",
+          "Blues"
+        ],
+        [
+          "Alan_Frew",
+          "background",
+          "\"solo_singer\""
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Rock_music",
+        "Aaron_North"
+      ],
+      "facts": [
+        [
+          "Aaron_North",
+          "genre",
+          "Rock_music"
+        ],
+        [
+          "Rock_music",
+          "musicFusionGenre",
+          "Bhangra_(music)"
+        ],
+        [
+          "Rock_music",
+          "stylisticOrigin",
+          "Blues"
+        ],
+        [
+          "Aaron_North",
+          "background",
+          "\"solo_singer\""
+        ]
+      ],
+      "distances": [
+        0.6953852326145802,
+        0.862343084186809,
+        0.819009090517524,
+        1.081509571119505
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Rock_music",
+          "Alan_Frew"
+        ],
+        "facts": [
+          [
+            "Alan_Frew",
+            "genre",
+            "Rock_music"
+          ],
+          [
+            "Rock_music",
+            "musicFusionGenre",
+            "Bhangra_(music)"
+          ],
+          [
+            "Rock_music",
+            "stylisticOrigin",
+            "Blues"
+          ],
+          [
+            "Alan_Frew",
+            "background",
+            "\"solo_singer\""
+          ]
+        ],
+        "distances": [
+          0.6953852326145802,
+          0.862343084186809,
+          0.819009090517524,
+          1.081509571119505
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Rock_music",
+          "Aaron_North"
+        ],
+        "facts": [
+          [
+            "Aaron_North",
+            "genre",
+            "Rock_music"
+          ],
+          [
+            "Rock_music",
+            "musicFusionGenre",
+            "Bhangra_(music)"
+          ],
+          [
+            "Rock_music",
+            "stylisticOrigin",
+            "Blues"
+          ],
+          [
+            "Aaron_North",
+            "background",
+            "\"solo_singer\""
+          ]
+        ],
+        "distances": [
+          0.6953852326145802,
+          0.862343084186809,
+          0.819009090517524,
+          1.081509571119505
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W044",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Rhythm_and_blues",
+        "Ahmet_Ertegun"
+      ],
+      "distances": [
+        0.6955466572670037,
+        1.1346201187840734,
+        1.1056946971741657,
+        1.0134886353678443
+      ],
+      "facts": [
+        [
+          "Ahmet_Ertegun",
+          "genre",
+          "Rhythm_and_blues"
+        ],
+        [
+          "Rhythm_and_blues",
+          "derivative",
+          "Disco"
+        ],
+        [
+          "Rhythm_and_blues",
+          "stylisticOrigin",
+          "Blues"
+        ],
+        [
+          "Ahmet_Ertegun",
+          "deathPlace",
+          "United_States"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Rhythm_and_blues",
+        "Fuerte_(song)"
+      ],
+      "facts": [
+        [
+          "Fuerte_(song)",
+          "genre",
+          "Rhythm_and_blues"
+        ],
+        [
+          "Rhythm_and_blues",
+          "derivative",
+          "Disco"
+        ],
+        [
+          "Rhythm_and_blues",
+          "stylisticOrigin",
+          "Blues"
+        ],
+        [
+          "Fuerte_(song)",
+          "recordedIn",
+          "United_States"
+        ]
+      ],
+      "distances": [
+        0.6955466572670037,
+        1.1346201187840734,
+        1.1056946971741657,
+        0.9818112123046139
+      ]
+    },
+    "pair_only": {
+      "status": "dominated",
+      "best_gold": {
+        "pair": [
+          "Rhythm_and_blues",
+          "Ahmet_Ertegun"
+        ],
+        "facts": [
+          [
+            "Ahmet_Ertegun",
+            "genre",
+            "Rhythm_and_blues"
+          ],
+          [
+            "Rhythm_and_blues",
+            "derivative",
+            "Disco"
+          ],
+          [
+            "Rhythm_and_blues",
+            "stylisticOrigin",
+            "Blues"
+          ],
+          [
+            "Ahmet_Ertegun",
+            "deathPlace",
+            "United_States"
+          ]
+        ],
+        "distances": [
+          0.6955466572670037,
+          1.1346201187840734,
+          1.1056946971741657,
+          1.0134886353678443
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Rhythm_and_blues",
+          "Fuerte_(song)"
+        ],
+        "facts": [
+          [
+            "Fuerte_(song)",
+            "genre",
+            "Rhythm_and_blues"
+          ],
+          [
+            "Rhythm_and_blues",
+            "derivative",
+            "Disco"
+          ],
+          [
+            "Rhythm_and_blues",
+            "stylisticOrigin",
+            "Blues"
+          ],
+          [
+            "Fuerte_(song)",
+            "recordedIn",
+            "United_States"
+          ]
+        ],
+        "distances": [
+          0.6955466572670037,
+          1.1346201187840734,
+          1.1056946971741657,
+          0.9818112123046139
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W046",
+    "group": "validation",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Atlanta_Falcons",
+        "Akeem_Dent"
+      ],
+      "distances": [
+        0.789333636845496,
+        0.7372516537217989,
+        0.7420881104427094,
+        0.9681430884408253
+      ],
+      "facts": [
+        [
+          "Akeem_Dent",
+          "debutTeam",
+          "Atlanta_Falcons"
+        ],
+        [
+          "Atlanta_Falcons",
+          "city",
+          "Atlanta"
+        ],
+        [
+          "Atlanta_Falcons",
+          "owner",
+          "Arthur_Blank"
+        ],
+        [
+          "Akeem_Dent",
+          "formerTeam",
+          "Houston_Texans"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Atlanta_Falcons",
+        "Antone_Smith"
+      ],
+      "facts": [
+        [
+          "Antone_Smith",
+          "debutTeam",
+          "Atlanta_Falcons"
+        ],
+        [
+          "Atlanta_Falcons",
+          "city",
+          "Atlanta"
+        ],
+        [
+          "Atlanta_Falcons",
+          "owner",
+          "Arthur_Blank"
+        ],
+        [
+          "Antone_Smith",
+          "formerTeam",
+          "Houston_Texans"
+        ]
+      ],
+      "distances": [
+        0.789333636845496,
+        0.7372516537217989,
+        0.7420881104427094,
+        0.9681430884408253
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Atlanta_Falcons",
+          "Akeem_Dent"
+        ],
+        "facts": [
+          [
+            "Akeem_Dent",
+            "debutTeam",
+            "Atlanta_Falcons"
+          ],
+          [
+            "Atlanta_Falcons",
+            "city",
+            "Atlanta"
+          ],
+          [
+            "Atlanta_Falcons",
+            "owner",
+            "Arthur_Blank"
+          ],
+          [
+            "Akeem_Dent",
+            "formerTeam",
+            "Houston_Texans"
+          ]
+        ],
+        "distances": [
+          0.789333636845496,
+          0.7372516537217989,
+          0.7420881104427094,
+          0.9681430884408253
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Atlanta_Falcons",
+          "Antone_Smith"
+        ],
+        "facts": [
+          [
+            "Antone_Smith",
+            "debutTeam",
+            "Atlanta_Falcons"
+          ],
+          [
+            "Atlanta_Falcons",
+            "city",
+            "Atlanta"
+          ],
+          [
+            "Atlanta_Falcons",
+            "owner",
+            "Arthur_Blank"
+          ],
+          [
+            "Antone_Smith",
+            "formerTeam",
+            "Houston_Texans"
+          ]
+        ],
+        "distances": [
+          0.789333636845496,
+          0.7372516537217989,
+          0.7420881104427094,
+          0.9681430884408253
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W047",
+    "group": "validation",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Malaysia",
+        "Asam_pedas"
+      ],
+      "distances": [
+        0.9308493911009256,
+        0.6269194216596897,
+        0.6207793057591534,
+        0.8392676218164012
+      ],
+      "facts": [
+        [
+          "Asam_pedas",
+          "country",
+          "Malaysia"
+        ],
+        [
+          "Malaysia",
+          "capital",
+          "Kuala_Lumpur"
+        ],
+        [
+          "Malaysia",
+          "ethnicGroup",
+          "Malaysian_Indian"
+        ],
+        [
+          "Asam_pedas",
+          "region",
+          "Malay_Peninsula"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Malaysia",
+        "Tempoyak"
+      ],
+      "facts": [
+        [
+          "Tempoyak",
+          "country",
+          "Malaysia"
+        ],
+        [
+          "Malaysia",
+          "capital",
+          "Kuala_Lumpur"
+        ],
+        [
+          "Malaysia",
+          "ethnicGroup",
+          "Malaysian_Indian"
+        ],
+        [
+          "Tempoyak",
+          "region",
+          "Malay_Peninsula"
+        ]
+      ],
+      "distances": [
+        0.9308493911009256,
+        0.6269194216596897,
+        0.6207793057591534,
+        0.8392676218164012
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Malaysia",
+          "Asam_pedas"
+        ],
+        "facts": [
+          [
+            "Asam_pedas",
+            "country",
+            "Malaysia"
+          ],
+          [
+            "Malaysia",
+            "capital",
+            "Kuala_Lumpur"
+          ],
+          [
+            "Malaysia",
+            "ethnicGroup",
+            "Malaysian_Indian"
+          ],
+          [
+            "Asam_pedas",
+            "region",
+            "Malay_Peninsula"
+          ]
+        ],
+        "distances": [
+          0.9308493911009256,
+          0.6269194216596897,
+          0.6207793057591534,
+          0.8392676218164012
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Malaysia",
+          "Tempoyak"
+        ],
+        "facts": [
+          [
+            "Tempoyak",
+            "country",
+            "Malaysia"
+          ],
+          [
+            "Malaysia",
+            "capital",
+            "Kuala_Lumpur"
+          ],
+          [
+            "Malaysia",
+            "ethnicGroup",
+            "Malaysian_Indian"
+          ],
+          [
+            "Tempoyak",
+            "region",
+            "Malay_Peninsula"
+          ]
+        ],
+        "distances": [
+          0.9308493911009256,
+          0.6269194216596897,
+          0.6207793057591534,
+          0.8392676218164012
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W048",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Auburn,_Alabama",
+        "Lee_County,_Alabama"
+      ],
+      "distances": [
+        1.1320944253104106,
+        0.83890601746614,
+        1.1846396983330578,
+        0.8499478071681655
+      ],
+      "facts": [
+        [
+          "Auburn,_Alabama",
+          "isPartOf",
+          "Lee_County,_Alabama"
+        ],
+        [
+          "Auburn,_Alabama",
+          "country",
+          "United_States"
+        ],
+        [
+          "Auburn,_Alabama",
+          "isPartOf",
+          "Alabama"
+        ],
+        [
+          "Lee_County,_Alabama",
+          "countySeat",
+          "Opelika,_Alabama"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Auburn,_Alabama",
+        "Lee_County,_Alabama"
+      ],
+      "facts": [
+        [
+          "Auburn,_Alabama",
+          "subdivisionName",
+          "Lee_County,_Alabama"
+        ],
+        [
+          "Auburn,_Alabama",
+          "country",
+          "United_States"
+        ],
+        [
+          "Auburn,_Alabama",
+          "isPartOf",
+          "Alabama"
+        ],
+        [
+          "Lee_County,_Alabama",
+          "countySeat",
+          "Opelika,_Alabama"
+        ]
+      ],
+      "distances": [
+        1.0592051637157756,
+        0.83890601746614,
+        1.1846396983330578,
+        0.8499478071681655
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Auburn,_Alabama",
+          "Lee_County,_Alabama"
+        ],
+        "facts": [
+          [
+            "Auburn,_Alabama",
+            "subdivisionName",
+            "Lee_County,_Alabama"
+          ],
+          [
+            "Auburn,_Alabama",
+            "country",
+            "United_States"
+          ],
+          [
+            "Auburn,_Alabama",
+            "subdivisionName",
+            "Alabama"
+          ],
+          [
+            "Lee_County,_Alabama",
+            "countySeat",
+            "Opelika,_Alabama"
+          ]
+        ],
+        "distances": [
+          1.0592051637157756,
+          0.83890601746614,
+          1.1625262882992962,
+          0.8499478071681655
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Beauregard,_Alabama",
+          "Lee_County,_Alabama"
+        ],
+        "facts": [
+          [
+            "Beauregard,_Alabama",
+            "subdivisionName",
+            "Lee_County,_Alabama"
+          ],
+          [
+            "Beauregard,_Alabama",
+            "country",
+            "United_States"
+          ],
+          [
+            "Beauregard,_Alabama",
+            "subdivisionName",
+            "Alabama"
+          ],
+          [
+            "Lee_County,_Alabama",
+            "countySeat",
+            "Opelika,_Alabama"
+          ]
+        ],
+        "distances": [
+          1.0592051637157756,
+          0.83890601746614,
+          1.1625262882992962,
+          0.8499478071681655
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W052",
+    "group": "validation",
+    "status": "equal",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Abdul_Taib_Mahmud",
+        "Adenan_Satem"
+      ],
+      "distances": [
+        0.7659754826728119,
+        0.7733225110820454,
+        0.7710360226187956,
+        1.1460694272113385
+      ],
+      "facts": [
+        [
+          "Abdul_Taib_Mahmud",
+          "successor",
+          "Adenan_Satem"
+        ],
+        [
+          "Abdul_Taib_Mahmud",
+          "birthPlace",
+          "Kingdom_of_Sarawak"
+        ],
+        [
+          "Abdul_Taib_Mahmud",
+          "party",
+          "Parti_Pesaka_Bumiputera_Bersatu"
+        ],
+        [
+          "Adenan_Satem",
+          "almaMater",
+          "University_of_Adelaide"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Abdul_Rahman_Ya'kub",
+        "Abdul_Taib_Mahmud"
+      ],
+      "facts": [
+        [
+          "Abdul_Rahman_Ya'kub",
+          "successor",
+          "Abdul_Taib_Mahmud"
+        ],
+        [
+          "Abdul_Rahman_Ya'kub",
+          "birthPlace",
+          "Kingdom_of_Sarawak"
+        ],
+        [
+          "Abdul_Rahman_Ya'kub",
+          "party",
+          "Parti_Pesaka_Bumiputera_Bersatu"
+        ],
+        [
+          "Abdul_Taib_Mahmud",
+          "almaMater",
+          "University_of_Adelaide"
+        ]
+      ],
+      "distances": [
+        0.7659754826728119,
+        0.7733225110820454,
+        0.7710360226187956,
+        1.1460694272113385
+      ]
+    },
+    "pair_only": {
+      "status": "equal",
+      "best_gold": {
+        "pair": [
+          "Abdul_Taib_Mahmud",
+          "Adenan_Satem"
+        ],
+        "facts": [
+          [
+            "Abdul_Taib_Mahmud",
+            "successor",
+            "Adenan_Satem"
+          ],
+          [
+            "Abdul_Taib_Mahmud",
+            "birthPlace",
+            "Kingdom_of_Sarawak"
+          ],
+          [
+            "Abdul_Taib_Mahmud",
+            "party",
+            "Parti_Pesaka_Bumiputera_Bersatu"
+          ],
+          [
+            "Adenan_Satem",
+            "almaMater",
+            "University_of_Adelaide"
+          ]
+        ],
+        "distances": [
+          0.7659754826728119,
+          0.7733225110820454,
+          0.7710360226187956,
+          1.1460694272113385
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Abdul_Rahman_Ya'kub",
+          "Abdul_Taib_Mahmud"
+        ],
+        "facts": [
+          [
+            "Abdul_Rahman_Ya'kub",
+            "successor",
+            "Abdul_Taib_Mahmud"
+          ],
+          [
+            "Abdul_Rahman_Ya'kub",
+            "birthPlace",
+            "Kingdom_of_Sarawak"
+          ],
+          [
+            "Abdul_Rahman_Ya'kub",
+            "party",
+            "Parti_Pesaka_Bumiputera_Bersatu"
+          ],
+          [
+            "Abdul_Taib_Mahmud",
+            "almaMater",
+            "University_of_Adelaide"
+          ]
+        ],
+        "distances": [
+          0.7659754826728119,
+          0.7733225110820454,
+          0.7710360226187956,
+          1.1460694272113385
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W053",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Japan",
+        "Akita_Museum_of_Art"
+      ],
+      "distances": [
+        0.83890601746614,
+        0.7251341531218921,
+        0.6535619907382638,
+        0.5977478455808226
+      ],
+      "facts": [
+        [
+          "Akita_Museum_of_Art",
+          "country",
+          "Japan"
+        ],
+        [
+          "Japan",
+          "ethnicGroup",
+          "Japanese_people"
+        ],
+        [
+          "Japan",
+          "leader",
+          "Tarō_Asō"
+        ],
+        [
+          "Akita_Museum_of_Art",
+          "location",
+          "Akita,_Akita"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Japan",
+        "Akita_Castle"
+      ],
+      "facts": [
+        [
+          "Akita_Castle",
+          "location",
+          "Japan"
+        ],
+        [
+          "Japan",
+          "ethnicGroup",
+          "Japanese_people"
+        ],
+        [
+          "Japan",
+          "leader",
+          "Tarō_Asō"
+        ],
+        [
+          "Akita_Castle",
+          "location",
+          "Akita,_Akita"
+        ]
+      ],
+      "distances": [
+        0.7217311402021447,
+        0.7251341531218921,
+        0.6535619907382638,
+        0.5977478455808226
+      ]
+    },
+    "pair_only": {
+      "status": "dominated",
+      "best_gold": {
+        "pair": [
+          "Japan",
+          "Akita_Museum_of_Art"
+        ],
+        "facts": [
+          [
+            "Akita_Museum_of_Art",
+            "country",
+            "Japan"
+          ],
+          [
+            "Japan",
+            "ethnicGroup",
+            "Japanese_people"
+          ],
+          [
+            "Japan",
+            "leader",
+            "Tarō_Asō"
+          ],
+          [
+            "Akita_Museum_of_Art",
+            "location",
+            "Akita,_Akita"
+          ]
+        ],
+        "distances": [
+          0.83890601746614,
+          0.7251341531218921,
+          0.6535619907382638,
+          0.5977478455808226
+        ]
+      },
+      "alternative": {
+        "pair": [
+          "Japan",
+          "Akita_Castle"
+        ],
+        "facts": [
+          [
+            "Akita_Castle",
+            "location",
+            "Japan"
+          ],
+          [
+            "Japan",
+            "ethnicGroup",
+            "Japanese_people"
+          ],
+          [
+            "Japan",
+            "leader",
+            "Tarō_Asō"
+          ],
+          [
+            "Akita_Castle",
+            "location",
+            "Akita,_Akita"
+          ]
+        ],
+        "distances": [
+          0.7217311402021447,
+          0.7251341531218921,
+          0.6535619907382638,
+          0.5977478455808226
+        ]
+      },
+      "recovered": false
+    }
+  },
+  {
+    "id": "W054",
+    "group": "validation",
+    "status": "open",
+    "objective_exact": true,
+    "truth": {
+      "pair": [
+        "Elliot_See",
+        "University_of_Texas_at_Austin"
+      ],
+      "distances": [
+        1.120075787125871,
+        1.0134886353678443,
+        1.040054994559602,
+        0.6169879928885835
+      ],
+      "facts": [
+        [
+          "Elliot_See",
+          "almaMater",
+          "University_of_Texas_at_Austin"
+        ],
+        [
+          "Elliot_See",
+          "deathPlace",
+          "St._Louis"
+        ],
+        [
+          "Elliot_See",
+          "status",
+          "\"Deceased\""
+        ],
+        [
+          "University_of_Texas_at_Austin",
+          "affiliation",
+          "University_of_Texas_System"
+        ]
+      ]
+    },
+    "alternative": null,
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Elliot_See",
+          "University_of_Texas_at_Austin"
+        ],
+        "facts": [
+          [
+            "Elliot_See",
+            "almaMater",
+            "University_of_Texas_at_Austin"
+          ],
+          [
+            "Elliot_See",
+            "deathPlace",
+            "St._Louis"
+          ],
+          [
+            "Elliot_See",
+            "status",
+            "\"Deceased\""
+          ],
+          [
+            "University_of_Texas_at_Austin",
+            "affiliation",
+            "University_of_Texas_System"
+          ]
+        ],
+        "distances": [
+          1.120075787125871,
+          1.0134886353678443,
+          1.040054994559602,
+          0.6169879928885835
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  },
+  {
+    "id": "W056",
+    "group": "validation",
+    "status": "dominated",
+    "objective_exact": false,
+    "truth": {
+      "pair": [
+        "Greenville,_Wisconsin",
+        "Appleton_International_Airport"
+      ],
+      "distances": [
+        0.8061226574187477,
+        0.7846239097773605,
+        1.1016669257698004,
+        0.9225064071184663
+      ],
+      "facts": [
+        [
+          "Appleton_International_Airport",
+          "location",
+          "Greenville,_Wisconsin"
+        ],
+        [
+          "Greenville,_Wisconsin",
+          "country",
+          "United_States"
+        ],
+        [
+          "Greenville,_Wisconsin",
+          "isPartOf",
+          "Menasha_(town),_Wisconsin"
+        ],
+        [
+          "Appleton_International_Airport",
+          "cityServed",
+          "Appleton,_Wisconsin"
+        ]
+      ]
+    },
+    "alternative": {
+      "pair": [
+        "Greenville,_Wisconsin",
+        "Appleton_International_Airport"
+      ],
+      "facts": [
+        [
+          "Appleton_International_Airport",
+          "location",
+          "Greenville,_Wisconsin"
+        ],
+        [
+          "Greenville,_Wisconsin",
+          "country",
+          "United_States"
+        ],
+        [
+          "Greenville,_Wisconsin",
+          "subdivisionName",
+          "Menasha_(town),_Wisconsin"
+        ],
+        [
+          "Appleton_International_Airport",
+          "cityServed",
+          "Appleton,_Wisconsin"
+        ]
+      ],
+      "distances": [
+        0.8061226574187477,
+        0.7846239097773605,
+        1.061814928786163,
+        0.9225064071184663
+      ]
+    },
+    "pair_only": {
+      "status": "open",
+      "best_gold": {
+        "pair": [
+          "Greenville,_Wisconsin",
+          "Appleton_International_Airport"
+        ],
+        "facts": [
+          [
+            "Appleton_International_Airport",
+            "location",
+            "Greenville,_Wisconsin"
+          ],
+          [
+            "Greenville,_Wisconsin",
+            "country",
+            "United_States"
+          ],
+          [
+            "Greenville,_Wisconsin",
+            "subdivisionName",
+            "Menasha_(town),_Wisconsin"
+          ],
+          [
+            "Appleton_International_Airport",
+            "city",
+            "Appleton,_Wisconsin"
+          ]
+        ],
+        "distances": [
+          0.8061226574187477,
+          0.7846239097773605,
+          1.061814928786163,
+          0.7857814595997232
+        ]
+      },
+      "alternative": null,
+      "recovered": true
+    }
+  }
+]

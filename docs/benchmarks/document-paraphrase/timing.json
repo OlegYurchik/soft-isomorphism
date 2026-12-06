@@ -1,0 +1,875 @@
+{
+  "preencoded_strings": 545,
+  "unique_phrase_property_distances": 291,
+  "queries": [
+    {
+      "id": "W000",
+      "pool": "blind",
+      "enumerate_ns": 103733,
+      "times_ns": {
+        "sum": 1183,
+        "maximum": 1756,
+        "regret": 2431,
+        "simgrag_adapter_and_search": 178906623
+      }
+    },
+    {
+      "id": "W000",
+      "pool": "contrast",
+      "enumerate_ns": 30767,
+      "times_ns": {
+        "sum": 1128,
+        "maximum": 1685,
+        "regret": 2392,
+        "simgrag_adapter_and_search": 3854090
+      }
+    },
+    {
+      "id": "W001",
+      "pool": "blind",
+      "enumerate_ns": 40756,
+      "times_ns": {
+        "sum": 1079,
+        "maximum": 1542,
+        "regret": 2229,
+        "simgrag_adapter_and_search": 2715652
+      }
+    },
+    {
+      "id": "W001",
+      "pool": "contrast",
+      "enumerate_ns": 23203,
+      "times_ns": {
+        "sum": 987,
+        "maximum": 1434,
+        "regret": 2230,
+        "simgrag_adapter_and_search": 3078911
+      }
+    },
+    {
+      "id": "W002",
+      "pool": "blind",
+      "enumerate_ns": 46058,
+      "times_ns": {
+        "sum": 943,
+        "maximum": 1564,
+        "regret": 2122,
+        "simgrag_adapter_and_search": 2837176
+      }
+    },
+    {
+      "id": "W002",
+      "pool": "contrast",
+      "enumerate_ns": 25379,
+      "times_ns": {
+        "sum": 1076,
+        "maximum": 1610,
+        "regret": 2340,
+        "simgrag_adapter_and_search": 2999773
+      }
+    },
+    {
+      "id": "W003",
+      "pool": "blind",
+      "enumerate_ns": 32525,
+      "times_ns": {
+        "sum": 1008,
+        "maximum": 1618,
+        "regret": 2395,
+        "simgrag_adapter_and_search": 2820930
+      }
+    },
+    {
+      "id": "W003",
+      "pool": "contrast",
+      "enumerate_ns": 26495,
+      "times_ns": {
+        "sum": 1031,
+        "maximum": 1598,
+        "regret": 2414,
+        "simgrag_adapter_and_search": 4014817
+      }
+    },
+    {
+      "id": "W004",
+      "pool": "blind",
+      "enumerate_ns": 42747,
+      "times_ns": {
+        "sum": 1038,
+        "maximum": 1613,
+        "regret": 2390,
+        "simgrag_adapter_and_search": 2629966
+      }
+    },
+    {
+      "id": "W004",
+      "pool": "contrast",
+      "enumerate_ns": 27901,
+      "times_ns": {
+        "sum": 1028,
+        "maximum": 1586,
+        "regret": 2405,
+        "simgrag_adapter_and_search": 3236668
+      }
+    },
+    {
+      "id": "W005",
+      "pool": "blind",
+      "enumerate_ns": 61232,
+      "times_ns": {
+        "sum": 1075,
+        "maximum": 1656,
+        "regret": 2344,
+        "simgrag_adapter_and_search": 2648184
+      }
+    },
+    {
+      "id": "W005",
+      "pool": "contrast",
+      "enumerate_ns": 23795,
+      "times_ns": {
+        "sum": 1081,
+        "maximum": 1623,
+        "regret": 2327,
+        "simgrag_adapter_and_search": 4586677
+      }
+    },
+    {
+      "id": "W006",
+      "pool": "blind",
+      "enumerate_ns": 36089,
+      "times_ns": {
+        "sum": 975,
+        "maximum": 1577,
+        "regret": 2236,
+        "simgrag_adapter_and_search": 2615030
+      }
+    },
+    {
+      "id": "W006",
+      "pool": "contrast",
+      "enumerate_ns": 23665,
+      "times_ns": {
+        "sum": 1029,
+        "maximum": 1564,
+        "regret": 2331,
+        "simgrag_adapter_and_search": 2771682
+      }
+    },
+    {
+      "id": "W007",
+      "pool": "blind",
+      "enumerate_ns": 56167,
+      "times_ns": {
+        "sum": 1159,
+        "maximum": 2397,
+        "regret": 3165,
+        "simgrag_adapter_and_search": 3672622
+      }
+    },
+    {
+      "id": "W008",
+      "pool": "blind",
+      "enumerate_ns": 69344,
+      "times_ns": {
+        "sum": 1356,
+        "maximum": 3320,
+        "regret": 4169,
+        "simgrag_adapter_and_search": 4102158
+      }
+    },
+    {
+      "id": "W009",
+      "pool": "blind",
+      "enumerate_ns": 57784,
+      "times_ns": {
+        "sum": 978,
+        "maximum": 1559,
+        "regret": 2265,
+        "simgrag_adapter_and_search": 3637332
+      }
+    },
+    {
+      "id": "W011",
+      "pool": "blind",
+      "enumerate_ns": 139157,
+      "times_ns": {
+        "sum": 1051,
+        "maximum": 1631,
+        "regret": 2488,
+        "simgrag_adapter_and_search": 6763464
+      }
+    },
+    {
+      "id": "W012",
+      "pool": "blind",
+      "enumerate_ns": 472629,
+      "times_ns": {
+        "sum": 10789,
+        "maximum": 52043,
+        "regret": 60447,
+        "simgrag_adapter_and_search": 4358022
+      }
+    },
+    {
+      "id": "W014",
+      "pool": "blind",
+      "enumerate_ns": 63505,
+      "times_ns": {
+        "sum": 1141,
+        "maximum": 1878,
+        "regret": 2684,
+        "simgrag_adapter_and_search": 3701871
+      }
+    },
+    {
+      "id": "W015",
+      "pool": "blind",
+      "enumerate_ns": 184848,
+      "times_ns": {
+        "sum": 1096,
+        "maximum": 1722,
+        "regret": 2572,
+        "simgrag_adapter_and_search": 5515782
+      }
+    },
+    {
+      "id": "W016",
+      "pool": "blind",
+      "enumerate_ns": 49476,
+      "times_ns": {
+        "sum": 1044,
+        "maximum": 1664,
+        "regret": 2373,
+        "simgrag_adapter_and_search": 3581129
+      }
+    },
+    {
+      "id": "W019",
+      "pool": "blind",
+      "enumerate_ns": 60808,
+      "times_ns": {
+        "sum": 1057,
+        "maximum": 1621,
+        "regret": 2481,
+        "simgrag_adapter_and_search": 3868802
+      }
+    },
+    {
+      "id": "W020",
+      "pool": "blind",
+      "enumerate_ns": 50338,
+      "times_ns": {
+        "sum": 1148,
+        "maximum": 1562,
+        "regret": 2421,
+        "simgrag_adapter_and_search": 3807766
+      }
+    },
+    {
+      "id": "W021",
+      "pool": "blind",
+      "enumerate_ns": 53230,
+      "times_ns": {
+        "sum": 1074,
+        "maximum": 1723,
+        "regret": 2470,
+        "simgrag_adapter_and_search": 3848158
+      }
+    },
+    {
+      "id": "W022",
+      "pool": "blind",
+      "enumerate_ns": 40545,
+      "times_ns": {
+        "sum": 947,
+        "maximum": 1476,
+        "regret": 2257,
+        "simgrag_adapter_and_search": 3729604
+      }
+    },
+    {
+      "id": "W023",
+      "pool": "blind",
+      "enumerate_ns": 26966,
+      "times_ns": {
+        "sum": 1350,
+        "maximum": 3038,
+        "regret": 4054,
+        "simgrag_adapter_and_search": 3215866
+      }
+    },
+    {
+      "id": "W024",
+      "pool": "blind",
+      "enumerate_ns": 414291,
+      "times_ns": {
+        "sum": 9965,
+        "maximum": 49111,
+        "regret": 54990,
+        "simgrag_adapter_and_search": 4685629
+      }
+    },
+    {
+      "id": "W025",
+      "pool": "blind",
+      "enumerate_ns": 292535,
+      "times_ns": {
+        "sum": 10829,
+        "maximum": 51790,
+        "regret": 59750,
+        "simgrag_adapter_and_search": 5338997
+      }
+    },
+    {
+      "id": "W027",
+      "pool": "blind",
+      "enumerate_ns": 90520,
+      "times_ns": {
+        "sum": 1075,
+        "maximum": 1648,
+        "regret": 2432,
+        "simgrag_adapter_and_search": 4092826
+      }
+    },
+    {
+      "id": "W028",
+      "pool": "blind",
+      "enumerate_ns": 169156,
+      "times_ns": {
+        "sum": 3890,
+        "maximum": 16939,
+        "regret": 19501,
+        "simgrag_adapter_and_search": 4116193
+      }
+    },
+    {
+      "id": "W029",
+      "pool": "blind",
+      "enumerate_ns": 380225,
+      "times_ns": {
+        "sum": 10659,
+        "maximum": 50832,
+        "regret": 58668,
+        "simgrag_adapter_and_search": 4371612
+      }
+    },
+    {
+      "id": "W030",
+      "pool": "blind",
+      "enumerate_ns": 47566,
+      "times_ns": {
+        "sum": 1109,
+        "maximum": 1663,
+        "regret": 2435,
+        "simgrag_adapter_and_search": 2753981
+      }
+    },
+    {
+      "id": "W032",
+      "pool": "blind",
+      "enumerate_ns": 430054,
+      "times_ns": {
+        "sum": 10951,
+        "maximum": 51663,
+        "regret": 59256,
+        "simgrag_adapter_and_search": 3171811
+      }
+    },
+    {
+      "id": "W034",
+      "pool": "blind",
+      "enumerate_ns": 78098,
+      "times_ns": {
+        "sum": 1263,
+        "maximum": 2593,
+        "regret": 3553,
+        "simgrag_adapter_and_search": 3104553
+      }
+    },
+    {
+      "id": "W037",
+      "pool": "blind",
+      "enumerate_ns": 47640,
+      "times_ns": {
+        "sum": 1121,
+        "maximum": 1668,
+        "regret": 2465,
+        "simgrag_adapter_and_search": 2805884
+      }
+    },
+    {
+      "id": "W038",
+      "pool": "blind",
+      "enumerate_ns": 46534,
+      "times_ns": {
+        "sum": 1125,
+        "maximum": 1794,
+        "regret": 2553,
+        "simgrag_adapter_and_search": 2851794
+      }
+    },
+    {
+      "id": "W039",
+      "pool": "blind",
+      "enumerate_ns": 59503,
+      "times_ns": {
+        "sum": 1403,
+        "maximum": 2632,
+        "regret": 3475,
+        "simgrag_adapter_and_search": 2896002
+      }
+    },
+    {
+      "id": "W040",
+      "pool": "blind",
+      "enumerate_ns": 34940,
+      "times_ns": {
+        "sum": 1041,
+        "maximum": 1617,
+        "regret": 2417,
+        "simgrag_adapter_and_search": 2961329
+      }
+    },
+    {
+      "id": "W041",
+      "pool": "blind",
+      "enumerate_ns": 259971,
+      "times_ns": {
+        "sum": 7746,
+        "maximum": 35457,
+        "regret": 40462,
+        "simgrag_adapter_and_search": 4313068
+      }
+    },
+    {
+      "id": "W044",
+      "pool": "blind",
+      "enumerate_ns": 389099,
+      "times_ns": {
+        "sum": 10476,
+        "maximum": 51740,
+        "regret": 58113,
+        "simgrag_adapter_and_search": 16748510
+      }
+    },
+    {
+      "id": "W046",
+      "pool": "blind",
+      "enumerate_ns": 287602,
+      "times_ns": {
+        "sum": 6340,
+        "maximum": 28281,
+        "regret": 32136,
+        "simgrag_adapter_and_search": 3447529
+      }
+    },
+    {
+      "id": "W047",
+      "pool": "blind",
+      "enumerate_ns": 60363,
+      "times_ns": {
+        "sum": 1330,
+        "maximum": 2775,
+        "regret": 3589,
+        "simgrag_adapter_and_search": 3723874
+      }
+    },
+    {
+      "id": "W048",
+      "pool": "blind",
+      "enumerate_ns": 175454,
+      "times_ns": {
+        "sum": 1104,
+        "maximum": 1725,
+        "regret": 2444,
+        "simgrag_adapter_and_search": 9724588
+      }
+    },
+    {
+      "id": "W052",
+      "pool": "blind",
+      "enumerate_ns": 79706,
+      "times_ns": {
+        "sum": 1373,
+        "maximum": 3383,
+        "regret": 4413,
+        "simgrag_adapter_and_search": 2819916
+      }
+    },
+    {
+      "id": "W053",
+      "pool": "blind",
+      "enumerate_ns": 326447,
+      "times_ns": {
+        "sum": 7895,
+        "maximum": 37074,
+        "regret": 41820,
+        "simgrag_adapter_and_search": 2863342
+      }
+    },
+    {
+      "id": "W054",
+      "pool": "blind",
+      "enumerate_ns": 55290,
+      "times_ns": {
+        "sum": 1437,
+        "maximum": 2296,
+        "regret": 3210,
+        "simgrag_adapter_and_search": 2441767
+      }
+    },
+    {
+      "id": "W056",
+      "pool": "blind",
+      "enumerate_ns": 137524,
+      "times_ns": {
+        "sum": 1794,
+        "maximum": 4281,
+        "regret": 5436,
+        "simgrag_adapter_and_search": 3846917
+      }
+    },
+    {
+      "id": "O16049167",
+      "pool": "blind",
+      "enumerate_ns": 10877,
+      "times_ns": {
+        "sum": 192,
+        "maximum": 170,
+        "regret": 172,
+        "simgrag_adapter_and_search": 2256
+      }
+    },
+    {
+      "id": "O267542",
+      "pool": "blind",
+      "enumerate_ns": 3933,
+      "times_ns": {
+        "sum": 193,
+        "maximum": 177,
+        "regret": 195,
+        "simgrag_adapter_and_search": 1023
+      }
+    },
+    {
+      "id": "O40066102",
+      "pool": "blind",
+      "enumerate_ns": 2925,
+      "times_ns": {
+        "sum": 183,
+        "maximum": 175,
+        "regret": 184,
+        "simgrag_adapter_and_search": 793
+      }
+    },
+    {
+      "id": "O9383611",
+      "pool": "blind",
+      "enumerate_ns": 2471,
+      "times_ns": {
+        "sum": 204,
+        "maximum": 183,
+        "regret": 186,
+        "simgrag_adapter_and_search": 687
+      }
+    },
+    {
+      "id": "O29662654",
+      "pool": "blind",
+      "enumerate_ns": 2354,
+      "times_ns": {
+        "sum": 183,
+        "maximum": 175,
+        "regret": 182,
+        "simgrag_adapter_and_search": 651
+      }
+    },
+    {
+      "id": "O40686574",
+      "pool": "blind",
+      "enumerate_ns": 2575,
+      "times_ns": {
+        "sum": 185,
+        "maximum": 172,
+        "regret": 174,
+        "simgrag_adapter_and_search": 585
+      }
+    },
+    {
+      "id": "O38878621",
+      "pool": "blind",
+      "enumerate_ns": 2382,
+      "times_ns": {
+        "sum": 176,
+        "maximum": 174,
+        "regret": 174,
+        "simgrag_adapter_and_search": 670
+      }
+    },
+    {
+      "id": "O19178886",
+      "pool": "blind",
+      "enumerate_ns": 2273,
+      "times_ns": {
+        "sum": 175,
+        "maximum": 175,
+        "regret": 178,
+        "simgrag_adapter_and_search": 654
+      }
+    },
+    {
+      "id": "O10063319",
+      "pool": "blind",
+      "enumerate_ns": 2902,
+      "times_ns": {
+        "sum": 188,
+        "maximum": 179,
+        "regret": 181,
+        "simgrag_adapter_and_search": 669
+      }
+    },
+    {
+      "id": "O3103340",
+      "pool": "blind",
+      "enumerate_ns": 3454,
+      "times_ns": {
+        "sum": 194,
+        "maximum": 176,
+        "regret": 172,
+        "simgrag_adapter_and_search": 573
+      }
+    },
+    {
+      "id": "O15213337",
+      "pool": "blind",
+      "enumerate_ns": 2703,
+      "times_ns": {
+        "sum": 165,
+        "maximum": 175,
+        "regret": 175,
+        "simgrag_adapter_and_search": 623
+      }
+    },
+    {
+      "id": "O59212",
+      "pool": "blind",
+      "enumerate_ns": 2384,
+      "times_ns": {
+        "sum": 176,
+        "maximum": 174,
+        "regret": 173,
+        "simgrag_adapter_and_search": 550
+      }
+    },
+    {
+      "id": "O25970205",
+      "pool": "blind",
+      "enumerate_ns": 2526,
+      "times_ns": {
+        "sum": 172,
+        "maximum": 173,
+        "regret": 174,
+        "simgrag_adapter_and_search": 542
+      }
+    },
+    {
+      "id": "O153851",
+      "pool": "blind",
+      "enumerate_ns": 5238,
+      "times_ns": {
+        "sum": 189,
+        "maximum": 188,
+        "regret": 196,
+        "simgrag_adapter_and_search": 2546996
+      }
+    },
+    {
+      "id": "O25835167",
+      "pool": "blind",
+      "enumerate_ns": 7659,
+      "times_ns": {
+        "sum": 186,
+        "maximum": 172,
+        "regret": 177,
+        "simgrag_adapter_and_search": 1572
+      }
+    },
+    {
+      "id": "O46925",
+      "pool": "blind",
+      "enumerate_ns": 3367,
+      "times_ns": {
+        "sum": 222,
+        "maximum": 187,
+        "regret": 196,
+        "simgrag_adapter_and_search": 966
+      }
+    },
+    {
+      "id": "O201290",
+      "pool": "blind",
+      "enumerate_ns": 8367,
+      "times_ns": {
+        "sum": 239,
+        "maximum": 184,
+        "regret": 194,
+        "simgrag_adapter_and_search": 753
+      }
+    },
+    {
+      "id": "O14101419",
+      "pool": "blind",
+      "enumerate_ns": 2665,
+      "times_ns": {
+        "sum": 186,
+        "maximum": 177,
+        "regret": 174,
+        "simgrag_adapter_and_search": 629
+      }
+    },
+    {
+      "id": "O16014039",
+      "pool": "blind",
+      "enumerate_ns": 2494,
+      "times_ns": {
+        "sum": 187,
+        "maximum": 180,
+        "regret": 178,
+        "simgrag_adapter_and_search": 665
+      }
+    },
+    {
+      "id": "O926931",
+      "pool": "blind",
+      "enumerate_ns": 2352,
+      "times_ns": {
+        "sum": 187,
+        "maximum": 178,
+        "regret": 172,
+        "simgrag_adapter_and_search": 540
+      }
+    },
+    {
+      "id": "O15893057",
+      "pool": "blind",
+      "enumerate_ns": 2388,
+      "times_ns": {
+        "sum": 178,
+        "maximum": 174,
+        "regret": 172,
+        "simgrag_adapter_and_search": 656
+      }
+    },
+    {
+      "id": "O5227314",
+      "pool": "blind",
+      "enumerate_ns": 7010,
+      "times_ns": {
+        "sum": 176,
+        "maximum": 180,
+        "regret": 175,
+        "simgrag_adapter_and_search": 2363805
+      }
+    },
+    {
+      "id": "O9873073",
+      "pool": "blind",
+      "enumerate_ns": 7087,
+      "times_ns": {
+        "sum": 165,
+        "maximum": 151,
+        "regret": 158,
+        "simgrag_adapter_and_search": 1625
+      }
+    },
+    {
+      "id": "O1839316",
+      "pool": "blind",
+      "enumerate_ns": 3337,
+      "times_ns": {
+        "sum": 145,
+        "maximum": 151,
+        "regret": 153,
+        "simgrag_adapter_and_search": 701
+      }
+    },
+    {
+      "id": "O13673464",
+      "pool": "blind",
+      "enumerate_ns": 2422,
+      "times_ns": {
+        "sum": 145,
+        "maximum": 137,
+        "regret": 153,
+        "simgrag_adapter_and_search": 631
+      }
+    },
+    {
+      "id": "O11857730",
+      "pool": "blind",
+      "enumerate_ns": 7473,
+      "times_ns": {
+        "sum": 190,
+        "maximum": 141,
+        "regret": 142,
+        "simgrag_adapter_and_search": 2210498
+      }
+    },
+    {
+      "id": "O2840555",
+      "pool": "blind",
+      "enumerate_ns": 6247,
+      "times_ns": {
+        "sum": 157,
+        "maximum": 145,
+        "regret": 142,
+        "simgrag_adapter_and_search": 1369
+      }
+    },
+    {
+      "id": "O1984896",
+      "pool": "blind",
+      "enumerate_ns": 6243,
+      "times_ns": {
+        "sum": 146,
+        "maximum": 130,
+        "regret": 134,
+        "simgrag_adapter_and_search": 2125926
+      }
+    },
+    {
+      "id": "O6537283",
+      "pool": "blind",
+      "enumerate_ns": 7076,
+      "times_ns": {
+        "sum": 161,
+        "maximum": 145,
+        "regret": 145,
+        "simgrag_adapter_and_search": 1543
+      }
+    },
+    {
+      "id": "O15012549",
+      "pool": "blind",
+      "enumerate_ns": 3423,
+      "times_ns": {
+        "sum": 155,
+        "maximum": 150,
+        "regret": 156,
+        "simgrag_adapter_and_search": 812
+      }
+    },
+    {
+      "id": "O1758494",
+      "pool": "blind",
+      "enumerate_ns": 2425,
+      "times_ns": {
+        "sum": 140,
+        "maximum": 135,
+        "regret": 139,
+        "simgrag_adapter_and_search": 620
+      }
+    }
+  ]
+}

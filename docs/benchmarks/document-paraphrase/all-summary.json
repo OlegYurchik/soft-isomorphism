@@ -1,0 +1,513 @@
+{
+  "seven/blind": {
+    "n": 7,
+    "selected_gold": 7,
+    "directed_gold": 7,
+    "topology_pairs": 7,
+    "entries": 15184,
+    "headers": 715,
+    "componentwise_optimum": 7,
+    "empty_directed": 0,
+    "componentwise_tie": 0,
+    "timeouts": 0,
+    "full_directed_pairs": 7,
+    "property_comparisons": 35,
+    "simgrag_top3": 7,
+    "sum": {
+      "full": 7
+    },
+    "sum_meaning": {
+      "supported": 7
+    },
+    "maximum": {
+      "full": 7
+    },
+    "maximum_meaning": {
+      "supported": 7
+    },
+    "regret": {
+      "full": 7
+    },
+    "regret_meaning": {
+      "supported": 7
+    },
+    "simgrag": {
+      "full": 7
+    },
+    "simgrag_meaning": {
+      "supported": 7
+    },
+    "simgrag_where_regret_answered": {
+      "supported": 7
+    },
+    "simgrag_where_regret_abstained": {},
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    }
+  },
+  "test/blind": {
+    "n": 15,
+    "selected_gold": 15,
+    "directed_gold": 15,
+    "topology_pairs": 1144,
+    "entries": 946604,
+    "headers": 3653,
+    "componentwise_optimum": 15,
+    "empty_directed": 0,
+    "componentwise_tie": 6,
+    "timeouts": 0,
+    "full_directed_pairs": 869,
+    "property_comparisons": 4507,
+    "simgrag_top3": 9,
+    "sum": {
+      "abstain": 6,
+      "full": 6,
+      "gold_other_evidence": 3
+    },
+    "sum_meaning": {
+      "abstain": 6,
+      "supported": 9
+    },
+    "maximum": {
+      "abstain": 6,
+      "full": 6,
+      "gold_other_evidence": 3
+    },
+    "maximum_meaning": {
+      "abstain": 6,
+      "supported": 9
+    },
+    "regret": {
+      "abstain": 6,
+      "full": 6,
+      "gold_other_evidence": 3
+    },
+    "regret_meaning": {
+      "abstain": 6,
+      "supported": 9
+    },
+    "simgrag": {
+      "other_pair_same_properties": 3,
+      "full": 7,
+      "other_pair": 2,
+      "gold_other_evidence": 3
+    },
+    "simgrag_meaning": {
+      "other_pair_same_properties": 3,
+      "supported": 10,
+      "other_pair": 2
+    },
+    "simgrag_where_regret_answered": {
+      "supported": 9
+    },
+    "simgrag_where_regret_abstained": {
+      "other_pair_same_properties": 3,
+      "supported": 1,
+      "other_pair": 2
+    },
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 1,
+      "exact_p": 1.0,
+      "different_proofs": 8
+    }
+  },
+  "evaluation/blind": {
+    "n": 34,
+    "selected_gold": 34,
+    "directed_gold": 34,
+    "topology_pairs": 14047,
+    "entries": 3071756,
+    "headers": 34532,
+    "componentwise_optimum": 32,
+    "empty_directed": 0,
+    "componentwise_tie": 14,
+    "timeouts": 0,
+    "full_directed_pairs": 11059,
+    "property_comparisons": 64781,
+    "simgrag_top3": 20,
+    "sum": {
+      "abstain": 14,
+      "full": 11,
+      "gold_other_evidence": 7,
+      "other_pair": 2
+    },
+    "sum_meaning": {
+      "abstain": 14,
+      "supported": 16,
+      "uncertain": 2,
+      "other_pair": 2
+    },
+    "maximum": {
+      "abstain": 15,
+      "full": 11,
+      "gold_other_evidence": 7,
+      "other_pair": 1
+    },
+    "maximum_meaning": {
+      "abstain": 15,
+      "supported": 16,
+      "uncertain": 2,
+      "other_pair": 1
+    },
+    "regret": {
+      "abstain": 14,
+      "full": 11,
+      "gold_other_evidence": 7,
+      "other_pair": 2
+    },
+    "regret_meaning": {
+      "abstain": 14,
+      "supported": 16,
+      "uncertain": 2,
+      "other_pair": 2
+    },
+    "simgrag": {
+      "other_pair_same_properties": 5,
+      "full": 15,
+      "other_pair": 6,
+      "gold_other_evidence": 8
+    },
+    "simgrag_meaning": {
+      "other_pair_same_properties": 5,
+      "supported": 21,
+      "other_pair": 6,
+      "uncertain": 2
+    },
+    "simgrag_where_regret_answered": {
+      "supported": 16,
+      "uncertain": 2,
+      "other_pair": 2
+    },
+    "simgrag_where_regret_abstained": {
+      "other_pair_same_properties": 5,
+      "supported": 5,
+      "other_pair": 4
+    },
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 2
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 4,
+      "exact_p": 0.125,
+      "different_proofs": 18
+    }
+  },
+  "validation/blind": {
+    "n": 19,
+    "selected_gold": 19,
+    "directed_gold": 19,
+    "topology_pairs": 12903,
+    "entries": 2125152,
+    "headers": 30879,
+    "componentwise_optimum": 17,
+    "empty_directed": 0,
+    "componentwise_tie": 8,
+    "timeouts": 0,
+    "full_directed_pairs": 10190,
+    "property_comparisons": 60274,
+    "simgrag_top3": 11,
+    "sum": {
+      "full": 5,
+      "abstain": 8,
+      "gold_other_evidence": 4,
+      "other_pair": 2
+    },
+    "sum_meaning": {
+      "supported": 7,
+      "abstain": 8,
+      "uncertain": 2,
+      "other_pair": 2
+    },
+    "maximum": {
+      "full": 5,
+      "abstain": 9,
+      "gold_other_evidence": 4,
+      "other_pair": 1
+    },
+    "maximum_meaning": {
+      "supported": 7,
+      "abstain": 9,
+      "uncertain": 2,
+      "other_pair": 1
+    },
+    "regret": {
+      "full": 5,
+      "abstain": 8,
+      "gold_other_evidence": 4,
+      "other_pair": 2
+    },
+    "regret_meaning": {
+      "supported": 7,
+      "abstain": 8,
+      "uncertain": 2,
+      "other_pair": 2
+    },
+    "simgrag": {
+      "full": 8,
+      "other_pair": 4,
+      "gold_other_evidence": 5,
+      "other_pair_same_properties": 2
+    },
+    "simgrag_meaning": {
+      "supported": 11,
+      "other_pair": 4,
+      "uncertain": 2,
+      "other_pair_same_properties": 2
+    },
+    "simgrag_where_regret_answered": {
+      "supported": 7,
+      "uncertain": 2,
+      "other_pair": 2
+    },
+    "simgrag_where_regret_abstained": {
+      "supported": 4,
+      "other_pair": 2,
+      "other_pair_same_properties": 2
+    },
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 2
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 3,
+      "exact_p": 0.25,
+      "different_proofs": 10
+    }
+  },
+  "opiec-227/blind": {
+    "n": 12,
+    "selected_gold": 0,
+    "directed_gold": 0,
+    "topology_pairs": 0,
+    "entries": 84510,
+    "headers": 336,
+    "componentwise_optimum": 0,
+    "empty_directed": 12,
+    "componentwise_tie": 0,
+    "timeouts": 0,
+    "full_directed_pairs": 0,
+    "property_comparisons": 0,
+    "simgrag_top3": 0,
+    "sum": {
+      "abstain": 12
+    },
+    "sum_meaning": {
+      "abstain": 12
+    },
+    "maximum": {
+      "abstain": 12
+    },
+    "maximum_meaning": {
+      "abstain": 12
+    },
+    "regret": {
+      "abstain": 12
+    },
+    "regret_meaning": {
+      "abstain": 12
+    },
+    "simgrag": {
+      "abstain": 12
+    },
+    "simgrag_meaning": {
+      "abstain": 12
+    },
+    "simgrag_where_regret_answered": {},
+    "simgrag_where_regret_abstained": {
+      "abstain": 12
+    },
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    }
+  },
+  "opiec/blind": {
+    "n": 31,
+    "selected_gold": 0,
+    "directed_gold": 0,
+    "topology_pairs": 7,
+    "entries": 868030,
+    "headers": 4987,
+    "componentwise_optimum": 0,
+    "empty_directed": 31,
+    "componentwise_tie": 0,
+    "timeouts": 0,
+    "full_directed_pairs": 0,
+    "property_comparisons": 0,
+    "simgrag_top3": 0,
+    "sum": {
+      "abstain": 31
+    },
+    "sum_meaning": {
+      "abstain": 31
+    },
+    "maximum": {
+      "abstain": 31
+    },
+    "maximum_meaning": {
+      "abstain": 31
+    },
+    "regret": {
+      "abstain": 31
+    },
+    "regret_meaning": {
+      "abstain": 31
+    },
+    "simgrag": {
+      "abstain": 27,
+      "other_pair": 4
+    },
+    "simgrag_meaning": {
+      "abstain": 27,
+      "other_pair": 4
+    },
+    "simgrag_where_regret_answered": {},
+    "simgrag_where_regret_abstained": {
+      "abstain": 27,
+      "other_pair": 4
+    },
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 4
+    }
+  },
+  "opiec-239/blind": {
+    "n": 19,
+    "selected_gold": 0,
+    "directed_gold": 0,
+    "topology_pairs": 7,
+    "entries": 783520,
+    "headers": 4651,
+    "componentwise_optimum": 0,
+    "empty_directed": 19,
+    "componentwise_tie": 0,
+    "timeouts": 0,
+    "full_directed_pairs": 0,
+    "property_comparisons": 0,
+    "simgrag_top3": 0,
+    "sum": {
+      "abstain": 19
+    },
+    "sum_meaning": {
+      "abstain": 19
+    },
+    "maximum": {
+      "abstain": 19
+    },
+    "maximum_meaning": {
+      "abstain": 19
+    },
+    "regret": {
+      "abstain": 19
+    },
+    "regret_meaning": {
+      "abstain": 19
+    },
+    "simgrag": {
+      "abstain": 15,
+      "other_pair": 4
+    },
+    "simgrag_meaning": {
+      "abstain": 15,
+      "other_pair": 4
+    },
+    "simgrag_where_regret_answered": {},
+    "simgrag_where_regret_abstained": {
+      "abstain": 15,
+      "other_pair": 4
+    },
+    "regret_vs_sum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_maximum": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 0
+    },
+    "regret_vs_simgrag": {
+      "gains": 0,
+      "losses": 0,
+      "exact_p": 1.0,
+      "different_proofs": 4
+    }
+  }
+}
