@@ -1,0 +1,148 @@
+{
+  "n": 96,
+  "positive": 48,
+  "negative": 48,
+  "patterns_nonempty": 96,
+  "pattern_tokens": 155639,
+  "nonempty_pools": 96,
+  "pool_facts": 21417,
+  "index_input_edges": 873912,
+  "index_seconds": 24.529905665898696,
+  "author_search_seconds": 103.94984308007406,
+  "author_reads": 619510,
+  "author_failures": {
+    "No similar nodes found for the root, too many unknown nodes": 1
+  },
+  "stars": 85,
+  "common_choice_prep_seconds": 0.24875625816639513,
+  "judge_packets": 98,
+  "judge_calls": 96,
+  "judge_tokens": 34068,
+  "arms": {
+    "simgrag": {
+      "full_true": 34,
+      "erroneous_S_false": 1,
+      "false_nonempty": 47,
+      "nonempty": 94,
+      "eligible": 0,
+      "explored_any_path": 0,
+      "path_candidates": 0,
+      "replacements": 0,
+      "changed_vs_simgrag": 0,
+      "extra_reads": 0,
+      "max_extra_reads": 0,
+      "extra_seconds": 0.0001871408603619784
+    },
+    "weak": {
+      "full_true": 34,
+      "erroneous_S_false": 1,
+      "false_nonempty": 47,
+      "nonempty": 94,
+      "eligible": 85,
+      "explored_any_path": 17,
+      "path_candidates": 107,
+      "replacements": 1,
+      "changed_vs_simgrag": 1,
+      "extra_reads": 3277,
+      "max_extra_reads": 64,
+      "extra_seconds": 0.10765989503124729
+    },
+    "role": {
+      "full_true": 34,
+      "erroneous_S_false": 1,
+      "false_nonempty": 47,
+      "nonempty": 94,
+      "eligible": 62,
+      "explored_any_path": 10,
+      "path_candidates": 31,
+      "replacements": 0,
+      "changed_vs_simgrag": 0,
+      "extra_reads": 2236,
+      "max_extra_reads": 64,
+      "extra_seconds": 0.008731735812034458
+    },
+    "random": {
+      "full_true": 34,
+      "erroneous_S_false": 1,
+      "false_nonempty": 47,
+      "nonempty": 94,
+      "eligible": 85,
+      "explored_any_path": 15,
+      "path_candidates": 116,
+      "replacements": 1,
+      "changed_vs_simgrag": 1,
+      "extra_reads": 3239,
+      "max_extra_reads": 64,
+      "extra_seconds": 0.0459840921103023
+    },
+    "uniform": {
+      "full_true": 34,
+      "erroneous_S_false": 1,
+      "false_nonempty": 47,
+      "nonempty": 94,
+      "eligible": 85,
+      "explored_any_path": 29,
+      "path_candidates": 173,
+      "replacements": 1,
+      "changed_vs_simgrag": 1,
+      "extra_reads": 4326,
+      "max_extra_reads": 64,
+      "extra_seconds": 0.07476872167899273
+    }
+  },
+  "paired": {
+    "simgrag": {
+      "wins": [],
+      "losses": [],
+      "p": 1.0,
+      "changed_evidence": 0,
+      "new_false": [],
+      "removed_false": []
+    },
+    "weak": {
+      "wins": [],
+      "losses": [],
+      "p": 1.0,
+      "changed_evidence": 1,
+      "new_false": [],
+      "removed_false": []
+    },
+    "random": {
+      "wins": [],
+      "losses": [],
+      "p": 1.0,
+      "changed_evidence": 1,
+      "new_false": [],
+      "removed_false": []
+    },
+    "uniform": {
+      "wins": [],
+      "losses": [],
+      "p": 1.0,
+      "changed_evidence": 1,
+      "new_false": [],
+      "removed_false": []
+    }
+  },
+  "role_and_weak_different_when_both_selected": 12,
+  "path_availability": {
+    "star_any_branch_has_path": 32,
+    "role_chosen_branch_has_path": 10,
+    "role_path_available_but_no_path_with_budget": 0,
+    "weak_chosen_branch_has_path": 17,
+    "weak_path_available_but_no_path_with_budget": 0
+  },
+  "branch_attribution": {
+    "same_leaf_cases": 50,
+    "same_leaf_different_evidence": 0,
+    "same_leaf_positive_S_difference": 0,
+    "different_leaf_cases": 12,
+    "different_leaf_different_evidence": 0,
+    "different_leaf_positive_S_difference": 0,
+    "no_swap_cases": 23,
+    "no_swap_different_evidence": 1,
+    "no_swap_positive_S_difference": 0
+  },
+  "any_arm_full_true": 34,
+  "success": false
+}
