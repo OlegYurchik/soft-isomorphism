@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Четыре связи, два неизвестных · отчёт по НИР за семестр</title>
+<meta name="description" content="Семестровый эксперимент по мягкому сопоставлению графов. Как проверяли слабейшее ребро, почему две формулы совпали на 34 запросах и что означают 11 и 15 точных ответов.">
+<style>
+:root{color-scheme:light;--bg:#f4f3ed;--paper:#fffef9;--ink:#172e3e;--tint:#e5eee9;--muted:#465d65;--stroke:#c6d1cb;--teal:#086253;--amber:#f6dfa3;--sand:#fbf5e6;--serif:"PT Serif",Georgia,serif;--sans:"Source Sans 3","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:14px}body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.58 var(--sans)}
+main,.shell{width:min(1080px,100%);margin:auto;padding-inline:clamp(16px,4.4vw,58px)}main{padding-bottom:54px}.mast{background:#193a45;color:#fffdfa;padding:32px 0 clamp(28px,5vw,60px)}.metadata{color:#c6ddd4;font-size:.94rem;margin-bottom:26px}
+.cover{display:grid;grid-template-columns:1.55fr .82fr;gap:clamp(20px,4.7vw,68px);align-items:end}h1,h2,h3{line-height:1.13;text-wrap:balance;margin:0}h1,h2,.big{font-family:var(--serif);font-weight:500;letter-spacing:-.036em}h1{font-size:clamp(2.55rem,5.6vw,4.95rem)}h2{font-size:clamp(1.9rem,3.8vw,3rem);margin-bottom:14px}h3{font-size:1.18rem;line-height:1.32}.mast .lead{font-size:clamp(1.05rem,2vw,1.28rem);color:#e2eee8;margin:.9em 0 0}.finding{border-left:2px solid #edcd88;padding:3px 0 4px 22px}.big{font-size:clamp(3.1rem,6.1vw,5.4rem);line-height:1.1;display:block;color:#ffdfa0}.finding p{margin:4px 0}
+a{color:#065d52;text-decoration-thickness:1px;text-underline-offset:.18em;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid #ad720e;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 23px;padding:17px 0;border-bottom:1px solid var(--stroke);font-weight:600;font-size:.91rem}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section{margin-top:clamp(36px,5vw,62px)}p{max-width:83ch;margin:.65em 0}figure{margin:0}.box,.sheet,details{border:1px solid var(--stroke);background:var(--paper);border-radius:11px}.sheet,.box{padding:clamp(16px,2.4vw,27px)}.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.sheet{margin:15px 0}.figurewrap{background:var(--tint);padding:14px;border-radius:12px}.graph{width:100%;height:auto;display:block}.figurewrap figcaption,figcaption,.note,.meta,small{color:var(--muted);font-size:.91rem}.figurewrap figcaption{padding:4px 8px}code,pre{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.90em}pre{padding:13px 15px;border-radius:7px;line-height:1.55;overflow:auto;background:#183642;color:#fbf9ed}
+summary{cursor:pointer;font-weight:650;padding:13px 16px}summary:hover{color:var(--teal)}details{margin:8px 0}details[open]>.inside{padding:0 16px 13px}.flow{counter-reset:step;list-style:none;padding:0;margin:20px 0}.flow>li{position:relative;margin:0 0 20px;counter-increment:step}.flow>li:not(:last-child)::after{content:"↓";position:absolute;left:32px;bottom:-22px;color:var(--teal);font-weight:bold;line-height:22px}.flow details{margin:0}.flow summary{display:flex;gap:13px;align-items:center;list-style:none}.flow summary::-webkit-details-marker{display:none}.flow summary:before{content:counter(step);flex:none;background:#dcece3;color:#0c5d4f;width:2.1rem;height:2.1rem;border-radius:50%;display:grid;place-items:center}.flow summary:after{content:"+";margin-left:auto;color:var(--teal);font-size:1.3rem}.flow details[open] summary:after{content:"−"}.flow details[open]>.inside{padding-left:calc(29px + 2.1rem)}
+.tbl{max-width:100%;overflow:auto;margin:12px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--stroke);vertical-align:top}thead th{background:#e8eeea;font-size:.91rem;line-height:1.4}caption{text-align:left;color:var(--muted);font-size:.93rem;margin-bottom:7px}.num th:not(:first-child),.num td:not(:first-child){text-align:right}.wide table{min-width:540px}.proof td:first-child{font-weight:650}.hint{padding:12px 17px;border-left:4px solid var(--teal);background:var(--tint);border-radius:0 8px 8px 0}.limit{border-left-color:#ac7c22;background:var(--sand)}.bar{display:flex;gap:3px;overflow:hidden;border-radius:8px;margin:17px 0 8px;height:40px;color:white;font-weight:700}.bar>span{display:grid;place-items:center}.same{flex:32;background:#0a6859}.other{flex:2;min-width:30px;background:#896118}.facts{padding-left:22px}.facts li{margin:.4em 0}.sources li{padding-bottom:.42em}.closing{border-top:4px solid var(--teal)}footer{margin-top:24px;border-top:1px solid var(--stroke);padding-top:12px;font-size:.91rem}.pilltitle{color:var(--teal);font-weight:bold}
+@media(max-width:680px){.cover,.cols{grid-template-columns:1fr}.metadata{margin-bottom:15px}.finding{display:flex;gap:13px;align-items:center;padding:0 0 0 14px}.finding p{max-width:26ch}.big{font-size:2.65rem;white-space:nowrap}.flow details[open]>.inside{padding-left:15px}.tbl table{font-size:.93rem}.figurewrap{padding:6px}.graph text{font-weight:600}.codecheck{font-size:.82rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;color:#101a1d;font:10.5pt/1.4 Georgia,serif}.shell,main{width:100%;padding:0}.mast,.box,.sheet,details,.figurewrap{background:white;color:#121d24}.mast{padding:0 0 10px}.metadata,.mast .lead,.finding p,.big{color:#1a3036}.metadata{margin-bottom:8px}.big{font-size:30pt}h1{font-size:32pt}h2{font-size:20pt}.cover{grid-template-columns:2fr 1fr}.cols{gap:7px}.sheet,.box{padding:10px}nav,footer,.noprint{display:none}.bar{print-color-adjust:exact}section{margin-top:19px}.flow>li{margin-bottom:11px}.flow>li:not(:last-child)::after{display:none}.flow details[open]>.inside{padding:0 12px}.flow summary:after{display:none}.tbl,pre{overflow:visible}.wide table{min-width:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:black;background:#eee}h2,h3,summary{break-after:avoid}.box,figure,.flow>li,tr{break-inside:avoid}a{color:inherit}}
+</style>
+</head>
+<body><header class="mast" id="start"><div class="shell">
+<div class="metadata">ИТМО · научно-исследовательская работа · 1-й семестр · 6 декабря 2026</div>
+<div class="cover"><div><h1>Можно ли найти нужный объект по самой слабой из четырёх связей?</h1>
+<p class="lead">Мы проверили, помогает ли оценка слабейшей связи выбрать подграф, который подтверждает описание из документа. В эксперименте новая формула и обычная сумма дали одних и тех же победителей.</p></div>
+<div class="finding"><span class="big">34 / 34</span><p>запроса, в которых совпал <strong>весь набор</strong> лучших кандидатов у двух формул</p></div></div></div></header>
+<main><nav aria-label="Разделы отчёта"><a href="#task">Задача</a><a href="#method">Алгоритм</a><a href="#design">Эксперимент</a><a href="#outcome">Результаты</a><a href="#cause">Почему так вышло</a><a href="#conclusion">Итог семестра</a><a href="#evidence">Данные и проверка</a></nav>
+<section id="task"><h2>Какую задачу мы решали</h2>
+<p><strong>Тема НИР — мягкое сопоставление графа документа с графом знаний.</strong> Цель эксперимента — проверить, улучшает ли учёт самого слабого совпадения поиск полного доказательства.</p>
+<p>Документ описывает несколько объектов и отношения между ними. Мы скрываем два имени и пытаемся восстановить их по остальным сведениям в графе знаний DBpedia. Ответ должен содержать <strong>два имени и четыре реальные тройки</strong>, которые вместе подтверждают описание.</p>
+<figure class="figurewrap"><svg class="graph" viewBox="0 0 630 234" role="img" aria-labelledby="graph-title graph-desc"><title id="graph-title">Пример запроса с неизвестным памятником и местом</title><desc id="graph-desc">Памятник X создал Пьетро Каноника, материал памятника — бронза. Памятник расположен в Y. Столица Y — Анкара.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 0 10z" fill="#266858"/></marker></defs>
+<g fill="none" stroke="#266858" stroke-width="2.8" marker-end="url(#arrow)"><path d="M230 103 L149 53"/><path d="M230 132 L143 183"/><path d="M286 117 H371"/><path d="M442 117 H525"/></g><g fill="#fffdf3" stroke="#879d92" stroke-width="2"><rect x="4" y="12" width="157" height="45" rx="8"/><rect x="21" y="179" width="122" height="44" rx="8"/><rect x="525" y="95" width="99" height="45" rx="8"/></g><g fill="#16564d"><circle cx="254" cy="117" r="31"/><circle cx="408" cy="117" r="31"/></g><g text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="27"><text x="254" y="126">X</text><text x="408" y="126">Y</text></g><g font-family="system-ui,sans-serif" font-size="16" fill="#16383a" text-anchor="middle"><text x="83" y="40">Пьетро Каноника</text><text x="81" y="207">Бронза</text><text x="575" y="123">Анкара</text><text x="202" y="55">скульптор</text><text x="196" y="188">материал</text><text x="329" y="99">место</text><text x="482" y="99">столица</text><text x="254" y="170">памятник</text><text x="408" y="170">место</text></g></svg>
+<figcaption>Пример из предварительной проверки структуры. Все четыре условия вместе выделяют памятник Ататюрку в Измире и Турцию. Если убрать скульптора, подходит также памятник в Мерсине. Этот пример показывали при разработке и исключили из 34 новых запросов.</figcaption></figure>
+<p><strong>Гипотеза.</strong> У ложного совпадения могут прекрасно подходить три связи и плохо подходить четвёртая. При сложении трёх хороших оценок бывает достаточно для победы. Мы предположили, что получится чаще находить полное доказательство, если выбирать кандидата с наименьшим отставанием по его слабейшей связи.</p></section>
+
+<section id="method"><h2>Как работает предложенный алгоритм</h2>
+<p>Расстояние показывает, насколько близки выражение из документа и название свойства в базе. Меньшее значение означает более близкое совпадение. Правило меняет только способ объединить четыре расстояния в итоговую оценку.</p>
+<ol class="flow">
+<li><details open><summary>Задать граф документа</summary><div class="inside">Получаем два скрытых имени, три известные опоры и четыре направленные фразы. Одинаковый участник двух фактов остаётся одной вершиной. Например, место расположения памятника и объект, для которого названа столица, — одна и та же вершина Y. В этом опыте шаблон подготовлен заранее, поэтому измеряется именно поиск по графу.</div></details></li>
+<li><details open><summary>Перечислить пары подходящей формы</summary><div class="inside">Ищем общих соседей первых двух опор — это варианты X. Для каждого X ищем вершины, соседние и с ним, и с третьей опорой, — это варианты Y. При построении списка разрешаем свойства обоих направлений. Участники на разных местах шаблона должны быть различны. Скрытые имена используются только при оценке.</div></details></li>
+<li><details open><summary>Подобрать четыре направленных факта</summary><div class="inside">Для каждой пары читаем свойства на четырёх позициях. Кандидат отпадает, если нужного направления нет. Если доступны несколько свойств, выбираем ближайшее по евклидову расстоянию между нормированными векторами модели Nomic. Сохраняем исходную тройку и расстояние для каждой позиции.</div></details></li>
+<li><details open><summary>Сравнить отставание по каждому ребру</summary><div class="inside">Для каждой из четырёх позиций находим лучшее расстояние среди всех допустимых пар. Из расстояния конкретной пары вычитаем этот ориентир. Четыре ориентира могут принадлежать разным парам. Итог кандидата — наибольшее из четырёх отставаний. Чем меньше этот итог, тем выше кандидат.</div></details></li>
+<li><details open><summary>Вернуть доказательство или зафиксировать ничью</summary><div class="inside">При равном наибольшем отставании выбираем меньшую сумму исходных расстояний. Если несколько разных пар всё ещё делят первое место, основной вариант отказывается от ответа. Контроль с обычной суммой действует по тому же правилу отказа. В дополнительной проверке мы восстановили и сравнили множества всех лидирующих пар.</div></details></li>
+</ol>
+<details><summary>Формула на Python и численный пример</summary><div class="inside">
+<pre><code># vectors — по четыре расстояния для каждой допустимой пары.
+best = [min(column) for column in zip(*vectors)]
+
+def score(d):
+    worst_gap = max(x - y for x, y in zip(d, best))
+    return worst_gap, sum(d)  # сравниваем слева направо</code></pre>
+<p>Учебный пример, в котором правила действительно выбирают разные пары. Лучшие доступные расстояния по позициям равны (0,1; 0,1; 0,1; 0,4).</p>
+<div class="tbl"><table class="num"><thead><tr><th>Кандидат</th><th>Четыре расстояния</th><th>Сумма</th><th>Худшее отставание</th></tr></thead><tbody><tr><td>A</td><td>0,1 · 0,1 · 0,1 · 0,8</td><td><strong>1,1</strong></td><td>0,4</td></tr><tr><td>Б</td><td>0,4 · 0,4 · 0,4 · 0,4</td><td>1,6</td><td><strong>0,3</strong></td></tr></tbody></table></div>
+<p>Сумма отдаёт победу A за три сильных совпадения. Наше правило выбирает Б, потому что его наибольшее отставание меньше. Верность ответа в таком случае можно установить только по исходным фактам.</p></div></details>
+</section>
+<section id="design"><h2>Как проверяли</h2><div class="cols"><article class="box"><h3>Данные</h3><p>Из физически представленных в DBpedia Light структур корпуса GEM WebNLG выбрали 51 новый пример. До просмотра ответов исключили 17, где текст не подтверждал все четыре условия. Остались 15 запросов из test и 19 из validation. Скрытые сущности не повторялись внутри этих групп и между ними.</p><p>Ассистент составил английские формулировки по текстам и разметке. Поиск получил эти фразы, порядок участников и известные имена. Генеративных запросов к языковой модели во время сопоставления не было.</p></article>
+<article class="box"><h3>Контроли и критерий успеха</h3><p>Основной контроль — сумма тех же четырёх расстояний на тех же направленных парах. Отдельно проверили обычный максимум. Внешний контроль — авторский жадный поиск SimGRAG с готовым шаблоном, тремя точно заданными опорами и тем же локальным графом. В сравнение вошёл этап извлечения подграфа.</p><p>Заранее требовалось больше точных доказательств, чем у суммы, в обеих группах без роста неточных выдач. Точное доказательство требует верных имён и всех четырёх размеченных свойств в правильных направлениях. <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/protocol.md">Протокол</a> · <a href="https://aclanthology.org/2025.findings-acl.163/">Статья SimGRAG</a>.</p></article></div></section>
+
+<section id="outcome"><h2>Что получилось</h2>
+<p>В первичном запуске оставляли до 64 пар. Эталон был доступен в 26 из 34 запросов. Затем для тех же текстов сняли лимит, и эталонная пара стала доступна <strong>во всех 34</strong>. Это позволило проверить формулу без потери правильного ответа на этапе предварительного отбора.</p>
+<div class="tbl wide"><table class="num"><caption>Точные доказательства на первом месте. Отказ считается пропуском.</caption><thead><tr><th scope="col">Условия</th><th scope="col">Сумма</th><th scope="col">Наше правило</th><th scope="col">SimGRAG</th></tr></thead><tbody>
+<tr><td>До 64 пар · 34 запроса</td><td>11</td><td>11</td><td>14</td></tr>
+<tr><td>Все пары · первая группа, 15 запросов</td><td>6</td><td>6</td><td>7</td></tr>
+<tr><td>Все пары · вторая группа, 19 запросов</td><td>5</td><td>5</td><td>8</td></tr>
+<tr><td><strong>Все пары · обе группы, 34 запроса</strong></td><td><strong>11</strong></td><td><strong>11</strong></td><td><strong>15</strong></td></tr>
+</tbody></table></div><p>После снятия лимита обе формулы ответили на 20 запросов и отказались на 14. SimGRAG ответил на все 34. Четыре дополнительных точных попадания SimGRAG пришлись на запросы, где у нас первое место разделили соответственно <strong>2, 60, 7 и 2 пары</strong>. На этих четырёх запросах SimGRAG поставил эталон первым. По остальным запросам число точных первых ответов совпало.</p>
+<details><summary>Если засчитывать факты по смыслу</summary><div class="inside"><p>Для совпавших имён ассистент отдельно разобрал альтернативные свойства. При полном переборе достаточно фактов по смыслу было в 16/34 случаях у суммы и у нашего правила, в 21/34 у SimGRAG. У каждого варианта ещё по два спорных результата. На тех же 20 запросах, где направленные методы ответили, у них и у SimGRAG по 16 достаточных доказательств. Это дополнительная оценка после запуска, без независимой человеческой разметки. <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/meaning-review.json">Суждения по отдельным фактам</a>.</p></div></details>
+</section>
+<section id="cause"><h2>Почему новая формула не помогла</h2>
+<h3>Для 32 запросов не было компромисса между рёбрами</h3>
+<figure><div class="bar" role="img" aria-label="Из 34 запросов в 32 один кандидат одновременно достигает всех четырёх минимумов. В двух требуется компромисс."><span class="same">32</span><span class="other">2</span></div>
+<figcaption>Слева — запросы, где одна или несколько пар одновременно достигают всех четырёх минимумов. Справа — два случая, где минимумы принадлежат разным парам.</figcaption></figure>
+<p>Если пара достигает лучшего расстояния по каждому ребру, её отставание равно нулю по всем четырём позициям. Одновременно у неё наименьшая возможная сумма. Обе формулы обязаны присвоить такой паре первое место. Если несколько пар достигают тех же минимумов, обе формулы сохраняют ту же ничью. Правильность победителя из этого свойства не следует.</p>
+<p>В двух оставшихся запросах обе формулы также выбрали одну и ту же пару и обе промахнулись. Например, в <strong>W044</strong> требовалось восстановить Ахмета Эртегюна по сведениям о музыкальном жанре и месте смерти. Обе формулы выбрали Литла Милтона. В снимке у него нашлась тройка <code>Little_Milton → deathDate → United_States</code>. Она заняла место условия «умер в». Страна оказалась значением свойства «дата смерти». Пересчёт тех же четырёх расстояний сохранил ошибочный выбор.</p>
+
+<h3 style="margin-top:24px">В некоторых описаниях два объекта подходят одинаково</h3>
+<div class="sheet"><p><strong>W023. Какой фильм имел в виду автор?</strong> У фильма два актёра — Джон Миллс и Сесил Паркер. Ещё два факта описывают семейные связи Миллса с Эйлин Рэймонд и Мэри Хейли Белл. По разметке нужно назвать <i>It’s Great to Be Young!</i> Но <i>I Was Monty’s Double</i> удовлетворяет тем же четырём условиям с теми же направлениями и свойствами. Один и тот же вектор расстояний получается для обеих пар.</p><p>Чтобы по фактам различить фильмы, понадобилось бы дополнительное условие, например год выпуска, если его содержит документ и можно проверить в базе.</p></div>
+
+<h3>Что в действительности означает число 11</h3>
+<p>Мы сравнили вектор <em>точного эталонного доказательства</em> с векторами других допустимых доказательств, включая другое свойство между правильными объектами. В 13 случаях у конкурента все расстояния были не больше эталонных и хотя бы одно меньше. Ещё в 10 случаях четыре расстояния в точности равны. Остальные 11 эталонов однозначно выбрала обычная сумма.</p>
+<p class="hint limit"><strong>11/34 — предел строго однозначного выбора по этим четырём расстояниям</strong> для оценки, которая предпочитает более близкое совпадение по каждой позиции. Число попаданий на первом месте зависит ещё и от способа разрешения ничьей. Поэтому 15 точных ответов SimGRAG совместимы с этим выводом.</p>
+<div class="tbl"><table class="num"><caption>Дополнительная проверка после основного эксперимента. Для обеих формул цифры одинаковы.</caption><thead><tr><th>Правило подсчёта</th><th>Точные доказательства из 34</th></tr></thead><tbody>
+<tr><td>Воздержаться при ничьей</td><td>11</td></tr>
+<tr><td>При ничьей взять первую пару по порядку идентификаторов</td><td>16</td></tr>
+<tr><td>При ничьей взять последнюю пару в том же порядке</td><td>12</td></tr>
+<tr><td>Засчитать присутствие эталона среди <em>всех</em> победителей</td><td>21</td></tr>
+</tbody></table></div>
+<p class="note">Значение 21 описывает наличие эталона в лучшей группе. Оно не означает 21 правильный одиночный ответ. Алфавитный порядок добавлен для диагностики и не служит доказательством пользы формулы.</p>
+</section>
+<section id="conclusion"><h2>Итог семестра</h2><article class="sheet closing">
+<p><strong>Проверенная гипотеза не подтвердилась.</strong> На всех 34 новых запросах обычная сумма расстояний и минимизация худшего отставания дали один и тот же набор лучших направленных подграфов. Новая формула потребовала дополнительного прохода по оценкам и не добавила ни одного точного доказательства. Оснований заменять ею обычную сумму по этому эксперименту нет.</p>
+<p><strong>Что объясняет результат.</strong> Выборка хорошо показывает одинаковые или однозначно лучшие варианты. Только в двух запросах возник выбор между сильными и слабыми сторонами кандидатов. Поэтому этот опыт даёт узкий воспроизводимый вывод о проверенной формуле. Для переноса на другие документы понадобится независимая выборка с большим числом таких компромиссов, разными формами графов и общей политикой разрешения ничьих.</p>
+<p><strong>Что осталось от работы.</strong> Сохранены запросы, исходные факты, парные ответы, код и конкретные конкурирующие доказательства. Они позволяют различить потерю эталона при предварительном поиске, неоднозначность самих условий и ошибку оценки отношений. Превосходство над SimGRAG по качеству поиска сложных подграфов пока не установлено.</p></article>
+<details><summary>Как это соотносится с экономией токенов на FactKG</summary><div class="inside"><p>В отдельном опыте по коротким утверждениям мы сразу возвращали один направленный факт, если он заведомо подтверждал всю фразу. Это сэкономило 25&nbsp;708 токенов на 3&nbsp;000 запросов (7 срабатываний) и 29&nbsp;343 на следующих 1&nbsp;019 (8 срабатываний) при тех же измеренных доказательствах и ошибочных подтверждениях. Экономия относится к досрочному ответу в локальной конфигурации SimGRAG. При сравнении четырёх расстояний генеративных токенов не тратили ни сумма, ни предложенная формула. <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/simgrag-pareto/results.md">Данные отдельного опыта FactKG</a>.</p></div></details>
+</section>
+<section id="evidence"><h2>Данные и воспроизводимость</h2>
+<p>Полный перебор по 34 запросам дал 14&nbsp;047 вхождений пар, совместимых с формой до проверки направления. Осталось 11&nbsp;059 направленных подстановок, для которых выполнено 64&nbsp;781 сравнение физических свойств с использованием кэша. Оба правила ранжировали одни и те же строки.</p>
+<details id="audit"><summary>Результаты по каждому из 34 запросов</summary><div class="inside">
+<p>«Общий минимум» означает, что одна пара достигла лучшего расстояния сразу на всех позициях. «Размер группы» — сколько пар делят первое место. Во всех строках её состав совпал для двух формул. «В группе» и «первый у SimGRAG» требуют точных имён и всех четырёх свойств.</p>
+<div class="tbl wide"><table class="num" id="cases"><thead><tr><th>Запрос</th><th>Направленных пар</th><th>Общий минимум</th><th>Размер группы</th><th>Эталон в группе</th><th>Эталон первый у SimGRAG</th></tr></thead><tbody>
+<tr><th scope="row">W007</th><td>2</td><td>Да</td><td>2</td><td>Да</td><td>Нет</td></tr>
+<tr><th scope="row">W008</th><td>3</td><td>Да</td><td>2</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W009</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W011</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W012</th><td>659</td><td>Да</td><td>9</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W014</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W015</th><td>2</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W016</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W019</th><td>1</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W020</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W021</th><td>1</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W022</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W023</th><td>3</td><td>Да</td><td>3</td><td>Да</td><td>Нет</td></tr>
+<tr><th scope="row">W024</th><td>104</td><td>Да</td><td>11</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W025</th><td>88</td><td>Да</td><td>88</td><td>Да</td><td>Нет</td></tr>
+<tr><th scope="row">W027</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W028</th><td>20</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W029</th><td>209</td><td>Да</td><td>60</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W030</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W032</th><td>6355</td><td>Да</td><td>237</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W034</th><td>2</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W037</th><td>1</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W038</th><td>1</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W039</th><td>2</td><td>Да</td><td>2</td><td>Да</td><td>Нет</td></tr>
+<tr><th scope="row">W040</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W041</th><td>2617</td><td>Да</td><td>2610</td><td>Да</td><td>Нет</td></tr>
+<tr><th scope="row">W044</th><td>870</td><td>Нет</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W046</th><td>32</td><td>Да</td><td>7</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W047</th><td>2</td><td>Да</td><td>2</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W048</th><td>22</td><td>Нет</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W052</th><td>3</td><td>Да</td><td>3</td><td>Да</td><td>Нет</td></tr>
+<tr><th scope="row">W053</th><td>47</td><td>Да</td><td>6</td><td>Нет</td><td>Нет</td></tr>
+<tr><th scope="row">W054</th><td>1</td><td>Да</td><td>1</td><td>Да</td><td>Да</td></tr>
+<tr><th scope="row">W056</th><td>3</td><td>Да</td><td>1</td><td>Нет</td><td>Нет</td></tr>
+</tbody></table></div></div></details>
+<details><summary>Пересчитать сравнение и проверить ничьи</summary><div class="inside"><p>Из корня репозитория в исследовательском окружении с сохранёнными локальными весами Nomic и зависимостями проекта. Первые две команды пересчитывают основные таблицы по сохранённой выдаче без модели. Скрипт ниже пересчитывает расстояния, проверяет группы победителей и порядок идентификаторов. Внешняя языковая модель и новый запуск SimGRAG для этой проверки не нужны.</p>
+<pre><code>export PYTHONPATH=src:scripts PYTHONHASHSEED=0
+.venv/bin/python scripts/document_paraphrase_score.py
+.venv/bin/python scripts/document_paraphrase_score.py --uncapped</code></pre>
+<p>Для повторения дополнительной проверки сохраните код в файл и запустите в том же окружении.</p>
+<pre class="codecheck"><code>import math
+from document_paraphrase_inputs import OUT, archive
+from document_paraphrase_match import directed_candidates, metric
+from document_paraphrase_score import assess
+from factkg_simgrag_paired import Nomic
+
+queries = {q[&quot;id&quot;]: q for q in archive(OUT / &quot;queries.jsonl.gz&quot;)}
+saved = {q[&quot;id&quot;]: q for q in archive(OUT / &quot;all-decisions.jsonl.gz&quot;)}
+pools = archive(OUT / &quot;all-pools.jsonl.gz&quot;)
+words = {s for q in queries.values() for s in q[&quot;anchors&quot;] + q[&quot;phrases&quot;]}
+words.update(p for pool in pools for _, p, _ in pool[&quot;facts&quot;])
+encoder = Nomic()
+encoder.encode(words)
+distance = metric(encoder)
+report = []
+
+def minimizers(keys):
+    best = min(keys)
+    return [i for i, key in enumerate(keys) if key == best]
+
+for pool in pools:
+    q = queries[pool[&quot;id&quot;]]
+    if q[&quot;group&quot;] not in (&quot;test&quot;, &quot;validation&quot;):
+        continue
+    edges = [(h, s, t) for (h, _, t), s in zip(q[&quot;edges&quot;], q[&quot;phrases&quot;], strict=True)]
+    rows, _ = directed_candidates(q[&quot;anchors&quot;], edges, pool[&quot;facts&quot;], distance)
+    vectors = [r[&quot;distances&quot;] for r in rows]
+    floors = list(map(min, zip(*vectors, strict=True)))
+    totals = [math.fsum(d) for d in vectors]
+    new_keys = [(max(a - b for a,b in zip(d,floors,strict=True)), t)
+                for d,t in zip(vectors,totals,strict=True)]
+    ordinary, proposed = minimizers(totals), minimizers(new_keys)
+    for ids, name in [(ordinary,&quot;sum&quot;),(proposed,&quot;regret&quot;)]:
+        original = saved[q[&quot;id&quot;]][&quot;methods&quot;][name]
+        if len(ids)&gt;1:
+            assert original[&quot;status&quot;]==&quot;tie&quot; and len(ids)==original[&quot;ties&quot;]
+        else:
+            assert original[&quot;hits&quot;]==[rows[ids[0]]]
+    ranked = sorted(proposed, key=lambda i:rows[i][&quot;pair&quot;])
+    official = saved[q[&quot;id&quot;]][&quot;methods&quot;][&quot;simgrag&quot;][&quot;hits&quot;]
+    def correct(i):
+        return assess(rows[i],q)==&quot;full&quot;
+    report.append(dict(id=q[&quot;id&quot;],group=q[&quot;group&quot;],pairs=len(rows),
+                       all_edges_best=(floors in vectors),same=ordinary==proposed,
+                       ties=len(ranked),in_best=any(correct(i) for i in ranked),
+                       unique=len(ranked)==1 and correct(ranked[0]),first=correct(ranked[0]),
+                       last=correct(ranked[-1]),official=bool(official and assess(official[0],q)==&quot;full&quot;)))
+print({k:sum(r[k] for r in report) for k in (&quot;pairs&quot;,&quot;all_edges_best&quot;,&quot;same&quot;,&quot;in_best&quot;,&quot;unique&quot;,&quot;first&quot;,&quot;last&quot;,&quot;official&quot;)})
+print(&quot;Нет общего минимума&quot;,[(r[&quot;id&quot;],r[&quot;pairs&quot;],r[&quot;ties&quot;]) for r in report if not r[&quot;all_edges_best&quot;]])
+print(&quot;Точные только у SimGRAG&quot;,[(r[&quot;id&quot;],r[&quot;ties&quot;]) for r in report if r[&quot;official&quot;] and not r[&quot;unique&quot;]])</code></pre></div></details>
+<ul class="sources">
+<li><a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/protocol.md">Первичный протокол и критерий успеха</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/coverage-control.md">Условия полного перебора</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/annotations.json">Решения о включении текстов</a>.</li>
+<li><a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/scripts/document_paraphrase_match.py">Код ранжирования и вызов авторского поиска</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/all-summary.json">Сводка полного перебора</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/all-decisions.jsonl.gz">Сохранённые ответы</a>.</li>
+<li><a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/dominance.json">Эталон и конкурент для каждого запроса</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/docs/benchmarks/document-paraphrase/dominance.md">Условия границы однозначного выбора</a> · <a href="https://github.com/OlegYurchik/soft-isomorphism/blob/a6d12b965599cda88cc39e2baf14374e14461849/reports/nir-full-research-report.html">Подробный архив остальных экспериментов НИР</a>.</li>
+</ul>
+</section><footer><a href="#start">К началу отчёта</a></footer>
+</main></body></html>
