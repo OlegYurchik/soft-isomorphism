@@ -8,7 +8,7 @@ import string
 from collections import Counter
 
 from four_retrievers import load as shared_load
-from three_retriever_inputs import METHODS, OUT, load, split
+from three_retriever_inputs import METHODS, OUT, corpus_inputs, load, split
 
 
 def normalized_answer(value):
@@ -146,6 +146,21 @@ def verify():
                 for k in ("joint", "em", "evidence", "paid", "empty", "format_error")
             )
         checks[m] = dict(arms=totals, transitions=evidence_transitions, examples=examples)
+        if m == "mgrag":
+            groups = {
+                "before_fifth": [qid for qid, row in raw.items() if len(row["visited"]) < 5],
+                "all_five": [qid for qid, row in raw.items() if len(row["visited"]) == 5],
+            }
+            checks[m]["by_stop"] = {
+                name: {
+                    "n": len(subset),
+                    **{
+                        arm: sum(dec[qid]["arms"][arm]["joint"] for qid in subset)
+                        for arm in ("selected", "pair")
+                    },
+                }
+                for name, subset in groups.items()
+            }
     highest = 0.0
     for i, m in enumerate(sorted(pvals, key=pvals.get)):
         highest = max(highest, min(1.0, (len(METHODS) - i) * pvals[m]))
@@ -163,9 +178,21 @@ def verify():
         )
         for k, rows in [("queries", query), ("new_paragraphs", facts)]
     }
+    documents, _ = corpus_inputs()
+    represented = {
+        (doc["title"], edge["sent_id"]) for doc in documents.values() for edge in doc["triples"]
+    }
+    titles = {title for title, _, _ in available}
+    missing_titles = Counter(
+        len({title for title, _ in references} - titles) for _, references in refs.values()
+    )
     result = dict(
         n=len(ids),
         covered=len(cut),
+        missing_gold_article_counts=missing_titles,
+        all_gold_sentences_attached_to_extracted_facts=sum(
+            set(map(tuple, references)) <= represented for _, references in refs.values()
+        ),
         methods=checks,
         extraction=stats,
         unique_reader_inputs=len(unique),

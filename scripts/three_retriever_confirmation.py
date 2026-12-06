@@ -62,6 +62,26 @@ def metadata():
     print(report, flush=True)
 
 
+def gold_budget():
+    from source_budget_pilot import TOKENIZER
+    from tokenizers import Tokenizer
+
+    tokenizer = Tokenizer.from_file(str(TOKENIZER))
+    sources = load("sources")
+    identifiers = {tuple(source): i for i, source in enumerate(sources)}
+    gold = load("references")
+    lengths = {}
+    for qid, references in load("reference-text").items():
+        if len(references) != len(gold[qid][1]) or any(
+            tuple(ref) not in identifiers for ref in references
+        ):
+            continue
+        ids = sorted(identifiers[tuple(ref)] for ref in references)
+        context = "".join(f"{i} | {sources[i][0]} | {sources[i][2]}\n" for i in ids)
+        lengths[qid] = len(tokenizer.encode(context, add_special_tokens=False).ids)
+    save("gold-local-token-counts", lengths)
+
+
 def prime_embeddings():
     from four_retrievers_graphs import Encoder
 
@@ -157,7 +177,16 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument(
         "stage",
-        choices=("metadata", "prime", "check-mgrag", "calibrate", "retrieve", "read", "score"),
+        choices=(
+            "metadata",
+            "gold-budget",
+            "prime",
+            "check-mgrag",
+            "calibrate",
+            "retrieve",
+            "read",
+            "score",
+        ),
     )
     cli.add_argument("method", choices=METHODS, nargs="?")
     a = cli.parse_args()
@@ -165,6 +194,8 @@ if __name__ == "__main__":
         cli.error("This stage requires a method")
     if a.stage == "metadata":
         metadata()
+    elif a.stage == "gold-budget":
+        gold_budget()
     elif a.stage == "prime":
         prime_embeddings()
     elif a.stage == "check-mgrag":
