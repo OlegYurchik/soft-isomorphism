@@ -1,0 +1,470 @@
+{
+  "simgrag": {
+    "n": 800,
+    "totals": {
+      "selected": {
+        "joint": 9,
+        "em": 115,
+        "evidence": 21,
+        "citation_em": 13,
+        "context_tokens": 55425,
+        "paid": 120410,
+        "empty": 116,
+        "format_error": 0,
+        "max_source": 227
+      },
+      "expanded": {
+        "joint": 19,
+        "em": 128,
+        "evidence": 50,
+        "citation_em": 25,
+        "context_tokens": 71672,
+        "paid": 136765,
+        "empty": 116,
+        "format_error": 0,
+        "max_source": 256
+      },
+      "pair": {
+        "joint": 19,
+        "em": 128,
+        "evidence": 50,
+        "citation_em": 25,
+        "context_tokens": 71672,
+        "paid": 136765,
+        "empty": 116,
+        "format_error": 0,
+        "max_source": 256
+      }
+    },
+    "comparisons": {
+      "pair_vs_selected": {
+        "changed": 218,
+        "joint": {
+          "wins": 11,
+          "losses": 1,
+          "ties": 788,
+          "pp": 1.25,
+          "exact_p": 0.00634765625,
+          "paired_bootstrap_95_pp": [
+            0.5,
+            2.125
+          ]
+        },
+        "em": {
+          "wins": 14,
+          "losses": 1,
+          "ties": 785,
+          "pp": 1.625,
+          "exact_p": 0.0009765625,
+          "paired_bootstrap_95_pp": [
+            0.75,
+            2.625
+          ]
+        },
+        "evidence": {
+          "wins": 29,
+          "losses": 0,
+          "ties": 771,
+          "pp": 3.625,
+          "exact_p": 3.725290298461914e-09,
+          "paired_bootstrap_95_pp": [
+            2.375,
+            5.0
+          ]
+        }
+      },
+      "expanded_vs_selected": {
+        "changed": 218,
+        "joint": {
+          "wins": 11,
+          "losses": 1,
+          "ties": 788,
+          "pp": 1.25,
+          "exact_p": 0.00634765625,
+          "paired_bootstrap_95_pp": [
+            0.5,
+            2.125
+          ]
+        },
+        "em": {
+          "wins": 14,
+          "losses": 1,
+          "ties": 785,
+          "pp": 1.625,
+          "exact_p": 0.0009765625,
+          "paired_bootstrap_95_pp": [
+            0.75,
+            2.625
+          ]
+        },
+        "evidence": {
+          "wins": 29,
+          "losses": 0,
+          "ties": 771,
+          "pp": 3.625,
+          "exact_p": 3.725290298461914e-09,
+          "paired_bootstrap_95_pp": [
+            2.375,
+            5.0
+          ]
+        }
+      },
+      "pair_vs_expanded": {
+        "changed": 0,
+        "joint": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 800,
+          "pp": 0.0,
+          "exact_p": 1.0,
+          "paired_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "em": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 800,
+          "pp": 0.0,
+          "exact_p": 1.0,
+          "paired_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "evidence": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 800,
+          "pp": 0.0,
+          "exact_p": 1.0,
+          "paired_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "candidate_counts": {
+      "base_count": 1184,
+      "expanded_count": 1578
+    },
+    "with_links": 254,
+    "statuses": {
+      "searched": 693,
+      "no_query": 107
+    },
+    "primary_holm_p": 0.0068359375
+  },
+  "mgrag": {
+    "n": 800,
+    "totals": {
+      "selected": {
+        "joint": 71,
+        "em": 331,
+        "evidence": 217,
+        "citation_em": 97,
+        "context_tokens": 197233,
+        "paid": 279942,
+        "empty": 0,
+        "format_error": 0,
+        "max_source": 256
+      },
+      "expanded": {
+        "joint": 79,
+        "em": 335,
+        "evidence": 231,
+        "citation_em": 107,
+        "context_tokens": 197460,
+        "paid": 280332,
+        "empty": 0,
+        "format_error": 0,
+        "max_source": 256
+      },
+      "pair": {
+        "joint": 82,
+        "em": 344,
+        "evidence": 239,
+        "citation_em": 112,
+        "context_tokens": 197610,
+        "paid": 280535,
+        "empty": 0,
+        "format_error": 0,
+        "max_source": 256
+      }
+    },
+    "comparisons": {
+      "pair_vs_selected": {
+        "changed": 132,
+        "joint": {
+          "wins": 12,
+          "losses": 1,
+          "ties": 787,
+          "pp": 1.375,
+          "exact_p": 0.00341796875,
+          "paired_bootstrap_95_pp": [
+            0.5,
+            2.25
+          ]
+        },
+        "em": {
+          "wins": 15,
+          "losses": 2,
+          "ties": 783,
+          "pp": 1.625,
+          "exact_p": 0.002349853515625,
+          "paired_bootstrap_95_pp": [
+            0.625,
+            2.625
+          ]
+        },
+        "evidence": {
+          "wins": 22,
+          "losses": 0,
+          "ties": 778,
+          "pp": 2.75,
+          "exact_p": 4.76837158203125e-07,
+          "paired_bootstrap_95_pp": [
+            1.625,
+            4.0
+          ]
+        }
+      },
+      "expanded_vs_selected": {
+        "changed": 60,
+        "joint": {
+          "wins": 8,
+          "losses": 0,
+          "ties": 792,
+          "pp": 1.0,
+          "exact_p": 0.0078125,
+          "paired_bootstrap_95_pp": [
+            0.375,
+            1.75
+          ]
+        },
+        "em": {
+          "wins": 7,
+          "losses": 3,
+          "ties": 790,
+          "pp": 0.5,
+          "exact_p": 0.34375,
+          "paired_bootstrap_95_pp": [
+            -0.25,
+            1.25
+          ]
+        },
+        "evidence": {
+          "wins": 14,
+          "losses": 0,
+          "ties": 786,
+          "pp": 1.75,
+          "exact_p": 0.0001220703125,
+          "paired_bootstrap_95_pp": [
+            0.875,
+            2.75
+          ]
+        }
+      },
+      "pair_vs_expanded": {
+        "changed": 77,
+        "joint": {
+          "wins": 4,
+          "losses": 1,
+          "ties": 795,
+          "pp": 0.375,
+          "exact_p": 0.375,
+          "paired_bootstrap_95_pp": [
+            -0.125,
+            1.0
+          ]
+        },
+        "em": {
+          "wins": 9,
+          "losses": 0,
+          "ties": 791,
+          "pp": 1.125,
+          "exact_p": 0.00390625,
+          "paired_bootstrap_95_pp": [
+            0.5,
+            1.875
+          ]
+        },
+        "evidence": {
+          "wins": 8,
+          "losses": 0,
+          "ties": 792,
+          "pp": 1.0,
+          "exact_p": 0.0078125,
+          "paired_bootstrap_95_pp": [
+            0.375,
+            1.75
+          ]
+        }
+      }
+    },
+    "candidate_counts": {
+      "base_count": 14630,
+      "expanded_count": 15593
+    },
+    "with_links": 605,
+    "stopped": 0,
+    "stopped_before_fifth": 0,
+    "primary_holm_p": 0.0068359375
+  },
+  "ngmrag": {
+    "n": 800,
+    "totals": {
+      "selected": {
+        "joint": 39,
+        "em": 248,
+        "evidence": 118,
+        "citation_em": 59,
+        "context_tokens": 160983,
+        "paid": 231540,
+        "empty": 107,
+        "format_error": 0,
+        "max_source": 256
+      },
+      "expanded": {
+        "joint": 52,
+        "em": 260,
+        "evidence": 160,
+        "citation_em": 79,
+        "context_tokens": 163168,
+        "paid": 233974,
+        "empty": 107,
+        "format_error": 0,
+        "max_source": 256
+      },
+      "pair": {
+        "joint": 54,
+        "em": 260,
+        "evidence": 165,
+        "citation_em": 84,
+        "context_tokens": 163244,
+        "paid": 234023,
+        "empty": 107,
+        "format_error": 0,
+        "max_source": 256
+      }
+    },
+    "comparisons": {
+      "pair_vs_selected": {
+        "changed": 189,
+        "joint": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 785,
+          "pp": 1.875,
+          "exact_p": 6.103515625e-05,
+          "paired_bootstrap_95_pp": [
+            1.0,
+            2.875
+          ]
+        },
+        "em": {
+          "wins": 16,
+          "losses": 4,
+          "ties": 780,
+          "pp": 1.5,
+          "exact_p": 0.01181793212890625,
+          "paired_bootstrap_95_pp": [
+            0.375,
+            2.625
+          ]
+        },
+        "evidence": {
+          "wins": 47,
+          "losses": 0,
+          "ties": 753,
+          "pp": 5.875,
+          "exact_p": 1.4210854715202004e-14,
+          "paired_bootstrap_95_pp": [
+            4.25,
+            7.625
+          ]
+        }
+      },
+      "expanded_vs_selected": {
+        "changed": 138,
+        "joint": {
+          "wins": 13,
+          "losses": 0,
+          "ties": 787,
+          "pp": 1.625,
+          "exact_p": 0.000244140625,
+          "paired_bootstrap_95_pp": [
+            0.75,
+            2.5
+          ]
+        },
+        "em": {
+          "wins": 15,
+          "losses": 3,
+          "ties": 782,
+          "pp": 1.5,
+          "exact_p": 0.007537841796875,
+          "paired_bootstrap_95_pp": [
+            0.5,
+            2.5
+          ]
+        },
+        "evidence": {
+          "wins": 42,
+          "losses": 0,
+          "ties": 758,
+          "pp": 5.25,
+          "exact_p": 4.547473508864641e-13,
+          "paired_bootstrap_95_pp": [
+            3.75,
+            6.875
+          ]
+        }
+      },
+      "pair_vs_expanded": {
+        "changed": 59,
+        "joint": {
+          "wins": 2,
+          "losses": 0,
+          "ties": 798,
+          "pp": 0.25,
+          "exact_p": 0.5,
+          "paired_bootstrap_95_pp": [
+            0.0,
+            0.625
+          ]
+        },
+        "em": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 798,
+          "pp": 0.0,
+          "exact_p": 1.0,
+          "paired_bootstrap_95_pp": [
+            -0.375,
+            0.375
+          ]
+        },
+        "evidence": {
+          "wins": 5,
+          "losses": 0,
+          "ties": 795,
+          "pp": 0.625,
+          "exact_p": 0.0625,
+          "paired_bootstrap_95_pp": [
+            0.125,
+            1.25
+          ]
+        }
+      }
+    },
+    "candidate_counts": {
+      "base_count": 8050,
+      "expanded_count": 8850
+    },
+    "with_links": 496,
+    "primary_holm_p": 0.00018310546875
+  }
+}
