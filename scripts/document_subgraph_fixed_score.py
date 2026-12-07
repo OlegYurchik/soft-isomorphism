@@ -5,6 +5,7 @@ import gzip
 import json
 import pickle
 from collections import Counter, defaultdict
+from math import log
 from pathlib import Path
 
 from document_subgraph_search import MIN_SCORE, better, pair_facts
@@ -22,7 +23,7 @@ def load(folder):
     return docs, runs
 
 
-def context_score(doc, mapping, signatures):
+def context_score(doc, mapping, signatures, relation_weights):
     """Compare directional relation signatures around mapped query vertices."""
     query_signatures = defaultdict(list)
     for source, relation, target in doc["edges"]:
@@ -33,17 +34,18 @@ def context_score(doc, mapping, signatures):
         candidate = mapping[query_node]
         candidate_signature = signatures.get(candidate, {"in": set(), "out": set()})
         matched = 0.0
+        total = 0.0
         for direction, relation in signature:
             normalized = relation_text(relation)
-            matched += 1_000_000 if normalized in candidate_signature[direction] else 0
-        # Penalise a candidate whose local relation profile is much broader
-        # than the query profile. This is the contextual component.
-        denominator = max(len(signature), sum(map(len, candidate_signature.values())), 1)
-        values.append(matched / 1_000_000 / denominator)
+            weight = relation_weights.get(normalized, 1.0)
+            total += weight
+            if normalized in candidate_signature[direction]:
+                matched += weight
+        values.append(matched / total if total else 0.0)
     return sum(values) / max(1, len(values))
 
 
-def choose(doc, run, graph, score, signatures, semantic_weight, context_weight):
+def choose(doc, run, graph, score, signatures, relation_weights, semantic_weight, context_weight):
     edges = doc["edges"]
     anchors = doc["anchors"]
     pools = run["pools"]
@@ -73,7 +75,7 @@ def choose(doc, run, graph, score, signatures, semantic_weight, context_weight):
             exact = sum(exact for _, exact in support)
             mapping = {0: left, 1: right}
             mapping.update({index + 2: anchor for index, anchor in enumerate(anchors)})
-            contextual = context_score(doc, mapping, signatures)
+            contextual = context_score(doc, mapping, signatures, relation_weights)
             # Coverage remains the structural component.  The coefficient
             # controls how much semantic relation similarity can reorder
             # candidates with comparable structural support.
@@ -108,6 +110,14 @@ def main(webnlg):
         for relation in relations:
             side = "in" if relation.startswith("~") else "out"
             signatures[node][side].add(relation_text(relation.lstrip("~")))
+    relation_frequency = Counter()
+    for node in relevant:
+        relation_frequency.update(signatures[node]["in"])
+        relation_frequency.update(signatures[node]["out"])
+    relation_weights = {
+        relation: log((len(relevant) + 1) / (frequency + 1)) + 1.0
+        for relation, frequency in relation_frequency.items()
+    }
 
     def score(a, b):
         return round(1_000_000 * encoder.similarity(a, b))
@@ -129,7 +139,14 @@ def main(webnlg):
         decisions[mode] = {}
         for article, doc in docs.items():
             pair = choose(
-                doc, runs[article], graph, score, signatures, semantic_weight, context_weight
+                doc,
+                runs[article],
+                graph,
+                score,
+                signatures,
+                relation_weights,
+                semantic_weight,
+                context_weight,
             )
             decisions[mode][article] = pair
             split_counts = counts[doc["split"]]
@@ -145,6 +162,18 @@ def main(webnlg):
         mode: sum(decisions[mode][article] != baseline[article] for article in docs)
         for mode in decisions
     }
+    result["paired_vs_baseline"] = {}
+    for mode in decisions:
+        if mode == "baseline":
+            continue
+        wins = losses = 0
+        for article, doc in docs.items():
+            gold = list(doc["gold"])
+            baseline_correct = baseline[article] == tuple(gold)
+            candidate_correct = decisions[mode][article] == tuple(gold)
+            wins += candidate_correct and not baseline_correct
+            losses += baseline_correct and not candidate_correct
+        result["paired_vs_baseline"][mode] = {"wins": wins, "losses": losses}
     output = folder / "fixed-score-summary.json"
     output.write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
