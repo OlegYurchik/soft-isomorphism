@@ -1,0 +1,23 @@
+[
+  {
+    "goal": "writes",
+    "property": "~author",
+    "pairs": 3,
+    "observed": 3,
+    "articles": 3
+  },
+  {
+    "goal": "written",
+    "property": "author",
+    "pairs": 3,
+    "observed": 3,
+    "articles": 3
+  },
+  {
+    "goal": "written",
+    "property": "writer",
+    "pairs": 4,
+    "observed": 5,
+    "articles": 4
+  }
+]

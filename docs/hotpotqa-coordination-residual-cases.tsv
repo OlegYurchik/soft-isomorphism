@@ -1,0 +1,121 @@
+id	arm	selected	fallback	literal_gold_pair	pair	both	support_f1	answer_em	answer_f1	selector_tokens	reader_tokens
+5a771d6e5542993569682cc6	longest	"[""Doñana National Park"", ""Garajonay National Park""]"	0	1	1	1	0.5	1.0	1.0	0	369
+5a771d6e5542993569682cc6	direct	"[""Doñana National Park"", ""Garajonay National Park""]"	0	1	1	1	0.5	1.0	1.0	143	369
+5a771d6e5542993569682cc6	roles	"[""Doñana National Park"", ""Garajonay National Park""]"	0	1	1	1	0.5	1.0	1.0	263	369
+5ab678fb554299710c8d1ea6	longest	"[""Dennis Potter"", ""Alexander Woollcott""]"	0	1	1	1	0.5714285714285715	0.0	0.0	0	375
+5ab678fb554299710c8d1ea6	direct	"[""Dennis Potter"", ""Alexander Woollcott""]"	0	1	1	1	0.5714285714285715	0.0	0.0	136	375
+5ab678fb554299710c8d1ea6	roles	"[""Dennis Potter"", ""Alexander Woollcott""]"	0	1	1	1	0.5714285714285715	0.0	0.0	208	375
+5a78f72e55429970f5fffdfb	longest	"[""Istanbul University"", ""Sakıp Sabancı Museum""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	424
+5a78f72e55429970f5fffdfb	direct	"[""Istanbul University"", ""Sabancı University""]"	0	1	0	1	0.5714285714285715	1.0	1.0	161	413
+5a78f72e55429970f5fffdfb	roles	"[""Istanbul University"", ""Sabancı University""]"	0	1	0	1	0.5714285714285715	1.0	1.0	303	413
+5ab7c0b95542993667794000	longest	"[""African-American businesses"", ""The Christadelphian Tidings of the Kingdom of God""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	384
+5ab7c0b95542993667794000	direct	"[""The Christadelphian Tidings of the Kingdom of God"", ""Black Enterprise""]"	0	1	1	1	0.5714285714285715	1.0	1.0	143	405
+5ab7c0b95542993667794000	roles	"[""The Christadelphian Tidings of the Kingdom of God"", ""Black Enterprise""]"	0	1	1	1	0.5714285714285715	1.0	1.0	213	405
+5ab46ba15542990594ba9c1e	longest	"[""Hayley Williams"", ""The Ordinary Boys""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	360
+5ab46ba15542990594ba9c1e	direct	"[""Hayley Williams"", ""Preston (singer)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	128	316
+5ab46ba15542990594ba9c1e	roles	"[""Hayley Williams"", ""Preston (singer)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	250	316
+5ac24ca95542992f1f2b383b	longest	"[""Patrinia"", ""Musa acuminata""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	332
+5ac24ca95542992f1f2b383b	direct	"[""Patrinia"", ""Musa acuminata""]"	0	1	0	0	0.28571428571428575	1.0	1.0	129	332
+5ac24ca95542992f1f2b383b	roles	"[""Patrinia"", ""Musa acuminata""]"	0	1	0	0	0.28571428571428575	1.0	1.0	249	332
+5a73f7ef55429929fddd83d8	longest	"[""Ghent Kangri"", ""Saltoro Mountains""]"	0	1	0	1	0.5714285714285715	0.0	0.0	0	315
+5a73f7ef55429929fddd83d8	direct	"[""Ghent Kangri"", ""Malubiting""]"	0	1	1	1	0.5714285714285715	0.0	0.0	124	342
+5a73f7ef55429929fddd83d8	roles	"[""Ghent Kangri"", ""Malubiting""]"	0	1	1	1	0.5714285714285715	0.0	0.0	246	342
+5a8101d5554299260e20a1f8	longest	"[""Houston Ship Channel"", ""Dismal Swamp Canal""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	390
+5a8101d5554299260e20a1f8	direct	"[""Houston Ship Channel"", ""Dismal Swamp Canal""]"	0	1	1	1	0.7499999999999999	1.0	1.0	167	390
+5a8101d5554299260e20a1f8	roles	"[""Houston Ship Channel"", ""Dismal Swamp Canal""]"	0	1	1	1	0.7499999999999999	1.0	1.0	289	390
+5adc0f94554299438c868d1b	longest	"[""Asif Kapadia"", ""A Life in the Death of Joe Meek""]"	0	1	0	0	0.25	1.0	1.0	0	380
+5adc0f94554299438c868d1b	direct	"[""Amy (2015 film)"", ""A Life in the Death of Joe Meek""]"	0	1	1	1	0.7499999999999999	1.0	1.0	154	381
+5adc0f94554299438c868d1b	roles	"[""Amy (2015 film)"", ""A Life in the Death of Joe Meek""]"	0	1	1	1	0.7499999999999999	1.0	1.0	276	381
+5ae053cc554299603e4183fa	longest	"[""The Nation"", ""Harvey Kurtzman""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	440
+5ae053cc554299603e4183fa	direct	"[""The Nation"", ""Humbug (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	140	428
+5ae053cc554299603e4183fa	roles	"[""The Nation"", ""Humbug (magazine)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	262	428
+5adeefdf5542995534e8c726	longest	"[""County-level city"", ""Jiangdu District""]"	0	1	0	0	0.5	1.0	1.0	0	343
+5adeefdf5542995534e8c726	direct	"[""Gaozhou"", ""Jiangdu District""]"	0	1	1	1	0.7499999999999999	1.0	1.0	131	330
+5adeefdf5542995534e8c726	roles	"[""Gaozhou"", ""Jiangdu District""]"	0	1	1	1	0.7499999999999999	1.0	1.0	253	330
+5a7a03c55542990198eaf045	longest	"[""Henry James"", ""Henry James (biographer)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	0	394
+5a7a03c55542990198eaf045	direct	"[""Henry James"", ""Mary Higgins Clark""]"	0	1	1	1	0.5714285714285715	1.0	1.0	138	400
+5a7a03c55542990198eaf045	roles	"[""Henry James"", ""Henry James (biographer)""]"	1	1	0	0	0.28571428571428575	1.0	1.0	208	394
+5a78c2f555429970f5fffd76	longest	"[""Bearded Collie"", ""West Siberian Laika""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	434
+5a78c2f555429970f5fffd76	direct	"[""Bearded Collie"", ""West Siberian Laika""]"	0	1	1	1	0.7499999999999999	1.0	1.0	134	434
+5a78c2f555429970f5fffd76	roles	"[""Bearded Collie"", ""West Siberian Laika""]"	0	1	1	1	0.7499999999999999	1.0	1.0	206	434
+5ae0a5ed554299603e41842d	longest	"[""Awake!"", ""The Watchtower""]"	0	1	0	1	0.6666666666666665	1.0	1.0	0	284
+5ae0a5ed554299603e41842d	direct	"[""J-14 (magazine)"", ""Awake!""]"	0	1	1	1	0.6666666666666665	1.0	1.0	131	271
+5ae0a5ed554299603e41842d	roles	"[""J-14 (magazine)"", ""Awake!""]"	0	1	1	1	0.6666666666666665	1.0	1.0	251	271
+5ab2f97455429976abd1bbe2	longest	"[""Lehigh University"", ""Technological Institute of the Philippines""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	293
+5ab2f97455429976abd1bbe2	direct	"[""Lehigh University"", ""Technological Institute of the Philippines""]"	0	1	1	1	0.7499999999999999	1.0	1.0	135	293
+5ab2f97455429976abd1bbe2	roles	"[""Lehigh University"", ""Technological Institute of the Philippines""]"	0	1	1	1	0.7499999999999999	1.0	1.0	205	293
+5abbaab25542996606241714	longest	"[""Spellbound (2002 film)"", ""Scripps National Spelling Bee""]"	0	1	0	1	0.7499999999999999	1.0	1.0	0	379
+5abbaab25542996606241714	direct	"[""Thin (film)"", ""Spellbound (2002 film)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	172	357
+5abbaab25542996606241714	roles	"[""Thin (film)"", ""Spellbound (2002 film)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	292	357
+5adf8f98554299025d62a2bf	longest	"[""Naval Postgraduate School"", ""Lehigh University""]"	0	1	1	1	0.8000000000000002	0.0	0.0	0	315
+5adf8f98554299025d62a2bf	direct	"[""Naval Postgraduate School"", ""Lehigh University""]"	0	1	1	1	0.8000000000000002	0.0	0.0	158	315
+5adf8f98554299025d62a2bf	roles	"[""Naval Postgraduate School"", ""Lehigh University""]"	0	1	1	1	0.8000000000000002	0.0	0.0	228	315
+5abe5cc755429976d4830afd	longest	"[""My Favorite Martian"", ""Amalgamated Dynamics""]"	0	0	0	0	0.22222222222222224	0.0	0.8571428571428571	0	371
+5abe5cc755429976d4830afd	direct	"[""Savage Sam (film)"", ""My Favorite Martian""]"	0	0	0	1	0.6666666666666665	0.0	0.8571428571428571	139	377
+5abe5cc755429976d4830afd	roles	"[""Savage Sam (film)"", ""My Favorite Martian""]"	0	0	0	1	0.6666666666666665	0.0	0.8571428571428571	261	377
+5ab29c94554299449642c933	longest	"[""Ann-Marie MacDonald"", ""Randall Jarrell""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	390
+5ab29c94554299449642c933	direct	"[""Ann-Marie MacDonald"", ""Randall Jarrell""]"	0	1	1	1	0.5714285714285715	1.0	1.0	135	390
+5ab29c94554299449642c933	roles	"[""Ann-Marie MacDonald"", ""Randall Jarrell""]"	1	1	1	1	0.5714285714285715	1.0	1.0	255	390
+5abd1c1455429924427fcefc	longest	"[""Boğaziçi University"", ""Süreyya Opera House""]"	0	1	1	1	0.7499999999999999	1.0	1.0	0	423
+5abd1c1455429924427fcefc	direct	"[""Boğaziçi University"", ""Süreyya Opera House""]"	0	1	1	1	0.7499999999999999	1.0	1.0	137	423
+5abd1c1455429924427fcefc	roles	"[""Boğaziçi University"", ""Süreyya Opera House""]"	0	1	1	1	0.7499999999999999	1.0	1.0	257	423
+5abc16ef5542993a06baf854	longest	"[""Australian Kelpie"", ""Chinese Chongqing Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	340
+5abc16ef5542993a06baf854	direct	"[""Australian Kelpie"", ""Chinese Chongqing Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	146	340
+5abc16ef5542993a06baf854	roles	"[""Australian Kelpie"", ""Chinese Chongqing Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	218	340
+5adc688b5542996e68525355	longest	"[""Bronx (cocktail)"", ""Blow Job (cocktail)""]"	1	1	1	1	0.5714285714285715	1.0	1.0	0	305
+5adc688b5542996e68525355	direct	"[""Bronx (cocktail)"", ""Blow Job (cocktail)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	126	305
+5adc688b5542996e68525355	roles	"[""Bronx (cocktail)"", ""Blow Job (cocktail)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	196	305
+5a810f7055429926c1cdacdf	longest	"[""Irish Water Spaniel"", ""Kaikadi (dog)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	358
+5a810f7055429926c1cdacdf	direct	"[""Irish Water Spaniel"", ""Kaikadi (dog)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	151	358
+5a810f7055429926c1cdacdf	roles	"[""Irish Water Spaniel"", ""Kaikadi (dog)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	315	358
+5a7e7b2055429934daa2fc2d	longest	"[""Appenzeller Sennenhund"", ""Thai Bangkaew Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	0	325
+5a7e7b2055429934daa2fc2d	direct	"[""Appenzeller Sennenhund"", ""Thai Bangkaew Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	150	325
+5a7e7b2055429934daa2fc2d	roles	"[""Appenzeller Sennenhund"", ""Thai Bangkaew Dog""]"	0	1	1	1	0.5714285714285715	1.0	1.0	292	325
+5ab3e5615542992ade7c6edd	longest	"[""The Silent Historian"", ""Sebastian Junger""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	442
+5ab3e5615542992ade7c6edd	direct	"[""The Silent Historian"", ""Restrepo (film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	143	442
+5ab3e5615542992ade7c6edd	roles	"[""The Silent Historian"", ""Restrepo (film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	213	442
+5a88988b5542993e715ac053	longest	"[""Brandy Alexander"", ""Tequila (song)""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	277
+5a88988b5542993e715ac053	direct	"[""Brandy Alexander"", ""Paloma (cocktail)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	122	299
+5a88988b5542993e715ac053	roles	"[""Brandy Alexander"", ""Paloma (cocktail)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	244	299
+5a8ff09b5542995651fb5085	longest	"[""Dodgy"", ""Pop rock""]"	0	1	0	0	0.25	0.0	0.0	0	337
+5a8ff09b5542995651fb5085	direct	"[""Dodgy"", ""Kane (Dutch band)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	145	312
+5a8ff09b5542995651fb5085	roles	"[""Dodgy"", ""Kane (Dutch band)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	267	312
+5ac031e0554299294b218f4c	longest	"[""Home on the Range (2004 film)"", ""Comic book""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	398
+5ac031e0554299294b218f4c	direct	"[""Home on the Range (2004 film)"", ""Ruse (comics)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	132	360
+5ac031e0554299294b218f4c	roles	"[""Home on the Range (2004 film)"", ""Ruse (comics)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	254	360
+5abec0695542997719eab5b6	longest	"[""Natural history"", ""The Rape of Europa (book)""]"	0	1	0	1	0.5714285714285715	0.0	0.0	0	324
+5abec0695542997719eab5b6	direct	"[""Life on Earth (TV series)"", ""The Rape of Europa (book)""]"	0	1	1	1	0.5714285714285715	0.0	0.0	137	322
+5abec0695542997719eab5b6	roles	"[""Life on Earth (TV series)"", ""The Rape of Europa (book)""]"	0	1	1	1	0.5714285714285715	0.0	0.0	257	322
+5a72364555429971e9dc9359	longest	"[""Egg white"", ""Clover Club Cocktail""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	317
+5a72364555429971e9dc9359	direct	"[""Clover Club Cocktail"", ""U-Boot (beer cocktail)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	128	330
+5a72364555429971e9dc9359	roles	"[""Clover Club Cocktail"", ""U-Boot (beer cocktail)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	200	330
+5a8e85e25542990e94052b2e	longest	"[""Stephan Elliott"", ""The Adventures of Priscilla, Queen of the Desert""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	431
+5a8e85e25542990e94052b2e	direct	"[""Paul Sloane (director)"", ""The Adventures of Priscilla, Queen of the Desert""]"	0	1	0	0	0.28571428571428575	1.0	1.0	186	475
+5a8e85e25542990e94052b2e	roles	"[""Paul Sloane (director)"", ""The Adventures of Priscilla, Queen of the Desert""]"	0	1	0	0	0.28571428571428575	1.0	1.0	328	475
+5a8ee12755429917b4a5bdfb	longest	"[""Elektor TV Games Computer"", ""Sharp Corporation""]"	1	1	1	1	0.5714285714285715	0.0	0.0	0	341
+5a8ee12755429917b4a5bdfb	direct	"[""Elektor TV Games Computer"", ""Sharp Corporation""]"	0	1	1	1	0.5714285714285715	0.0	0.0	128	341
+5a8ee12755429917b4a5bdfb	roles	"[""Elektor TV Games Computer"", ""Sharp Corporation""]"	0	1	1	1	0.5714285714285715	0.0	0.0	248	341
+5adc27e15542994650320c93	longest	"[""Call Me Lucky (film)"", ""Daniel Lindsay""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	318
+5adc27e15542994650320c93	direct	"[""Call Me Lucky (film)"", ""Undefeated (2011 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	151	351
+5adc27e15542994650320c93	roles	"[""Call Me Lucky (film)"", ""Undefeated (2011 film)""]"	0	1	1	1	0.5714285714285715	1.0	1.0	295	351
+5ab7043e5542991d32223752	longest	"[""T. E. Lawrence"", ""List of Nobel laureates in Physiology or Medicine""]"	1	1	0	0	0.28571428571428575	1.0	1.0	0	397
+5ab7043e5542991d32223752	direct	"[""T. E. Lawrence"", ""John Steinbeck""]"	0	1	1	1	0.5714285714285715	1.0	1.0	134	360
+5ab7043e5542991d32223752	roles	"[""T. E. Lawrence"", ""John Steinbeck""]"	0	1	1	1	0.5714285714285715	1.0	1.0	254	360
+5a8000dc5542994857a7688d	longest	"[""Creatures (video game series)"", ""Gargoyles (TV series)""]"	0	1	0	0	0.5	1.0	1.0	0	388
+5a8000dc5542994857a7688d	direct	"[""Gargoyles (TV series)"", ""Holes (film)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	145	427
+5a8000dc5542994857a7688d	roles	"[""Gargoyles (TV series)"", ""Holes (film)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	215	427
+5a798a57554299078472782b	longest	"[""Blue Öyster Cult (album)"", ""Eric Bloom""]"	0	1	0	1	0.5714285714285715	1.0	1.0	0	372
+5a798a57554299078472782b	direct	"[""Greg Lake"", ""Eric Bloom""]"	0	1	1	1	0.5714285714285715	1.0	1.0	128	354
+5a798a57554299078472782b	roles	"[""Greg Lake"", ""Eric Bloom""]"	0	1	1	1	0.5714285714285715	1.0	1.0	250	354
+5a7b65455542997c3ec97143	longest	"[""Precious metal (disambiguation)"", ""McIntyre Mines""]"	0	1	0	0	0.28571428571428575	1.0	1.0	0	313
+5a7b65455542997c3ec97143	direct	"[""McIntyre Mines"", ""Kemess Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	126	363
+5a7b65455542997c3ec97143	roles	"[""McIntyre Mines"", ""Kemess Mine""]"	0	1	1	1	0.5714285714285715	1.0	1.0	198	363
+5a775a8b5542994aec3b72a1	longest	"[""Take Me to Church"", ""A Rocket to the Moon""]"	0	1	0	1	0.5	1.0	1.0	0	393
+5a775a8b5542994aec3b72a1	direct	"[""A Rocket to the Moon"", ""Hozier (musician)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	143	401
+5a775a8b5542994aec3b72a1	roles	"[""A Rocket to the Moon"", ""Hozier (musician)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	263	401
+5ac2a6f8554299218029dae3	longest	"[""Pennsylvania State University"", ""University of Tennessee system""]"	0	1	1	1	0.7272727272727272	1.0	1.0	0	348
+5ac2a6f8554299218029dae3	direct	"[""Pennsylvania State University"", ""University of Tennessee system""]"	0	1	1	1	0.7272727272727272	1.0	1.0	124	348
+5ac2a6f8554299218029dae3	roles	"[""Pennsylvania State University"", ""University of Tennessee system""]"	0	1	1	1	0.7272727272727272	1.0	1.0	244	348
+5ab67dd1554299710c8d1eb0	longest	"[""Stolen Honor"", ""Jules Rosskam""]"	0	1	0	1	0.5	1.0	1.0	0	342
+5ab67dd1554299710c8d1eb0	direct	"[""Stolen Honor"", ""Transparent (film)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	156	375
+5ab67dd1554299710c8d1eb0	roles	"[""Stolen Honor"", ""Transparent (film)""]"	0	1	1	1	0.7499999999999999	1.0	1.0	278	375

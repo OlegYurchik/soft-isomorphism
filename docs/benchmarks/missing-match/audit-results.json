@@ -1,0 +1,131 @@
+{
+  "n": 114,
+  "nodes": 13055,
+  "edges": 14059,
+  "totals": {
+    "strict": {
+      "full": 0,
+      "ref_complete": 0,
+      "em": 0,
+      "answer_f1": 0.0,
+      "joint": 0,
+      "paid": 0,
+      "actual": 0,
+      "answered": 0,
+      "nonempty_without_em": 0
+    },
+    "names": {
+      "full": 4,
+      "ref_complete": 1,
+      "em": 3,
+      "answer_f1": 3.0,
+      "joint": 1,
+      "paid": 818,
+      "actual": 441,
+      "answered": 4,
+      "nonempty_without_em": 1
+    },
+    "local": {
+      "full": 2,
+      "ref_complete": 1,
+      "em": 1,
+      "answer_f1": 1.5714285714285716,
+      "joint": 0,
+      "paid": 321,
+      "actual": 120,
+      "answered": 2,
+      "nonempty_without_em": 1
+    },
+    "both": {
+      "full": 8,
+      "ref_complete": 2,
+      "em": 6,
+      "answer_f1": 6.571428571428571,
+      "joint": 1,
+      "paid": 1496,
+      "actual": 715,
+      "answered": 8,
+      "nonempty_without_em": 2
+    },
+    "bm25": {
+      "full": 114,
+      "ref_complete": 71,
+      "em": 73,
+      "answer_f1": 85.11286491286492,
+      "joint": 30,
+      "paid": 40500,
+      "actual": 28692,
+      "answered": 110,
+      "nonempty_without_em": 37
+    },
+    "strict_else_bm25": {
+      "full": 114,
+      "ref_complete": 71,
+      "em": 73,
+      "answer_f1": 85.11286491286492,
+      "joint": 30,
+      "paid": 40500,
+      "actual": 28692,
+      "answered": 110,
+      "nonempty_without_em": 37
+    },
+    "both_else_bm25": {
+      "full": 114,
+      "ref_complete": 67,
+      "em": 73,
+      "answer_f1": 85.11286491286492,
+      "joint": 28,
+      "paid": 39185,
+      "actual": 27385,
+      "answered": 110,
+      "nonempty_without_em": 37
+    }
+  },
+  "graph_reads": {
+    "strict": {
+      "edges": 401,
+      "sources": 0,
+      "edges_cap": 0,
+      "sources_cap": 0
+    },
+    "names": {
+      "edges": 419,
+      "sources": 64,
+      "edges_cap": 0,
+      "sources_cap": 0
+    },
+    "local": {
+      "edges": 441,
+      "sources": 3,
+      "edges_cap": 0,
+      "sources_cap": 0
+    },
+    "both": {
+      "edges": 459,
+      "sources": 75,
+      "edges_cap": 0,
+      "sources_cap": 0
+    }
+  },
+  "names_vs_strict": {
+    "wins": 1,
+    "losses": 0,
+    "p": 1.0,
+    "changed": 4
+  },
+  "local_vs_strict": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0,
+    "changed": 2
+  },
+  "both_vs_strict": {
+    "wins": 1,
+    "losses": 0,
+    "p": 1.0,
+    "changed": 8
+  },
+  "all_reference_indexed": 114,
+  "calls_new": 4,
+  "actual_new_tokens": 678
+}

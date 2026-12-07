@@ -1,0 +1,34 @@
+{
+  "test": {
+    "physically_complete": 27,
+    "unique_without_central": 2,
+    "unique_only_with_central": 7,
+    "unique_under_fixed_predicates": 9,
+    "has_indistinguishable_alternative": 18,
+    "at_least_100_alternatives": 5
+  },
+  "validation": {
+    "physically_complete": 172,
+    "unique_without_central": 19,
+    "unique_only_with_central": 62,
+    "unique_under_fixed_predicates": 81,
+    "has_indistinguishable_alternative": 91,
+    "at_least_100_alternatives": 20
+  },
+  "197": {
+    "physically_complete": 13,
+    "unique_without_central": 3,
+    "unique_only_with_central": 1,
+    "unique_under_fixed_predicates": 4,
+    "has_indistinguishable_alternative": 9,
+    "at_least_100_alternatives": 8
+  },
+  "229": {
+    "physically_complete": 10,
+    "unique_without_central": 2,
+    "unique_only_with_central": 0,
+    "unique_under_fixed_predicates": 2,
+    "has_indistinguishable_alternative": 8,
+    "at_least_100_alternatives": 5
+  }
+}

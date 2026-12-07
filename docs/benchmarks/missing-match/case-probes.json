@@ -1,0 +1,197 @@
+{
+  "5a7b782455429927d897bfd7": {
+    "question": "Staten Island Summer, starred what actress who was a cast member of \"Saturday Night Live\"?",
+    "trials": [
+      {
+        "edit": "original",
+        "individually_feasible": [
+          1,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "literal cast predicate alone",
+        "individually_feasible": [
+          1,
+          5
+        ],
+        "witness": null
+      },
+      {
+        "edit": "restore cast fact / cecily strong",
+        "individually_feasible": [
+          1,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "literal cast predicate and restored fact / cecily strong",
+        "individually_feasible": [
+          1,
+          6
+        ],
+        "witness": null
+      },
+      {
+        "edit": "restore cast fact / cecily legler strong",
+        "individually_feasible": [
+          1,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "literal cast predicate and restored fact / cecily legler strong",
+        "individually_feasible": [
+          1,
+          6
+        ],
+        "witness": [
+          [
+            [
+              "cecily legler strong",
+              "cast member of",
+              "saturday night live",
+              "positive"
+            ]
+          ],
+          [
+            [
+              "staten island summer",
+              "stars",
+              "cecily legler strong",
+              "positive"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "5ac51c2255429924173fb5b4": {
+    "question": "Neil B. Shulman was the associate producer of what 1991 American romantic comedy film directed by Michael Caton-Jones?",
+    "trials": [
+      {
+        "edit": "original",
+        "individually_feasible": [
+          0,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "resolve author name",
+        "individually_feasible": [
+          0,
+          1
+        ],
+        "witness": null
+      },
+      {
+        "edit": "licensed inverse of directed by",
+        "individually_feasible": [
+          1,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "name plus inverse",
+        "individually_feasible": [
+          1,
+          1
+        ],
+        "witness": [
+          [
+            [
+              "michael caton jones",
+              "directed",
+              "doc hollywood",
+              "positive"
+            ]
+          ],
+          [
+            [
+              "neil barnett shulman",
+              "is the associate producer of",
+              "doc hollywood",
+              "positive"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  "5a86399e5542994775f60733": {
+    "question": "Jihad: A Story of the Others is a documentary by the director who is of what descent?",
+    "trials": [
+      {
+        "edit": "original",
+        "individually_feasible": [
+          0,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "director as a variable",
+        "individually_feasible": [
+          1,
+          1
+        ],
+        "witness": [
+          [
+            [
+              "deeyah khan",
+              "has descent",
+              "punjabi pashtun descent",
+              "positive"
+            ]
+          ],
+          [
+            [
+              "jihad a story of the others",
+              "directed by",
+              "deeyah khan",
+              "positive"
+            ]
+          ]
+        ]
+      },
+      {
+        "edit": "use physical predicate name",
+        "individually_feasible": [
+          0,
+          0
+        ],
+        "witness": null
+      },
+      {
+        "edit": "variable plus physical predicate",
+        "individually_feasible": [
+          1,
+          1
+        ],
+        "witness": [
+          [
+            [
+              "deeyah khan",
+              "has descent",
+              "punjabi pashtun descent",
+              "positive"
+            ]
+          ],
+          [
+            [
+              "jihad a story of the others",
+              "directed by",
+              "deeyah khan",
+              "positive"
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

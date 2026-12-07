@@ -1,0 +1,120 @@
+{
+  "snapshot_load_wall_seconds": 16.761072754015913,
+  "case_setup_wall_seconds": 0.4852627819927875,
+  "index_wall_seconds": 3.588673916005064,
+  "snapshot_signed_entries_visited": 8104021,
+  "indexed_entities": 114690,
+  "indexed_ordered_pairs": 873156,
+  "splits": {
+    "dev": {
+      "base": {
+        "assignments": 234223,
+        "pair_lookups": 234223,
+        "property_entries": 7332,
+        "cpu_seconds": 0.2145690600000023,
+        "wall_seconds": 0.21607671500532888
+      },
+      "raw": {
+        "assignments": 234223,
+        "pair_lookups": 235212,
+        "property_entries": 7566,
+        "cpu_seconds": 0.20576205100000067,
+        "wall_seconds": 0.20696493799914606
+      },
+      "degree": {
+        "assignments": 234223,
+        "pair_lookups": 235282,
+        "property_entries": 7566,
+        "degree_lookups": 14,
+        "cpu_seconds": 0.20788995699999901,
+        "wall_seconds": 0.20916623499942943
+      },
+      "rnm": {
+        "assignments": 234223,
+        "pair_lookups": 235212,
+        "property_entries": 7566,
+        "degree_lookups": 14,
+        "cpu_seconds": 0.20656502799999998,
+        "wall_seconds": 0.20803804401657544
+      },
+      "f_only": {
+        "assignments": 234223,
+        "pair_lookups": 235212,
+        "property_entries": 7566,
+        "cpu_seconds": 0.20346339099999966,
+        "wall_seconds": 0.20472752701607533
+      },
+      "r_only": {
+        "assignments": 234223,
+        "pair_lookups": 235282,
+        "property_entries": 7704,
+        "signature_entries": 136,
+        "cpu_seconds": 0.20803466999999998,
+        "wall_seconds": 0.20941278099780902
+      },
+      "fr": {
+        "assignments": 234223,
+        "pair_lookups": 235282,
+        "property_entries": 7704,
+        "signature_entries": 136,
+        "cpu_seconds": 0.222296367000002,
+        "wall_seconds": 0.22386062997975387
+      }
+    },
+    "holdout": {
+      "base": {
+        "assignments": 216793,
+        "pair_lookups": 216793,
+        "property_entries": 5217,
+        "cpu_seconds": 0.19887832200000233,
+        "wall_seconds": 0.20009512698743492
+      },
+      "raw": {
+        "assignments": 216793,
+        "pair_lookups": 217763,
+        "property_entries": 5526,
+        "cpu_seconds": 0.185768723999999,
+        "wall_seconds": 0.18686598999192938
+      },
+      "degree": {
+        "assignments": 216793,
+        "pair_lookups": 217957,
+        "property_entries": 5526,
+        "degree_lookups": 40,
+        "cpu_seconds": 0.18430968499999878,
+        "wall_seconds": 0.18529685700195841
+      },
+      "rnm": {
+        "assignments": 216793,
+        "pair_lookups": 217763,
+        "property_entries": 5526,
+        "degree_lookups": 40,
+        "cpu_seconds": 0.1898062799999991,
+        "wall_seconds": 0.19104126500315033
+      },
+      "f_only": {
+        "assignments": 216793,
+        "pair_lookups": 217763,
+        "property_entries": 5526,
+        "cpu_seconds": 0.18857590500000043,
+        "wall_seconds": 0.18971677400986664
+      },
+      "r_only": {
+        "assignments": 216793,
+        "pair_lookups": 217957,
+        "property_entries": 5844,
+        "signature_entries": 281,
+        "cpu_seconds": 0.187740680000001,
+        "wall_seconds": 0.18885254798806272
+      },
+      "fr": {
+        "assignments": 216793,
+        "pair_lookups": 217957,
+        "property_entries": 5844,
+        "signature_entries": 281,
+        "cpu_seconds": 0.19980917299999845,
+        "wall_seconds": 0.201045547000831
+      }
+    }
+  }
+}

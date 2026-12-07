@@ -1,0 +1,79 @@
+{
+  "positive": {
+    "n": 46,
+    "issued": 24,
+    "labels": {
+      "whole_path": {
+        "S": 11,
+        "I": 35
+      },
+      "whole_edges": {
+        "S": 9,
+        "I": 37
+      },
+      "conditions": {
+        "S": 9,
+        "I": 37
+      }
+    },
+    "exact": {
+      "whole_path": 14,
+      "whole_edges": 13,
+      "conditions": 13
+    },
+    "vs": {
+      "whole_path": {
+        "wins": 0,
+        "losses": 2,
+        "p": 0.5,
+        "different": 4
+      },
+      "whole_edges": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "different": 5
+      }
+    }
+  },
+  "negative": {
+    "n": 60,
+    "issued": 1,
+    "labels": {
+      "whole_path": {
+        "I": 60
+      },
+      "whole_edges": {
+        "I": 60
+      },
+      "conditions": {
+        "I": 60
+      }
+    },
+    "exact": {
+      "whole_path": 0,
+      "whole_edges": 0,
+      "conditions": 0
+    },
+    "vs": {
+      "whole_path": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "different": 1
+      },
+      "whole_edges": {
+        "wins": 0,
+        "losses": 0,
+        "p": 1.0,
+        "different": 0
+      }
+    }
+  },
+  "judge": {
+    "model": "iairlab/qwen3.8-27b",
+    "unique": 115,
+    "requests": 34,
+    "tokens": 10817
+  }
+}

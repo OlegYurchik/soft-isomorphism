@@ -1,0 +1,173 @@
+{
+  "agreement": {
+    "local": {
+      "binary_agree": 51,
+      "by_label": {
+        "I/I": 15,
+        "I/S": 21,
+        "S/I": 3,
+        "S/S": 31,
+        "U/I": 5,
+        "U/S": 15
+      },
+      "nonempty": 90
+    },
+    "pilot": {
+      "binary_agree": 35,
+      "by_label": {
+        "I/I": 17,
+        "I/S": 17,
+        "S/I": 3,
+        "S/S": 16,
+        "U/I": 2,
+        "U/S": 5
+      },
+      "nonempty": 60
+    }
+  },
+  "local": {
+    "codex": {
+      "context": {
+        "issued_false": 0,
+        "on_false": {
+          "I": 60
+        },
+        "on_true": {
+          "I": 24,
+          "S": 22,
+          "U": 14
+        }
+      },
+      "local_context": {
+        "issued_false": 0,
+        "on_false": {
+          "I": 60
+        },
+        "on_true": {
+          "I": 21,
+          "S": 24,
+          "U": 15
+        }
+      },
+      "paired": {
+        "context": {
+          "losses": 0,
+          "p": 0.5,
+          "wins": 2
+        },
+        "words": {
+          "losses": 0,
+          "p": 1.0,
+          "wins": 0
+        }
+      },
+      "words": {
+        "issued_false": 0,
+        "on_false": {
+          "I": 60
+        },
+        "on_true": {
+          "I": 20,
+          "S": 24,
+          "U": 16
+        }
+      }
+    },
+    "difference_if_disputes_go_either_way": {
+      "context": [
+        -5,
+        8
+      ],
+      "words": [
+        -7,
+        9
+      ]
+    },
+    "different_inputs": {
+      "context": 14,
+      "words": 22
+    },
+    "qwen": {
+      "context": {
+        "issued_false": 0,
+        "on_false": {
+          "I": 60
+        },
+        "on_true": {
+          "I": 15,
+          "S": 45
+        }
+      },
+      "local_context": {
+        "issued_false": 0,
+        "on_false": {
+          "I": 60
+        },
+        "on_true": {
+          "I": 14,
+          "S": 46
+        }
+      },
+      "paired": {
+        "context": {
+          "losses": 1,
+          "p": 1.0,
+          "wins": 2
+        },
+        "words": {
+          "losses": 1,
+          "p": 0.625,
+          "wins": 3
+        }
+      },
+      "words": {
+        "issued_false": 0,
+        "on_false": {
+          "I": 60
+        },
+        "on_true": {
+          "I": 16,
+          "S": 44
+        }
+      }
+    },
+    "targeted_review": {
+      "claims": 27,
+      "evidence_sets": 58
+    }
+  },
+  "pilot": {
+    "codex": {
+      "annotation": {
+        "I": 16,
+        "S": 10,
+        "U": 4
+      },
+      "context": {
+        "I": 18,
+        "S": 9,
+        "U": 3
+      },
+      "paired": {
+        "losses": 3,
+        "p": 1.0,
+        "wins": 2
+      }
+    },
+    "qwen": {
+      "annotation": {
+        "I": 8,
+        "S": 22
+      },
+      "context": {
+        "I": 14,
+        "S": 16
+      },
+      "paired": {
+        "losses": 7,
+        "p": 0.0703125,
+        "wins": 1
+      }
+    }
+  }
+}

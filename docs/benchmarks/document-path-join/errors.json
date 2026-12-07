@@ -1,0 +1,624 @@
+[
+  {
+    "article": "web_nlg_en-test-189",
+    "split": "test",
+    "gold": [
+      "Israel",
+      "Liselotte_Grschebina"
+    ],
+    "selected": [
+      "Israel",
+      "Amnon_Carmeli"
+    ],
+    "selected_evidence": [
+      [
+        "Israel",
+        "longName",
+        "\"State of Israel\""
+      ],
+      [
+        "Amnon_Carmeli",
+        "deathPlace",
+        "Israel"
+      ],
+      [
+        "Amnon_Carmeli",
+        "birthPlace",
+        "Petah_Tikva"
+      ],
+      [
+        "Petah_Tikva",
+        "meaning",
+        "\"Opening of hope\""
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 3,
+        "role": "longName",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Israel",
+          "longName",
+          "\"State of Israel\""
+        ]
+      },
+      {
+        "h": 1,
+        "t": 0,
+        "role": "deathPlace",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Liselotte_Grschebina",
+          "deathPlace",
+          "Israel"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 4,
+        "role": "deathPlace",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Liselotte_Grschebina",
+          "deathPlace",
+          "Petah_Tikva"
+        ]
+      },
+      {
+        "h": 4,
+        "t": 2,
+        "role": "meaning",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Petah_Tikva",
+          "meaning",
+          "\"Opening of hope\""
+        ]
+      }
+    ],
+    "stopped": true,
+    "correct_candidate_seen": false,
+    "selected_score": 3570599,
+    "gold_score": 4000000
+  },
+  {
+    "article": "web_nlg_en-test-1123",
+    "split": "test",
+    "gold": [
+      "Mermaid_(Train_song)",
+      "Train_(band)"
+    ],
+    "selected": [
+      "...Nothing_Like_the_Sun",
+      "Hugh_Padgham"
+    ],
+    "selected_evidence": [
+      [
+        "...Nothing_Like_the_Sun",
+        "genre",
+        "Reggae"
+      ],
+      [
+        "...Nothing_Like_the_Sun",
+        "producer",
+        "Hugh_Padgham"
+      ],
+      [
+        "Hugh_Padgham",
+        "genre",
+        "Pop_rock"
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 3,
+        "role": "genre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Mermaid_(Train_song)",
+          "genre",
+          "Reggae"
+        ]
+      },
+      {
+        "h": 0,
+        "t": 1,
+        "role": "musicalBand",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Mermaid_(Train_song)",
+          "musicalBand",
+          "Train_(band)"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 2,
+        "role": "genre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Train_(band)",
+          "genre",
+          "Pop_rock"
+        ]
+      }
+    ],
+    "stopped": true,
+    "correct_candidate_seen": false,
+    "selected_score": 2390295,
+    "gold_score": 3000000
+  },
+  {
+    "article": "web_nlg_en-test-1304",
+    "split": "test",
+    "gold": [
+      "The_Honeymoon_Killers_(American_band)",
+      "Turn_Me_On_(album)"
+    ],
+    "selected": [
+      "Pussy_Galore_(band)",
+      "1_Yr_Live"
+    ],
+    "selected_evidence": [
+      [
+        "Pussy_Galore_(band)",
+        "genre",
+        "Noise_rock"
+      ],
+      [
+        "1_Yr_Live",
+        "artist",
+        "Pussy_Galore_(band)"
+      ],
+      [
+        "1_Yr_Live",
+        "genre",
+        "Punk_blues"
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 2,
+        "role": "genre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "The_Honeymoon_Killers_(American_band)",
+          "genre",
+          "Noise_rock"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 0,
+        "role": "artist",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Turn_Me_On_(album)",
+          "artist",
+          "The_Honeymoon_Killers_(American_band)"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 3,
+        "role": "genre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Turn_Me_On_(album)",
+          "genre",
+          "Punk_blues"
+        ]
+      }
+    ],
+    "stopped": true,
+    "correct_candidate_seen": false,
+    "selected_score": 3000000,
+    "gold_score": 3000000
+  },
+  {
+    "article": "web_nlg_en-test-1655",
+    "split": "test",
+    "gold": [
+      "Noise_rock",
+      "Turn_Me_On_(album)"
+    ],
+    "selected": [
+      "Noise_rock",
+      "1_Yr_Live"
+    ],
+    "selected_evidence": [
+      [
+        "Noise_rock",
+        "musicFusionGenre",
+        "Noise_pop"
+      ],
+      [
+        "1_Yr_Live",
+        "genre",
+        "Noise_rock"
+      ],
+      [
+        "1_Yr_Live",
+        "genre",
+        "Punk_blues"
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 2,
+        "role": "musicFusionGenre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Noise_rock",
+          "musicFusionGenre",
+          "Noise_pop"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 0,
+        "role": "genre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Turn_Me_On_(album)",
+          "genre",
+          "Noise_rock"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 3,
+        "role": "genre",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Turn_Me_On_(album)",
+          "genre",
+          "Punk_blues"
+        ]
+      }
+    ],
+    "stopped": true,
+    "correct_candidate_seen": false,
+    "selected_score": 3000000,
+    "gold_score": 3000000
+  },
+  {
+    "article": "web_nlg_en-validation-1385",
+    "split": "validation",
+    "gold": [
+      "Agra_Airport",
+      "Uttar_Pradesh"
+    ],
+    "selected": [
+      "Agra_airport",
+      "Uttar_Pradesh"
+    ],
+    "selected_evidence": [
+      [
+        "Agra_airport",
+        "icaoLocationIdentifier",
+        "\"VIAG\""
+      ],
+      [
+        "Agra_airport",
+        "location",
+        "Uttar_Pradesh"
+      ],
+      [
+        "Uttar_Pradesh",
+        "isPartOf",
+        "Awadh"
+      ],
+      [
+        "Uttar_Pradesh",
+        "isPartOf",
+        "Bundelkhand"
+      ],
+      [
+        "Uttar_Pradesh",
+        "leaderName",
+        "Ram_Naik"
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 2,
+        "role": "icaoLocationIdentifier",
+        "any_orientation": false,
+        "directed": false,
+        "soft": false,
+        "score": 0,
+        "best": null
+      },
+      {
+        "h": 0,
+        "t": 1,
+        "role": "location",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Agra_Airport",
+          "location",
+          "Uttar_Pradesh"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 3,
+        "role": "isPartOf",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Uttar_Pradesh",
+          "isPartOf",
+          "Awadh"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 4,
+        "role": "isPartOf",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Uttar_Pradesh",
+          "isPartOf",
+          "Bundelkhand"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 5,
+        "role": "leader",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 840147,
+        "best": [
+          "Uttar_Pradesh",
+          "leaderName",
+          "Ram_Naik"
+        ]
+      }
+    ],
+    "stopped": false,
+    "correct_candidate_seen": false,
+    "selected_score": 4840147,
+    "gold_score": null
+  },
+  {
+    "article": "web_nlg_en-validation-1331",
+    "split": "validation",
+    "gold": [
+      "Alvah_Sabin",
+      "Whig_Party_(United_States)"
+    ],
+    "selected": [
+      "Ahiman_Louis_Miner",
+      "Whig_Party_(United_States)"
+    ],
+    "selected_evidence": [
+      [
+        "Ahiman_Louis_Miner",
+        "party",
+        "Whig_Party_(United_States)"
+      ],
+      [
+        "Ahiman_Louis_Miner",
+        "state",
+        "Vermont"
+      ],
+      [
+        "Vermont",
+        "largestCity",
+        "Burlington,_Vermont"
+      ],
+      [
+        "Whig_Party_(United_States)",
+        "leader",
+        "Daniel_Webster"
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 1,
+        "role": "party",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Alvah_Sabin",
+          "party",
+          "Whig_Party_(United_States)"
+        ]
+      },
+      {
+        "h": 0,
+        "t": 4,
+        "role": "region",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Alvah_Sabin",
+          "region",
+          "Vermont"
+        ]
+      },
+      {
+        "h": 4,
+        "t": 2,
+        "role": "largestCity",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Vermont",
+          "largestCity",
+          "Burlington,_Vermont"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 3,
+        "role": "leader",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Whig_Party_(United_States)",
+          "leader",
+          "Daniel_Webster"
+        ]
+      }
+    ],
+    "stopped": true,
+    "correct_candidate_seen": false,
+    "selected_score": 3500332,
+    "gold_score": 4000000
+  },
+  {
+    "article": "web_nlg_en-validation-1142",
+    "split": "validation",
+    "gold": [
+      "Alan_Martin_(footballer)",
+      "Clyde_F.C."
+    ],
+    "selected": [
+      "Aron_Wilford",
+      "Clyde_F.C."
+    ],
+    "selected_evidence": [
+      [
+        "Aron_Wilford",
+        "clubs",
+        "Barrow_A.F.C."
+      ],
+      [
+        "Aron_Wilford",
+        "clubs",
+        "Clyde_F.C."
+      ],
+      [
+        "Clyde_F.C.",
+        "ground",
+        "Broadwood_Stadium"
+      ],
+      [
+        "Clyde_F.C.",
+        "manager",
+        "Barry_Ferguson"
+      ]
+    ],
+    "gold_edges": [
+      {
+        "h": 0,
+        "t": 2,
+        "role": "club",
+        "any_orientation": false,
+        "directed": false,
+        "soft": false,
+        "score": 0,
+        "best": null
+      },
+      {
+        "h": 0,
+        "t": 1,
+        "role": "club",
+        "any_orientation": false,
+        "directed": false,
+        "soft": false,
+        "score": 0,
+        "best": null
+      },
+      {
+        "h": 1,
+        "t": 4,
+        "role": "ground",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Clyde_F.C.",
+          "ground",
+          "Broadwood_Stadium"
+        ]
+      },
+      {
+        "h": 1,
+        "t": 3,
+        "role": "manager",
+        "any_orientation": true,
+        "directed": true,
+        "soft": true,
+        "score": 1000000,
+        "best": [
+          "Clyde_F.C.",
+          "manager",
+          "Barry_Ferguson"
+        ]
+      }
+    ],
+    "stopped": true,
+    "correct_candidate_seen": false,
+    "selected_score": 3731582,
+    "gold_score": null
+  }
+]

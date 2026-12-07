@@ -1,0 +1,58 @@
+{
+  "evaluation": {
+    "counts": {
+      "questions": 500,
+      "all_gold_in_source_index": 219,
+      "planned": 208,
+      "gold_in_index_plan_but_no_complete_match": 114,
+      "no_search_plan": 226,
+      "invalid_query": 66,
+      "full_without_token_cap": 16,
+      "full_over_256": 0,
+      "full_over_128": 2,
+      "planned_with_allowed_two_hop_rule": 20
+    },
+    "examples": [
+      {
+        "qid": "5ab1ea0a554299340b52542a",
+        "question": "What is the full name of the company co founded by Jay Van Andel?",
+        "source_tokens": 58,
+        "all_gold_shown": false
+      },
+      {
+        "qid": "5ab3244c554299233954ff29",
+        "question": "What boy band formed in Orlando, Florida in 1993 performed at the 2001 Kids Choice Awards?",
+        "source_tokens": 71,
+        "all_gold_shown": true
+      },
+      {
+        "qid": "5a74f7405542996c70cfae59",
+        "question": "Which agreement resulted from multi-party talks held in St Andrews in Fife, Scotland and was opposed by the Concerned Republicans?",
+        "source_tokens": 194,
+        "all_gold_shown": false
+      },
+      {
+        "qid": "5ae60426554299546bf83019",
+        "question": "Which American Space Western animated series did Celebrity Home Entertainment released ",
+        "source_tokens": 133,
+        "all_gold_shown": true
+      },
+      {
+        "qid": "5ae22a08554299234fd0440b",
+        "question": "Which Canadian heavy metal band is Safe  the second EP by ",
+        "source_tokens": 71,
+        "all_gold_shown": true
+      }
+    ]
+  },
+  "musique": {
+    "counts": {
+      "questions": 40,
+      "all_gold_in_source_index": 6,
+      "planned": 7,
+      "no_search_plan": 25,
+      "invalid_query": 8
+    },
+    "examples": []
+  }
+}

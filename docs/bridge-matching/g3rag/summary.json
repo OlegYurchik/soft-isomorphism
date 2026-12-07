@@ -1,0 +1,396 @@
+{
+  "hotpotqa": {
+    "Qwen3": {
+      "n": 1000,
+      "arms": {
+        "author2": {
+          "both": 711,
+          "recall": 0.8485,
+          "context_tokens": 221649
+        },
+        "link2": {
+          "both": 725,
+          "recall": 0.855,
+          "context_tokens": 219979
+        },
+        "exact2": {
+          "both": 724,
+          "recall": 0.8545,
+          "context_tokens": 219998
+        },
+        "author5": {
+          "both": 795,
+          "recall": 0.8935,
+          "context_tokens": 613408
+        },
+        "adaptive": {
+          "both": 792,
+          "recall": 0.8915,
+          "context_tokens": 506286
+        },
+        "adaptive_original_order": {
+          "both": 778,
+          "recall": 0.885,
+          "context_tokens": 507956
+        }
+      },
+      "pairs": {
+        "link2_vs_author2": {
+          "wins": 15,
+          "losses": 1,
+          "p": 0.000518798828125,
+          "changed": 20,
+          "longer_contexts": 0
+        },
+        "link2_vs_exact2": {
+          "wins": 1,
+          "losses": 0,
+          "p": 1.0,
+          "changed": 1,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_author5": {
+          "wins": 0,
+          "losses": 3,
+          "p": 0.25,
+          "changed": 264,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_adaptive_original_order": {
+          "wins": 15,
+          "losses": 1,
+          "p": 0.000518798828125,
+          "changed": 20,
+          "longer_contexts": 0
+        }
+      }
+    },
+    "NV2": {
+      "n": 1000,
+      "arms": {
+        "author2": {
+          "both": 755,
+          "recall": 0.872,
+          "context_tokens": 217681
+        },
+        "link2": {
+          "both": 760,
+          "recall": 0.8745,
+          "context_tokens": 217144
+        },
+        "exact2": {
+          "both": 760,
+          "recall": 0.8745,
+          "context_tokens": 217224
+        },
+        "author5": {
+          "both": 872,
+          "recall": 0.933,
+          "context_tokens": 595590
+        },
+        "adaptive": {
+          "both": 867,
+          "recall": 0.9305,
+          "context_tokens": 505466
+        },
+        "adaptive_original_order": {
+          "both": 862,
+          "recall": 0.928,
+          "context_tokens": 506003
+        }
+      },
+      "pairs": {
+        "link2_vs_author2": {
+          "wins": 6,
+          "losses": 1,
+          "p": 0.125,
+          "changed": 10,
+          "longer_contexts": 0
+        },
+        "link2_vs_exact2": {
+          "wins": 0,
+          "losses": 0,
+          "p": 1.0,
+          "changed": 1,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_author5": {
+          "wins": 0,
+          "losses": 5,
+          "p": 0.0625,
+          "changed": 231,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_adaptive_original_order": {
+          "wins": 6,
+          "losses": 1,
+          "p": 0.125,
+          "changed": 10,
+          "longer_contexts": 0
+        }
+      }
+    }
+  },
+  "2wikimultihopqa": {
+    "Qwen3": {
+      "n": 1000,
+      "arms": {
+        "author2": {
+          "both": 468,
+          "recall": 0.724,
+          "context_tokens": 292009
+        },
+        "link2": {
+          "both": 488,
+          "recall": 0.73425,
+          "context_tokens": 288495
+        },
+        "exact2": {
+          "both": 487,
+          "recall": 0.73375,
+          "context_tokens": 288708
+        },
+        "author5": {
+          "both": 585,
+          "recall": 0.79875,
+          "context_tokens": 730129
+        },
+        "adaptive": {
+          "both": 579,
+          "recall": 0.79575,
+          "context_tokens": 602000
+        },
+        "adaptive_original_order": {
+          "both": 559,
+          "recall": 0.7855,
+          "context_tokens": 605514
+        }
+      },
+      "pairs": {
+        "link2_vs_author2": {
+          "wins": 22,
+          "losses": 2,
+          "p": 3.5881996154785156e-05,
+          "changed": 31,
+          "longer_contexts": 0
+        },
+        "link2_vs_exact2": {
+          "wins": 1,
+          "losses": 0,
+          "p": 1.0,
+          "changed": 3,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_author5": {
+          "wins": 0,
+          "losses": 6,
+          "p": 0.03125,
+          "changed": 244,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_adaptive_original_order": {
+          "wins": 22,
+          "losses": 2,
+          "p": 3.5881996154785156e-05,
+          "changed": 31,
+          "longer_contexts": 0
+        }
+      },
+      "two_gold_only": {
+        "n": 765,
+        "arms": {
+          "author2": {
+            "both": 468,
+            "recall": 0.8013071895424837,
+            "context_tokens": 243808
+          },
+          "link2": {
+            "both": 488,
+            "recall": 0.8143790849673203,
+            "context_tokens": 240298
+          },
+          "exact2": {
+            "both": 487,
+            "recall": 0.8137254901960784,
+            "context_tokens": 240511
+          },
+          "author5": {
+            "both": 580,
+            "recall": 0.8758169934640523,
+            "context_tokens": 595437
+          },
+          "adaptive": {
+            "both": 574,
+            "recall": 0.8718954248366013,
+            "context_tokens": 474791
+          },
+          "adaptive_original_order": {
+            "both": 554,
+            "recall": 0.8588235294117647,
+            "context_tokens": 478301
+          }
+        },
+        "pairs": {
+          "link2_vs_author2": {
+            "wins": 22,
+            "losses": 2,
+            "p": 3.5881996154785156e-05,
+            "changed": 30,
+            "longer_contexts": 0
+          },
+          "link2_vs_exact2": {
+            "wins": 1,
+            "losses": 0,
+            "p": 1.0,
+            "changed": 3,
+            "longer_contexts": 0
+          },
+          "adaptive_vs_author5": {
+            "wins": 0,
+            "losses": 6,
+            "p": 0.03125,
+            "changed": 227,
+            "longer_contexts": 0
+          },
+          "adaptive_vs_adaptive_original_order": {
+            "wins": 22,
+            "losses": 2,
+            "p": 3.5881996154785156e-05,
+            "changed": 30,
+            "longer_contexts": 0
+          }
+        }
+      }
+    },
+    "NV2": {
+      "n": 1000,
+      "arms": {
+        "author2": {
+          "both": 460,
+          "recall": 0.7175,
+          "context_tokens": 286375
+        },
+        "link2": {
+          "both": 485,
+          "recall": 0.73025,
+          "context_tokens": 282991
+        },
+        "exact2": {
+          "both": 484,
+          "recall": 0.72975,
+          "context_tokens": 283025
+        },
+        "author5": {
+          "both": 632,
+          "recall": 0.8215,
+          "context_tokens": 702081
+        },
+        "adaptive": {
+          "both": 628,
+          "recall": 0.8185,
+          "context_tokens": 577729
+        },
+        "adaptive_original_order": {
+          "both": 603,
+          "recall": 0.80575,
+          "context_tokens": 581113
+        }
+      },
+      "pairs": {
+        "link2_vs_author2": {
+          "wins": 26,
+          "losses": 1,
+          "p": 4.172325134277344e-07,
+          "changed": 38,
+          "longer_contexts": 0
+        },
+        "link2_vs_exact2": {
+          "wins": 1,
+          "losses": 0,
+          "p": 1.0,
+          "changed": 2,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_author5": {
+          "wins": 0,
+          "losses": 4,
+          "p": 0.125,
+          "changed": 231,
+          "longer_contexts": 0
+        },
+        "adaptive_vs_adaptive_original_order": {
+          "wins": 26,
+          "losses": 1,
+          "p": 4.172325134277344e-07,
+          "changed": 38,
+          "longer_contexts": 0
+        }
+      },
+      "two_gold_only": {
+        "n": 765,
+        "arms": {
+          "author2": {
+            "both": 460,
+            "recall": 0.7928104575163398,
+            "context_tokens": 237921
+          },
+          "link2": {
+            "both": 485,
+            "recall": 0.8091503267973856,
+            "context_tokens": 234983
+          },
+          "exact2": {
+            "both": 484,
+            "recall": 0.8084967320261438,
+            "context_tokens": 235017
+          },
+          "author5": {
+            "both": 631,
+            "recall": 0.9084967320261438,
+            "context_tokens": 575688
+          },
+          "adaptive": {
+            "both": 627,
+            "recall": 0.9058823529411765,
+            "context_tokens": 463064
+          },
+          "adaptive_original_order": {
+            "both": 602,
+            "recall": 0.8895424836601307,
+            "context_tokens": 466002
+          }
+        },
+        "pairs": {
+          "link2_vs_author2": {
+            "wins": 26,
+            "losses": 1,
+            "p": 4.172325134277344e-07,
+            "changed": 33,
+            "longer_contexts": 0
+          },
+          "link2_vs_exact2": {
+            "wins": 1,
+            "losses": 0,
+            "p": 1.0,
+            "changed": 2,
+            "longer_contexts": 0
+          },
+          "adaptive_vs_author5": {
+            "wins": 0,
+            "losses": 4,
+            "p": 0.125,
+            "changed": 200,
+            "longer_contexts": 0
+          },
+          "adaptive_vs_adaptive_original_order": {
+            "wins": 26,
+            "losses": 1,
+            "p": 4.172325134277344e-07,
+            "changed": 33,
+            "longer_contexts": 0
+          }
+        }
+      }
+    }
+  }
+}

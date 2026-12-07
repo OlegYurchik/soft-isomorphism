@@ -1,0 +1,38 @@
+{
+  "previous": {
+    "people": 13,
+    "roles": {
+      "soccer player": 10,
+      "ice hockey player": 2,
+      "basketball player": 1
+    },
+    "claims": 13,
+    "supported_by_depth": [
+      0,
+      0,
+      2
+    ],
+    "alternative_sport_found": 0
+  },
+  "additional": {
+    "people": 3,
+    "roles": {
+      "soccer player": 2,
+      "ice hockey player": 1
+    },
+    "claims": 6,
+    "supported_by_depth": [
+      0,
+      0,
+      0
+    ],
+    "alternative_sport_found": 0
+  },
+  "excluded": {
+    "previous_not_unique": 1
+  },
+  "followup_inventory": {
+    "positive_dev_texts": 1254,
+    "endpoint_pairs": 468
+  }
+}

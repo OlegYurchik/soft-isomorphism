@@ -1,0 +1,35 @@
+{
+  "splits": {
+    "test": {
+      "rows": 1779,
+      "source_graphs": 1779,
+      "shape_graphs": 253,
+      "fragment_occurrences": 1087,
+      "feasible_graphs": 91,
+      "feasible_distinct_fragments": 153,
+      "confirmed_graphs": 5,
+      "confirmed_distinct_fragments": 5,
+      "possible_graphs": 5,
+      "possible_distinct_fragments": 5
+    },
+    "validation": {
+      "rows": 1667,
+      "source_graphs": 1665,
+      "shape_graphs": 259,
+      "fragment_occurrences": 691,
+      "feasible_graphs": 156,
+      "feasible_distinct_fragments": 296,
+      "confirmed_graphs": 1,
+      "confirmed_distinct_fragments": 2,
+      "possible_graphs": 2,
+      "possible_distinct_fragments": 3
+    }
+  },
+  "totals": {
+    "distinct_fragments": 1072,
+    "feasible": 443,
+    "confirmed": 7,
+    "possible": 8,
+    "diagnostic_search_reads": 4751362
+  }
+}

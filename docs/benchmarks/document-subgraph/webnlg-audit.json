@@ -1,0 +1,596 @@
+{
+  "counts": {
+    "two_junctions": 30,
+    "all_pairs_adjacent": 18,
+    "all_direct_exact": 9
+  },
+  "cases": [
+    {
+      "id": "dev/Athlete/5/Id4",
+      "text": "Aleksandr Prudnikov is an associate of the youth side of FC Spartak Moscow. He plays for the Amkar Perm football club and the Terek Grozny FC which is managed by Rashid Rakhimov. The latter football club is in Grozny.",
+      "edges": [
+        [
+          "Aleksandr_Prudnikov",
+          "club",
+          "FC_Amkar_Perm"
+        ],
+        [
+          "Aleksandr_Prudnikov",
+          "club",
+          "FC_Terek_Grozny"
+        ],
+        [
+          "Aleksandr_Prudnikov",
+          "youthclub",
+          "FC_Spartak_Moscow"
+        ],
+        [
+          "FC_Terek_Grozny",
+          "ground",
+          "Grozny"
+        ],
+        [
+          "FC_Terek_Grozny",
+          "manager",
+          "Rashid_Rakhimov"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Aleksandr_Prudnikov",
+            "club",
+            "FC_Amkar_Perm"
+          ],
+          "available": [
+            [
+              "Aleksandr_Prudnikov",
+              "clubs",
+              "FC_Amkar_Perm"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "currentclub",
+              "FC_Amkar_Perm"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "team",
+              "FC_Amkar_Perm"
+            ]
+          ]
+        },
+        {
+          "edge": [
+            "Aleksandr_Prudnikov",
+            "club",
+            "FC_Terek_Grozny"
+          ],
+          "available": [
+            [
+              "Aleksandr_Prudnikov",
+              "team",
+              "FC_Terek_Grozny"
+            ]
+          ]
+        },
+        {
+          "edge": [
+            "Aleksandr_Prudnikov",
+            "youthclub",
+            "FC_Spartak_Moscow"
+          ],
+          "available": [
+            [
+              "Aleksandr_Prudnikov",
+              "clubs",
+              "FC_Spartak_Moscow"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "team",
+              "FC_Spartak_Moscow"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "youthclubs",
+              "FC_Spartak_Moscow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Athlete/5/Id6",
+      "text": "Alessio Romagnoli belongs to A.C. Milan and plays for U.C. Sampdoria and Italy's national under-17 football team. A C Milan is managed by Siniša Mihajlović and includes chairman Silvio Berlusconi.",
+      "edges": [
+        [
+          "A.C._Milan",
+          "chairman",
+          "Silvio_Berlusconi"
+        ],
+        [
+          "A.C._Milan",
+          "manager",
+          "Siniša_Mihajlović"
+        ],
+        [
+          "Alessio_Romagnoli",
+          "club",
+          "Italy_national_under-17_football_team"
+        ],
+        [
+          "Alessio_Romagnoli",
+          "club",
+          "U.C._Sampdoria"
+        ],
+        [
+          "Alessio_Romagnoli",
+          "currentclub",
+          "A.C._Milan"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Alessio_Romagnoli",
+            "club",
+            "Italy_national_under-17_football_team"
+          ],
+          "available": [
+            [
+              "Alessio_Romagnoli",
+              "nationalteam",
+              "Italy_national_under-17_football_team"
+            ],
+            [
+              "Alessio_Romagnoli",
+              "team",
+              "Italy_national_under-17_football_team"
+            ]
+          ]
+        },
+        {
+          "edge": [
+            "Alessio_Romagnoli",
+            "club",
+            "U.C._Sampdoria"
+          ],
+          "available": [
+            [
+              "Alessio_Romagnoli",
+              "team",
+              "U.C._Sampdoria"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Athlete/5/Id7",
+      "text": "Aleksandr Prudnikov played for FC Spartak Moscow's youth team and later for FC Dynamo Moscow. He has also been signed to Grozy based FC Terek Grozny, who are managed by Rashid Rakhimov.",
+      "edges": [
+        [
+          "Aleksandr_Prudnikov",
+          "club",
+          "FC_Dynamo_Moscow"
+        ],
+        [
+          "Aleksandr_Prudnikov",
+          "club",
+          "FC_Terek_Grozny"
+        ],
+        [
+          "Aleksandr_Prudnikov",
+          "youthclub",
+          "FC_Spartak_Moscow"
+        ],
+        [
+          "FC_Terek_Grozny",
+          "ground",
+          "Grozny"
+        ],
+        [
+          "FC_Terek_Grozny",
+          "manager",
+          "Rashid_Rakhimov"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Aleksandr_Prudnikov",
+            "club",
+            "FC_Dynamo_Moscow"
+          ],
+          "available": [
+            [
+              "Aleksandr_Prudnikov",
+              "clubs",
+              "FC_Dynamo_Moscow"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "team",
+              "FC_Dynamo_Moscow"
+            ]
+          ]
+        },
+        {
+          "edge": [
+            "Aleksandr_Prudnikov",
+            "club",
+            "FC_Terek_Grozny"
+          ],
+          "available": [
+            [
+              "Aleksandr_Prudnikov",
+              "team",
+              "FC_Terek_Grozny"
+            ]
+          ]
+        },
+        {
+          "edge": [
+            "Aleksandr_Prudnikov",
+            "youthclub",
+            "FC_Spartak_Moscow"
+          ],
+          "available": [
+            [
+              "Aleksandr_Prudnikov",
+              "clubs",
+              "FC_Spartak_Moscow"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "team",
+              "FC_Spartak_Moscow"
+            ],
+            [
+              "Aleksandr_Prudnikov",
+              "youthclubs",
+              "FC_Spartak_Moscow"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Food/5/Id19",
+      "text": "Enrique Pena Nieto is the leader of Mexico which is where they speak Spanish and eat bionico, flavoured with honey, for dessert.",
+      "edges": [
+        [
+          "Bionico",
+          "country",
+          "Mexico"
+        ],
+        [
+          "Bionico",
+          "course",
+          "Dessert"
+        ],
+        [
+          "Bionico",
+          "dishVariation",
+          "Honey"
+        ],
+        [
+          "Mexico",
+          "language",
+          "Spanish_language"
+        ],
+        [
+          "Mexico",
+          "leader",
+          "Enrique_Peña_Nieto"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Bionico",
+            "dishVariation",
+            "Honey"
+          ],
+          "available": [
+            [
+              "Bionico",
+              "hasVariant",
+              "Honey"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/University/5/Id3",
+      "text": "The Acharya Institute of Technology is affiliated with the Visvesvaraya Technological University and is located in Bangalore, Karnataka. To its northeast is Telangana and to its west is the Arabian Sea.",
+      "edges": [
+        [
+          "Acharya_Institute_of_Technology",
+          "affiliation",
+          "Visvesvaraya_Technological_University"
+        ],
+        [
+          "Acharya_Institute_of_Technology",
+          "city",
+          "Bangalore"
+        ],
+        [
+          "Acharya_Institute_of_Technology",
+          "state",
+          "Karnataka"
+        ],
+        [
+          "Karnataka",
+          "hasToItsNortheast",
+          "Telangana"
+        ],
+        [
+          "Karnataka",
+          "hasToItsWest",
+          "Arabian_Sea"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Karnataka",
+            "hasToItsNortheast",
+            "Telangana"
+          ],
+          "available": [
+            [
+              "Karnataka",
+              "northeast",
+              "Telangana"
+            ],
+            [
+              "Telangana",
+              "southwest",
+              "Karnataka"
+            ],
+            [
+              "Telangana",
+              "west",
+              "Karnataka"
+            ]
+          ]
+        },
+        {
+          "edge": [
+            "Karnataka",
+            "hasToItsWest",
+            "Arabian_Sea"
+          ],
+          "available": [
+            [
+              "Karnataka",
+              "west",
+              "Arabian_Sea"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Astronaut/6/Id1",
+      "text": "American Alan Bean was a member of NASA's Apollo 12 which was commanded by David Scott. Bean, who was born in Wheeler, Texas, is now retired.",
+      "edges": [
+        [
+          "Alan_Bean",
+          "birthPlace",
+          "Wheeler,_Texas"
+        ],
+        [
+          "Alan_Bean",
+          "mission",
+          "Apollo_12"
+        ],
+        [
+          "Alan_Bean",
+          "nationality",
+          "United_States"
+        ],
+        [
+          "Alan_Bean",
+          "status",
+          "\"Retired\""
+        ],
+        [
+          "Apollo_12",
+          "commander",
+          "David_Scott"
+        ],
+        [
+          "Apollo_12",
+          "operator",
+          "NASA"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Apollo_12",
+            "commander",
+            "David_Scott"
+          ],
+          "available": [
+            [
+              "Apollo_12",
+              "crew1Up",
+              "David_Scott"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Monument/6/Id1",
+      "text": "Ankara is the Turkish capital and the country's leader's name is Ahmet Davutoglu. The Atatürk Monument (İzmir) can be found in Turkey. Pietro Canonica designed the Monument and it is made of bronze. The Ataturk Monument was inaugurated on 27th July, 1932.",
+      "edges": [
+        [
+          "Atatürk_Monument_(İzmir)",
+          "designer",
+          "Pietro_Canonica"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "inaugurationDate",
+          "\"1932-07-27\""
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "location",
+          "Turkey"
+        ],
+        [
+          "Atatürk_Monument_(İzmir)",
+          "material",
+          "\"Bronze\""
+        ],
+        [
+          "Turkey",
+          "capital",
+          "Ankara"
+        ],
+        [
+          "Turkey",
+          "leader",
+          "Ahmet_Davutoğlu"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Atatürk_Monument_(İzmir)",
+            "inaugurationDate",
+            "\"1932-07-27\""
+          ],
+          "available": [
+            [
+              "Atatürk_Monument_(İzmir)",
+              "open",
+              "\"1932-07-27\""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Astronaut/7/Id2",
+      "text": "Alan Bean was born in Wheeler, Texas and attended UT Austin where he graduated in 1955 with a BS. Prior to his retirement he served as a test pilot and was selected by NASA to serve as a crew member on Apollo 12 alongside commander David Scott.",
+      "edges": [
+        [
+          "Alan_Bean",
+          "almaMater",
+          "\"UT Austin, B.S. 1955\""
+        ],
+        [
+          "Alan_Bean",
+          "birthPlace",
+          "Wheeler,_Texas"
+        ],
+        [
+          "Alan_Bean",
+          "mission",
+          "Apollo_12"
+        ],
+        [
+          "Alan_Bean",
+          "occupation",
+          "Test_pilot"
+        ],
+        [
+          "Alan_Bean",
+          "status",
+          "\"Retired\""
+        ],
+        [
+          "Apollo_12",
+          "commander",
+          "David_Scott"
+        ],
+        [
+          "Apollo_12",
+          "operator",
+          "NASA"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Apollo_12",
+            "commander",
+            "David_Scott"
+          ],
+          "available": [
+            [
+              "Apollo_12",
+              "crew1Up",
+              "David_Scott"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev/Astronaut/7/Id7",
+      "text": "Buzz Aldrin was born in Glen Ridge, Essex County, New Jersey. He is a US national, who was a crew member of the NASA operated Apollo 11 program. William Anders was a backup pilot on the Apollo 11 mission. The US leader was Joe Biden.",
+      "edges": [
+        [
+          "Apollo_11",
+          "backupPilot",
+          "William_Anders"
+        ],
+        [
+          "Apollo_11",
+          "operator",
+          "NASA"
+        ],
+        [
+          "Buzz_Aldrin",
+          "birthPlace",
+          "Glen_Ridge,_New_Jersey"
+        ],
+        [
+          "Buzz_Aldrin",
+          "mission",
+          "Apollo_11"
+        ],
+        [
+          "Buzz_Aldrin",
+          "nationality",
+          "United_States"
+        ],
+        [
+          "Glen_Ridge,_New_Jersey",
+          "isPartOf",
+          "Essex_County,_New_Jersey"
+        ],
+        [
+          "United_States",
+          "leader",
+          "Joe_Biden"
+        ]
+      ],
+      "different": [
+        {
+          "edge": [
+            "Apollo_11",
+            "backupPilot",
+            "William_Anders"
+          ],
+          "available": [
+            [
+              "Apollo_11",
+              "crew2Up",
+              "William_Anders"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "development": {
+    "articles_in_extract": 8549,
+    "articles_with_edges": 8036,
+    "articles_two_disjoint": 266,
+    "articles_common_property_bound": 76,
+    "articles_winner_with_gold_edge": 15,
+    "edges_before_exclusion": 19532,
+    "edges": 19532,
+    "singleton_label": 11283,
+    "label_has_three_pairs": 5013,
+    "two_disjoint": 1866,
+    "two_pairs_with_any_property": 399,
+    "common_property_bound": 291,
+    "bound_with_gold_edge": 122,
+    "winner_with_gold_anchors": 121,
+    "winner_with_gold_edge": 51,
+    "required_for_one_percent": 196
+  },
+  "holdout": {
+    "articles_in_extract": 8785,
+    "articles_with_edges": 7766,
+    "articles_two_disjoint": 243,
+    "articles_common_property_bound": 60,
+    "articles_winner_with_gold_edge": 10,
+    "edges_before_exclusion": 19594,
+    "edges": 18210,
+    "singleton_label": 10821,
+    "excluded_pairs_edges": 1384,
+    "label_has_three_pairs": 4460,
+    "two_disjoint": 1571,
+    "two_pairs_with_any_property": 311,
+    "common_property_bound": 211,
+    "winner_with_gold_anchors": 66,
+    "bound_with_gold_edge": 87,
+    "winner_with_gold_edge": 26,
+    "required_for_one_percent": 183
+  },
+  "dsa": {
+    "all_ids": 100,
+    "source_present": 100,
+    "eligible": 86,
+    "source_agrees_with_dsa": 84,
+    "gold_in_candidates": 48,
+    "lexical": {
+      "abstain": 86,
+      "reads": 2266,
+      "assignments": 1839,
+      "cpu_seconds": 0.01492742000001357,
+      "not_equivalent": 9,
+      "equivalent": 3,
+      "wrong_endpoints": 1,
+      "unjudged": 1
+    },
+    "votes": {
+      "abstain": 99,
+      "reads": 2328,
+      "assignments": 1839,
+      "cpu_seconds": 0.004409249000012494,
+      "equivalent": 1
+    },
+    "witness": {
+      "abstain": 100,
+      "reads": 2328,
+      "assignments": 1839,
+      "cpu_seconds": 0.0032788750000101174
+    },
+    "overlap_allowed": {
+      "abstain": 100,
+      "reads": 2328,
+      "assignments": 1839,
+      "cpu_seconds": 0.0030098230000064063
+    },
+    "shared_allowed": {
+      "abstain": 100,
+      "reads": 2328,
+      "assignments": 1839,
+      "cpu_seconds": 0.0029090260000010915
+    },
+    "one_percent": {
+      "lexical": {
+        "available": 14,
+        "required": 1,
+        "reached": true,
+        "at_quota": [
+          {
+            "id": "Wiki_34273_335_14",
+            "outcome": "unjudged"
+          }
+        ]
+      },
+      "votes": {
+        "available": 1,
+        "required": 1,
+        "reached": true,
+        "at_quota": [
+          {
+            "id": "Wiki_15195030_4_10",
+            "outcome": "equivalent"
+          }
+        ]
+      },
+      "witness": {
+        "available": 0,
+        "required": 1,
+        "reached": false,
+        "at_quota": []
+      },
+      "overlap_allowed": {
+        "available": 0,
+        "required": 1,
+        "reached": false,
+        "at_quota": []
+      },
+      "shared_allowed": {
+        "available": 0,
+        "required": 1,
+        "reached": false,
+        "at_quota": []
+      }
+    }
+  }
+}

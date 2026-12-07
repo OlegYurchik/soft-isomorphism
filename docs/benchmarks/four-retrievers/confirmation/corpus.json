@@ -1,0 +1,10 @@
+{
+  "questions": 800,
+  "paragraphs": 2627,
+  "from_questions": 2388,
+  "padding": 239,
+  "sentences": 10017,
+  "distinct_positions": 10017,
+  "possible_joint_by_position": 318,
+  "possible_joint_by_text": 318
+}

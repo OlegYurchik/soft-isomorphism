@@ -1,0 +1,432 @@
+{
+  "evaluation": {
+    "128": {
+      "post": {
+        "full": 14,
+        "support_complete": 2,
+        "support_exact": 2,
+        "support_f1": 7.5,
+        "cost": 661,
+        "n": 500,
+        "ms_p95": 0.087,
+        "work": {
+          "edges": 741,
+          "sources": 30,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "joint": {
+        "full": 14,
+        "support_complete": 2,
+        "support_exact": 2,
+        "support_f1": 7.5,
+        "cost": 661,
+        "n": 500,
+        "ms_p95": 0.434,
+        "work": {
+          "edges": 686,
+          "sources": 2958,
+          "bound_keys": 2894,
+          "pruned": 21,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "no_bound": {
+        "full": 14,
+        "support_complete": 2,
+        "support_exact": 2,
+        "support_f1": 7.5,
+        "cost": 661,
+        "n": 500,
+        "ms_p95": 0.049,
+        "work": {
+          "edges": 741,
+          "sources": 68,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      }
+    },
+    "256": {
+      "post": {
+        "full": 16,
+        "support_complete": 3,
+        "support_exact": 3,
+        "support_f1": 9.1667,
+        "cost": 988,
+        "em": 8.0,
+        "f1": 8.5714,
+        "joint": 2,
+        "citation_f1": 8.9667,
+        "unsupported": 12,
+        "n": 500,
+        "ms_p95": 0.035,
+        "work": {
+          "edges": 741,
+          "sources": 30,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "joint": {
+        "full": 16,
+        "support_complete": 3,
+        "support_exact": 3,
+        "support_f1": 9.1667,
+        "cost": 988,
+        "em": 8.0,
+        "f1": 8.5714,
+        "joint": 2,
+        "citation_f1": 8.9667,
+        "unsupported": 12,
+        "n": 500,
+        "ms_p95": 0.107,
+        "work": {
+          "edges": 688,
+          "sources": 2960,
+          "bound_keys": 2894,
+          "pruned": 19,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "no_bound": {
+        "full": 16,
+        "support_complete": 3,
+        "support_exact": 3,
+        "support_f1": 9.1667,
+        "cost": 988,
+        "em": 8.0,
+        "f1": 8.5714,
+        "joint": 2,
+        "citation_f1": 8.9667,
+        "unsupported": 12,
+        "n": 500,
+        "ms_p95": 0.034,
+        "work": {
+          "edges": 741,
+          "sources": 68,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "bm25": {
+        "full": 500,
+        "support_complete": 120,
+        "support_exact": 0,
+        "support_f1": 135.8536,
+        "cost": 125684,
+        "em": 191.0,
+        "f1": 234.1932,
+        "joint": 53,
+        "citation_f1": 211.6167,
+        "unsupported": 236,
+        "n": 500,
+        "ms_p95": 36.811,
+        "work": {
+          "edges": 0,
+          "sources": 0,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      }
+    },
+    "512": {
+      "post": {
+        "full": 16,
+        "support_complete": 3,
+        "support_exact": 3,
+        "support_f1": 9.1667,
+        "cost": 988,
+        "n": 500,
+        "ms_p95": 0.115,
+        "work": {
+          "edges": 741,
+          "sources": 30,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "joint": {
+        "full": 16,
+        "support_complete": 3,
+        "support_exact": 3,
+        "support_f1": 9.1667,
+        "cost": 988,
+        "n": 500,
+        "ms_p95": 0.206,
+        "work": {
+          "edges": 688,
+          "sources": 2960,
+          "bound_keys": 2894,
+          "pruned": 19,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "no_bound": {
+        "full": 16,
+        "support_complete": 3,
+        "support_exact": 3,
+        "support_f1": 9.1667,
+        "cost": 988,
+        "n": 500,
+        "ms_p95": 0.043,
+        "work": {
+          "edges": 741,
+          "sources": 68,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      }
+    },
+    "paired": {
+      "changed": 0,
+      "wins": 0,
+      "losses": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "musique": {
+    "128": {
+      "post": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "n": 40,
+        "ms_p95": 0.065,
+        "work": {
+          "edges": 13,
+          "sources": 0,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "joint": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "n": 40,
+        "ms_p95": 0.179,
+        "work": {
+          "edges": 13,
+          "sources": 105,
+          "bound_keys": 104,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "no_bound": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "n": 40,
+        "ms_p95": 0.02,
+        "work": {
+          "edges": 13,
+          "sources": 1,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      }
+    },
+    "256": {
+      "post": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "em": 0.0,
+        "f1": 0.0,
+        "joint": 0,
+        "citation_f1": 0.0,
+        "unsupported": 0,
+        "n": 40,
+        "ms_p95": 0.022,
+        "work": {
+          "edges": 13,
+          "sources": 0,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "joint": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "em": 0.0,
+        "f1": 0.0,
+        "joint": 0,
+        "citation_f1": 0.0,
+        "unsupported": 0,
+        "n": 40,
+        "ms_p95": 0.071,
+        "work": {
+          "edges": 13,
+          "sources": 105,
+          "bound_keys": 104,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "no_bound": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "em": 0.0,
+        "f1": 0.0,
+        "joint": 0,
+        "citation_f1": 0.0,
+        "unsupported": 0,
+        "n": 40,
+        "ms_p95": 0.015,
+        "work": {
+          "edges": 13,
+          "sources": 1,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "bm25": {
+        "full": 40,
+        "support_complete": 4,
+        "support_exact": 0,
+        "support_f1": 9.5706,
+        "cost": 10029,
+        "em": 10.0,
+        "f1": 11.2,
+        "joint": 4,
+        "citation_f1": 10.5667,
+        "unsupported": 18,
+        "n": 40,
+        "ms_p95": 41.862,
+        "work": {
+          "edges": 0,
+          "sources": 0,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      }
+    },
+    "512": {
+      "post": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "n": 40,
+        "ms_p95": 0.106,
+        "work": {
+          "edges": 13,
+          "sources": 0,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "joint": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "n": 40,
+        "ms_p95": 0.17,
+        "work": {
+          "edges": 13,
+          "sources": 105,
+          "bound_keys": 104,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      },
+      "no_bound": {
+        "full": 0,
+        "support_complete": 0,
+        "support_exact": 0,
+        "support_f1": 0.0,
+        "cost": 0,
+        "n": 40,
+        "ms_p95": 0.022,
+        "work": {
+          "edges": 13,
+          "sources": 1,
+          "bound_keys": 0,
+          "pruned": 0,
+          "edges_cap": 0,
+          "sources_cap": 0
+        }
+      }
+    },
+    "paired": {
+      "changed": 0,
+      "wins": 0,
+      "losses": 0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "reader": {
+    "calls": 556,
+    "evidence_cost_deviations": {
+      "0": 554,
+      "1": 2
+    },
+    "accounting_calls": 540,
+    "accounting_tokens": 45122,
+    "prompt_tokens": 182555,
+    "completion_tokens": 9809,
+    "wrapper_offsets": {
+      "16": 553,
+      "17": 2,
+      "15": 1
+    }
+  }
+}

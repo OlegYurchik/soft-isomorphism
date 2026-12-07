@@ -1,0 +1,342 @@
+{
+  "rows": [
+    {
+      "split": "197",
+      "mode": "direction",
+      "arm": "first",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "direction",
+      "arm": "legacy_pool",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "direction",
+      "arm": "materialized",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "direction",
+      "arm": "pool32",
+      "abstain": 12,
+      "different_pattern": 1
+    },
+    {
+      "split": "197",
+      "mode": "direction",
+      "arm": "rare",
+      "abstain": 12,
+      "different_pattern": 1
+    },
+    {
+      "split": "197",
+      "mode": "soft",
+      "arm": "first",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "soft",
+      "arm": "legacy_pool",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "soft",
+      "arm": "materialized",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "soft",
+      "arm": "pool32",
+      "abstain": 13
+    },
+    {
+      "split": "197",
+      "mode": "soft",
+      "arm": "rare",
+      "abstain": 13
+    },
+    {
+      "split": "229",
+      "mode": "direction",
+      "arm": "first",
+      "abstain": 8,
+      "reference_pair": 1,
+      "different_pattern": 1
+    },
+    {
+      "split": "229",
+      "mode": "direction",
+      "arm": "legacy_pool",
+      "abstain": 9,
+      "reference_pair": 1
+    },
+    {
+      "split": "229",
+      "mode": "direction",
+      "arm": "materialized",
+      "abstain": 9,
+      "reference_pair": 1
+    },
+    {
+      "split": "229",
+      "mode": "direction",
+      "arm": "pool32",
+      "abstain": 9,
+      "reference_pair": 1
+    },
+    {
+      "split": "229",
+      "mode": "direction",
+      "arm": "rare",
+      "abstain": 8,
+      "different_pattern": 2
+    },
+    {
+      "split": "229",
+      "mode": "soft",
+      "arm": "first",
+      "abstain": 9,
+      "different_pattern": 1
+    },
+    {
+      "split": "229",
+      "mode": "soft",
+      "arm": "legacy_pool",
+      "abstain": 10
+    },
+    {
+      "split": "229",
+      "mode": "soft",
+      "arm": "materialized",
+      "abstain": 10
+    },
+    {
+      "split": "229",
+      "mode": "soft",
+      "arm": "pool32",
+      "abstain": 10
+    },
+    {
+      "split": "229",
+      "mode": "soft",
+      "arm": "rare",
+      "abstain": 8,
+      "different_pattern": 2
+    },
+    {
+      "split": "test",
+      "mode": "literal",
+      "arm": "first",
+      "abstain": 20,
+      "reference_pair": 5,
+      "alternative_same_pattern": 2
+    },
+    {
+      "split": "test",
+      "mode": "literal",
+      "arm": "legacy_pool",
+      "abstain": 24,
+      "reference_pair": 3
+    },
+    {
+      "split": "test",
+      "mode": "literal",
+      "arm": "materialized",
+      "abstain": 23,
+      "reference_pair": 4
+    },
+    {
+      "split": "test",
+      "mode": "literal",
+      "arm": "pool32",
+      "abstain": 24,
+      "reference_pair": 3
+    },
+    {
+      "split": "test",
+      "mode": "literal",
+      "arm": "rare",
+      "abstain": 21,
+      "reference_pair": 5,
+      "alternative_same_pattern": 1
+    },
+    {
+      "split": "test",
+      "mode": "soft",
+      "arm": "first",
+      "abstain": 18,
+      "different_pattern": 3,
+      "reference_pair": 6
+    },
+    {
+      "split": "test",
+      "mode": "soft",
+      "arm": "legacy_pool",
+      "abstain": 22,
+      "reference_pair": 4,
+      "different_pattern": 1
+    },
+    {
+      "split": "test",
+      "mode": "soft",
+      "arm": "materialized",
+      "abstain": 21,
+      "reference_pair": 5,
+      "different_pattern": 1
+    },
+    {
+      "split": "test",
+      "mode": "soft",
+      "arm": "pool32",
+      "abstain": 22,
+      "reference_pair": 4,
+      "different_pattern": 1
+    },
+    {
+      "split": "test",
+      "mode": "soft",
+      "arm": "rare",
+      "abstain": 17,
+      "different_pattern": 2,
+      "reference_pair": 6,
+      "alternative_same_pattern": 2
+    },
+    {
+      "split": "validation",
+      "mode": "literal",
+      "arm": "first",
+      "abstain": 128,
+      "reference_pair": 43,
+      "alternative_same_pattern": 1
+    },
+    {
+      "split": "validation",
+      "mode": "literal",
+      "arm": "legacy_pool",
+      "abstain": 154,
+      "reference_pair": 18
+    },
+    {
+      "split": "validation",
+      "mode": "literal",
+      "arm": "materialized",
+      "abstain": 136,
+      "reference_pair": 35,
+      "alternative_same_pattern": 1
+    },
+    {
+      "split": "validation",
+      "mode": "literal",
+      "arm": "pool32",
+      "abstain": 139,
+      "reference_pair": 33
+    },
+    {
+      "split": "validation",
+      "mode": "literal",
+      "arm": "rare",
+      "abstain": 132,
+      "reference_pair": 38,
+      "alternative_same_pattern": 2
+    },
+    {
+      "split": "validation",
+      "mode": "soft",
+      "arm": "first",
+      "reference_pair": 63,
+      "abstain": 106,
+      "different_pattern": 2,
+      "alternative_same_pattern": 1
+    },
+    {
+      "split": "validation",
+      "mode": "soft",
+      "arm": "legacy_pool",
+      "abstain": 144,
+      "different_pattern": 2,
+      "reference_pair": 25,
+      "alternative_same_pattern": 1
+    },
+    {
+      "split": "validation",
+      "mode": "soft",
+      "arm": "materialized",
+      "reference_pair": 43,
+      "abstain": 129
+    },
+    {
+      "split": "validation",
+      "mode": "soft",
+      "arm": "pool32",
+      "reference_pair": 55,
+      "abstain": 110,
+      "different_pattern": 5,
+      "alternative_same_pattern": 2
+    },
+    {
+      "split": "validation",
+      "mode": "soft",
+      "arm": "rare",
+      "reference_pair": 59,
+      "abstain": 112,
+      "different_pattern": 1
+    }
+  ],
+  "examples": [
+    {
+      "article": "web_nlg_en-test-1304",
+      "pair": [
+        "Pussy_Galore_(band)",
+        "1_Yr_Live"
+      ],
+      "facts": [
+        [
+          "Pussy_Galore_(band)",
+          "genre",
+          "Noise_rock"
+        ],
+        [
+          "1_Yr_Live",
+          "artist",
+          "Pussy_Galore_(band)"
+        ],
+        [
+          "1_Yr_Live",
+          "genre",
+          "Punk_blues"
+        ]
+      ]
+    },
+    {
+      "article": "web_nlg_en-test-1655",
+      "pair": [
+        "Noise_rock",
+        "1_Yr_Live"
+      ],
+      "facts": [
+        [
+          "Noise_rock",
+          "musicFusionGenre",
+          "Noise_pop"
+        ],
+        [
+          "1_Yr_Live",
+          "genre",
+          "Noise_rock"
+        ],
+        [
+          "1_Yr_Live",
+          "genre",
+          "Punk_blues"
+        ]
+      ]
+    }
+  ]
+}

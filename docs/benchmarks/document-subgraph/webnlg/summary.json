@@ -1,0 +1,912 @@
+{
+  "test": {
+    "n": 62,
+    "shapes": {
+      "both_three_or_more": 4
+    },
+    "oracle": {
+      "both_hidden_in_pool": 15,
+      "at_least_one_hidden_in_pool": 50,
+      "nonempty_pools": 37,
+      "all_edges_adjacent": 27,
+      "all_edges_directed": 27,
+      "all_edges_above_threshold": 26,
+      "all_edges_literal": 23,
+      "reachable_both_after_list_cap": 21,
+      "reachable_both_any_orientation": 35,
+      "reachable_both_oriented_anchor": 35
+    },
+    "arms": {
+      "single": {
+        "abstain": 61,
+        "correct": 1,
+        "correct_and_every_edge_above_threshold": 1,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "branches": {
+        "abstain": 60,
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "joint": {
+        "abstain": 51,
+        "correct": 8,
+        "correct_and_every_edge_above_threshold": 5,
+        "wrong": 3,
+        "wrong_and_every_edge_above_threshold": 1
+      },
+      "topology": {
+        "abstain": 52,
+        "correct": 8,
+        "correct_and_every_edge_above_threshold": 3,
+        "wrong": 2,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "literal": {
+        "abstain": 55,
+        "correct": 7,
+        "correct_and_every_edge_above_threshold": 5,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      }
+    },
+    "joint_vs": {
+      "single": {
+        "gains": 7,
+        "losses": 0,
+        "different_decisions": 10,
+        "exact_p": 0.015625
+      },
+      "branches": {
+        "gains": 6,
+        "losses": 0,
+        "different_decisions": 9,
+        "exact_p": 0.03125
+      },
+      "topology": {
+        "gains": 2,
+        "losses": 2,
+        "different_decisions": 7,
+        "exact_p": 1.0
+      },
+      "literal": {
+        "gains": 1,
+        "losses": 0,
+        "different_decisions": 4,
+        "exact_p": 1.0
+      }
+    },
+    "counts": {
+      "candidate_entries": 27591,
+      "index_lists": 13743,
+      "index_entry_bound": 28749,
+      "skipped_large_lists": 130,
+      "pair_assignments": 16868
+    },
+    "examples": [
+      {
+        "article": "web_nlg_en-test-1315",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1454",
+        "labels": {
+          "single": "abstain",
+          "branches": "correct",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-68",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1142",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1685",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1187",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "abstain",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1093",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-360",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1505",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "abstain",
+          "literal": "correct"
+        }
+      }
+    ]
+  },
+  "train": {
+    "n": 250,
+    "shapes": {
+      "both_three_or_more": 4
+    },
+    "oracle": {
+      "both_hidden_in_pool": 84,
+      "at_least_one_hidden_in_pool": 207,
+      "nonempty_pools": 226,
+      "all_edges_adjacent": 205,
+      "all_edges_directed": 204,
+      "all_edges_above_threshold": 184,
+      "all_edges_literal": 131,
+      "reachable_both_any_orientation": 212,
+      "reachable_both_oriented_anchor": 211,
+      "reachable_both_after_list_cap": 122
+    },
+    "arms": {
+      "single": {
+        "abstain": 237,
+        "correct": 5,
+        "correct_and_every_edge_above_threshold": 5,
+        "wrong": 8,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "branches": {
+        "abstain": 233,
+        "correct": 9,
+        "correct_and_every_edge_above_threshold": 9,
+        "wrong": 8,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "joint": {
+        "abstain": 186,
+        "correct": 46,
+        "correct_and_every_edge_above_threshold": 38,
+        "wrong": 18,
+        "wrong_and_every_edge_above_threshold": 12
+      },
+      "topology": {
+        "abstain": 186,
+        "correct": 46,
+        "correct_and_every_edge_above_threshold": 38,
+        "wrong": 18,
+        "wrong_and_every_edge_above_threshold": 9
+      },
+      "literal": {
+        "abstain": 208,
+        "correct": 39,
+        "correct_and_every_edge_above_threshold": 33,
+        "wrong": 3,
+        "wrong_and_every_edge_above_threshold": 3
+      }
+    },
+    "joint_vs": {
+      "single": {
+        "gains": 41,
+        "losses": 0,
+        "different_decisions": 56,
+        "exact_p": 9.094947017729282e-13
+      },
+      "branches": {
+        "gains": 37,
+        "losses": 0,
+        "different_decisions": 52,
+        "exact_p": 1.4551915228366852e-11
+      },
+      "topology": {
+        "gains": 1,
+        "losses": 1,
+        "different_decisions": 9,
+        "exact_p": 1.0
+      },
+      "literal": {
+        "gains": 8,
+        "losses": 1,
+        "different_decisions": 23,
+        "exact_p": 0.0390625
+      }
+    },
+    "counts": {
+      "skipped_large_lists": 2105,
+      "candidate_entries": 276943,
+      "index_lists": 63011,
+      "index_entry_bound": 120847,
+      "pair_assignments": 127304
+    },
+    "examples": [
+      {
+        "article": "web_nlg_en-train-24247",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-15085",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-33121",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-33959",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "wrong",
+          "topology": "wrong",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-25764",
+        "labels": {
+          "single": "abstain",
+          "branches": "correct",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-28507",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-32566",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-26162",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-20607",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-27162",
+        "labels": {
+          "single": "wrong",
+          "branches": "wrong",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-29788",
+        "labels": {
+          "single": "abstain",
+          "branches": "correct",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-22256",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-33583",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "abstain",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-25126",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-26382",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-29296",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-26927",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-33264",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-31851",
+        "labels": {
+          "single": "abstain",
+          "branches": "correct",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-31093",
+        "labels": {
+          "single": "abstain",
+          "branches": "correct",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-27283",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-32086",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-31082",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-22814",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-15131",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-27707",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-19781",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-18992",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-22091",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-17956",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-15822",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-32622",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-22079",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-31614",
+        "labels": {
+          "single": "wrong",
+          "branches": "wrong",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-22022",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-28630",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-18795",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-22090",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-24098",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-33260",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-21963",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-26727",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      },
+      {
+        "article": "web_nlg_en-train-23806",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      }
+    ]
+  },
+  "test_two_junctions": {
+    "n": 4,
+    "shapes": {
+      "both_three_or_more": 4
+    },
+    "oracle": {
+      "both_hidden_in_pool": 3,
+      "at_least_one_hidden_in_pool": 3,
+      "nonempty_pools": 3,
+      "all_edges_adjacent": 2,
+      "all_edges_directed": 2,
+      "all_edges_above_threshold": 2,
+      "all_edges_literal": 1,
+      "reachable_both_after_list_cap": 3,
+      "reachable_both_any_orientation": 3,
+      "reachable_both_oriented_anchor": 3
+    },
+    "arms": {
+      "single": {
+        "abstain": 3,
+        "correct": 1,
+        "correct_and_every_edge_above_threshold": 1,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "branches": {
+        "abstain": 2,
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "joint": {
+        "abstain": 2,
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "topology": {
+        "correct": 3,
+        "correct_and_every_edge_above_threshold": 2,
+        "abstain": 1,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "literal": {
+        "abstain": 2,
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      }
+    },
+    "joint_vs": {
+      "single": {
+        "gains": 1,
+        "losses": 0,
+        "different_decisions": 1,
+        "exact_p": 1.0
+      },
+      "branches": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 0,
+        "exact_p": 1.0
+      },
+      "topology": {
+        "gains": 0,
+        "losses": 1,
+        "different_decisions": 1,
+        "exact_p": 1.0
+      },
+      "literal": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 0,
+        "exact_p": 1.0
+      }
+    },
+    "counts": {
+      "candidate_entries": 1197,
+      "skipped_large_lists": 5,
+      "index_lists": 330,
+      "index_entry_bound": 602,
+      "pair_assignments": 1213
+    },
+    "examples": [
+      {
+        "article": "web_nlg_en-test-1315",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct",
+          "literal": "abstain"
+        }
+      },
+      {
+        "article": "web_nlg_en-test-1454",
+        "labels": {
+          "single": "abstain",
+          "branches": "correct",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      }
+    ]
+  },
+  "train_two_junctions": {
+    "n": 4,
+    "shapes": {
+      "both_three_or_more": 4
+    },
+    "oracle": {
+      "both_hidden_in_pool": 2,
+      "at_least_one_hidden_in_pool": 3,
+      "nonempty_pools": 3,
+      "all_edges_adjacent": 3,
+      "all_edges_directed": 3,
+      "all_edges_above_threshold": 2,
+      "all_edges_literal": 2,
+      "reachable_both_after_list_cap": 2,
+      "reachable_both_any_orientation": 3,
+      "reachable_both_oriented_anchor": 3
+    },
+    "arms": {
+      "single": {
+        "correct": 1,
+        "correct_and_every_edge_above_threshold": 1,
+        "abstain": 3,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "branches": {
+        "correct": 1,
+        "correct_and_every_edge_above_threshold": 1,
+        "abstain": 3,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "joint": {
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 1,
+        "abstain": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "topology": {
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 1,
+        "abstain": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "literal": {
+        "correct": 2,
+        "correct_and_every_edge_above_threshold": 1,
+        "abstain": 2,
+        "wrong": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      }
+    },
+    "joint_vs": {
+      "single": {
+        "gains": 1,
+        "losses": 0,
+        "different_decisions": 1,
+        "exact_p": 1.0
+      },
+      "branches": {
+        "gains": 1,
+        "losses": 0,
+        "different_decisions": 1,
+        "exact_p": 1.0
+      },
+      "topology": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 0,
+        "exact_p": 1.0
+      },
+      "literal": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 0,
+        "exact_p": 1.0
+      }
+    },
+    "counts": {
+      "candidate_entries": 3413,
+      "index_lists": 700,
+      "index_entry_bound": 1532,
+      "pair_assignments": 2068,
+      "skipped_large_lists": 19
+    },
+    "examples": [
+      {
+        "article": "web_nlg_en-train-32566",
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "correct",
+          "topology": "correct",
+          "literal": "correct"
+        }
+      }
+    ]
+  }
+}

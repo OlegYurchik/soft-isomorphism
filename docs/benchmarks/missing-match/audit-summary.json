@@ -1,0 +1,47 @@
+{
+  "structure": {
+    "work_cap": 0,
+    "0_individual": 5,
+    "0_joint": 0,
+    "1_individual": 29,
+    "1_joint": 8,
+    "2_individual": 40,
+    "2_joint": 10,
+    "3_individual": 114,
+    "3_joint": 57,
+    "4_individual": 7,
+    "4_joint": 1,
+    "5_individual": 29,
+    "5_joint": 19,
+    "6_individual": 57,
+    "6_joint": 18,
+    "7_individual": 114,
+    "7_joint": 99
+  },
+  "readings": {
+    "text_1_triples_1": 57,
+    "text_0_triples_1": 5,
+    "text_0_triples_0": 28,
+    "text_1_triples_0": 24
+  },
+  "model_annotations": {
+    "validated": 106,
+    "reported_premises": 252,
+    "reported_without_triple": 58,
+    "case_has_missing_premise": 44,
+    "case_all_premises_in_triples": 62,
+    "case_text_incomplete": 21,
+    "missing_given_text_complete": 32,
+    "unvalidated": 8
+  },
+  "model_query_gap": {
+    "missing_condition": 17,
+    "none": 65,
+    "operation": 17,
+    "incorrect_binding": 7
+  },
+  "diagnostic_cost": {
+    "recorded_calls": 362,
+    "recorded_tokens": 193876
+  }
+}

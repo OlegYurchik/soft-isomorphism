@@ -1,0 +1,8 @@
+{"id": "b78b7548ce0d4a205f712349c9f818105a0da012ae9bd151e184f8fa36b9069b", "claim": "I understand that John McNally IV had a spouse.", "facts": [["John_McNally_IV", "spouse", "\"Virginia McNally\""]], "literal": true, "gold": true}
+{"id": "6972aeb7b6e4dd65b464c69f69c82d8f96d265eae7f8d7c134ba422d88dcbc2c", "claim": "Khmer Air Force had a garrison.", "facts": [["Khmer_Air_Force", "garrison", "Phnom_Penh"]], "literal": true, "gold": true}
+{"id": "e1053454dc495defadbc8492100a0d1988bf1750e982ad42bdf7d0b1b7dda714", "claim": "I know that Köthen (district) had a capital!", "facts": [["Köthen_(district)", "capital", "Köthen_(Anhalt)"]], "literal": true, "gold": true}
+{"id": "7caa8f1bcb85d3ba427c71f13287a9989b3b9457433b1d25a9bad3cdf5bbcf91", "claim": "Yes, the Hobbit was published by George Allen & Unwin.", "facts": [["The_Hobbit", "publisher", "George_Allen_&_Unwin"]], "literal": false, "gold": true}
+{"id": "91cd9d10709cce785aa5c51d6315459e2266fbb69e082e68ea748daba2ef6894", "claim": "Yes, Gamal Abdel Nasser has a child.", "facts": [["Gamal_Abdel_Nasser", "child", "Khalid_Abdel_Nasser"]], "literal": true, "gold": true}
+{"id": "58a3d5291181e723f54e2b32e4999a9dff1491f0814a724543a5c752f512c481", "claim": "I know that Hikanatoi had a garrison.", "facts": [["Hikanatoi", "garrison", "Bithynia"]], "literal": true, "gold": true}
+{"id": "c133d9e9ce01626a3fd9f1b3f8b73d2d700fd30629ff391087fedf966d8d33b6", "claim": "Yeah Lisbeth Zwerger has a spouse.", "facts": [["Lisbeth_Zwerger", "spouse", "\"John Rowe\""]], "literal": true, "gold": true}
+{"id": "d2ffcf02d0ed3c64ad5e09c5c9ba2f131de681b9ab65485657f50761e64c2480", "claim": "La India María had a nickname.", "facts": [["La_India_María", "nickname", "\"La India María\""]], "literal": true, "gold": true}

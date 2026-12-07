@@ -1,0 +1,66 @@
+{
+  "unresolved_before": 1,
+  "ruled_out": [
+    {
+      "sources": [
+        [
+          "validation",
+          "web_nlg_en-validation-1191"
+        ]
+      ],
+      "gold": [
+        "Potter_County,_Texas",
+        "United_States"
+      ],
+      "pair": [
+        "Randall_County,_Texas",
+        "United_States"
+      ],
+      "edges": [
+        [
+          0,
+          "country",
+          1
+        ],
+        [
+          2,
+          "isPartOf",
+          0
+        ],
+        [
+          0,
+          "state",
+          3
+        ],
+        [
+          1,
+          "capital",
+          4
+        ]
+      ],
+      "facts": [
+        [
+          "Randall_County,_Texas",
+          "country",
+          "United_States"
+        ],
+        [
+          "Amarillo,_Texas",
+          "isPartOf",
+          "Randall_County,_Texas"
+        ],
+        [
+          "Randall_County,_Texas",
+          "state",
+          "Texas"
+        ],
+        [
+          "United_States",
+          "capital",
+          "Washington,_D.C."
+        ]
+      ]
+    }
+  ],
+  "unresolved_after": 0
+}

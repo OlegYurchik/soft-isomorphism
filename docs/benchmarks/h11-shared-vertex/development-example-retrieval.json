@@ -1,0 +1,49 @@
+{
+  "id": "2d8df5aa7939d52d846adbeb848516a8c030b6c5d2b6148de64da0bf9c2c1e6c",
+  "trace": {
+    "budget": 2,
+    "generic_focus": true,
+    "two_query_neighbours": true,
+    "two_anchors": true,
+    "compatible_pair_without_budget": false,
+    "shared_pair_without_budget": false,
+    "two_relations": false,
+    "shared_candidate": false
+  },
+  "arms": {
+    "independent": {
+      "match": {
+        "evidence": [
+          {
+            "source": "Astronauta",
+            "relation": "class",
+            "target": "Insect"
+          },
+          {
+            "source": "Astronauta",
+            "relation": "family",
+            "target": "Olethreutinae"
+          }
+        ]
+      },
+      "supports": []
+    },
+    "shared": {
+      "match": {
+        "evidence": [
+          {
+            "source": "Astronauta",
+            "relation": "class",
+            "target": "Insect"
+          },
+          {
+            "source": "Astronauta",
+            "relation": "family",
+            "target": "Olethreutinae"
+          }
+        ]
+      },
+      "supports": []
+    }
+  }
+}

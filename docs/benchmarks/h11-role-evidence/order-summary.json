@@ -1,0 +1,31 @@
+{
+  "unique_nonempty": 35,
+  "repeat_flips": 0,
+  "order_flips": 9,
+  "arms": {
+    "base": {
+      "issued": 12,
+      "original": 10,
+      "repeat": 10,
+      "reversed": 7
+    },
+    "claim": {
+      "issued": 12,
+      "original": 9,
+      "repeat": 9,
+      "reversed": 8
+    },
+    "role": {
+      "issued": 12,
+      "original": 8,
+      "repeat": 8,
+      "reversed": 9
+    },
+    "role_properties": {
+      "issued": 12,
+      "original": 8,
+      "repeat": 8,
+      "reversed": 9
+    }
+  }
+}

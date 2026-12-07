@@ -1,0 +1,33 @@
+{
+  "positive": {
+    "n": 46,
+    "no_path": 22,
+    "paths_but_no_S": 13,
+    "any_S": 11,
+    "with_missed_S": {
+      "whole_path": [],
+      "whole_edges": [
+        "a0c514e55f8d76bf5da5f1e4c1ea03c976be67c080d60cfc0ae86e966996be68",
+        "40f97e0a40e473cd84008d6bfc287084d1f0a5b0637ad08726640933a06b61e8"
+      ],
+      "conditions": [
+        "a0c514e55f8d76bf5da5f1e4c1ea03c976be67c080d60cfc0ae86e966996be68",
+        "40f97e0a40e473cd84008d6bfc287084d1f0a5b0637ad08726640933a06b61e8"
+      ]
+    }
+  },
+  "negative": {
+    "n": 60,
+    "no_path": 59,
+    "paths_but_no_S": 1,
+    "any_S": 0,
+    "with_missed_S": {
+      "whole_path": [],
+      "whole_edges": [],
+      "conditions": []
+    }
+  },
+  "additional_packets": 125,
+  "additional_tokens": 39841,
+  "unique_nonempty_packets": 159
+}

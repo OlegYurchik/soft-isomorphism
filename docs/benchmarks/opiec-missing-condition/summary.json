@@ -1,0 +1,284 @@
+{
+  "67": {
+    "articles": 81,
+    "seed": 36,
+    "seed_correct_pair": 35,
+    "original": {
+      "seed": {
+        "abstain": 45,
+        "same_evidence_as_residual": 45,
+        "unsupported": 36
+      },
+      "filter": {
+        "abstain": 81,
+        "same_evidence_as_residual": 61
+      },
+      "ordinary0": {
+        "abstain": 78,
+        "same_evidence_as_residual": 64,
+        "adjacency_lists": 36,
+        "values_read": 142,
+        "full": 3
+      },
+      "ordinary1": {
+        "abstain": 73,
+        "same_evidence_as_residual": 69,
+        "adjacency_lists": 36,
+        "values_read": 129,
+        "full": 8
+      },
+      "ordinary2": {
+        "abstain": 76,
+        "same_evidence_as_residual": 66,
+        "adjacency_lists": 36,
+        "values_read": 138,
+        "full": 5
+      },
+      "type_first": {
+        "abstain": 61,
+        "same_evidence_as_residual": 81,
+        "property_probes": 72,
+        "values_read": 34,
+        "full": 20
+      },
+      "residual": {
+        "abstain": 61,
+        "same_evidence_as_residual": 81,
+        "property_probes": 72,
+        "values_read": 34,
+        "full": 20
+      }
+    },
+    "changed_status": {
+      "seed": {
+        "abstain": 45,
+        "same_evidence_as_residual": 45,
+        "unsupported": 36
+      },
+      "filter": {
+        "abstain": 81,
+        "same_evidence_as_residual": 81
+      },
+      "ordinary0": {
+        "abstain": 81,
+        "same_evidence_as_residual": 81,
+        "adjacency_lists": 36,
+        "values_read": 144
+      },
+      "ordinary1": {
+        "abstain": 81,
+        "same_evidence_as_residual": 81,
+        "adjacency_lists": 36,
+        "values_read": 144
+      },
+      "ordinary2": {
+        "abstain": 81,
+        "same_evidence_as_residual": 81,
+        "adjacency_lists": 36,
+        "values_read": 144
+      },
+      "type_first": {
+        "abstain": 81,
+        "same_evidence_as_residual": 81,
+        "property_probes": 72,
+        "values_read": 34
+      },
+      "residual": {
+        "abstain": 81,
+        "same_evidence_as_residual": 81,
+        "property_probes": 72,
+        "values_read": 34
+      }
+    }
+  },
+  "103": {
+    "articles": 60,
+    "seed": 34,
+    "seed_correct_pair": 34,
+    "original": {
+      "seed": {
+        "abstain": 26,
+        "same_evidence_as_residual": 26,
+        "unsupported": 34
+      },
+      "filter": {
+        "abstain": 60,
+        "same_evidence_as_residual": 40
+      },
+      "ordinary0": {
+        "abstain": 52,
+        "same_evidence_as_residual": 48,
+        "adjacency_lists": 34,
+        "values_read": 130,
+        "full": 8
+      },
+      "ordinary1": {
+        "abstain": 56,
+        "same_evidence_as_residual": 44,
+        "adjacency_lists": 34,
+        "values_read": 130,
+        "full": 4
+      },
+      "ordinary2": {
+        "abstain": 57,
+        "same_evidence_as_residual": 43,
+        "adjacency_lists": 34,
+        "values_read": 133,
+        "full": 3
+      },
+      "type_first": {
+        "abstain": 40,
+        "same_evidence_as_residual": 60,
+        "property_probes": 68,
+        "values_read": 33,
+        "full": 20
+      },
+      "residual": {
+        "abstain": 40,
+        "same_evidence_as_residual": 60,
+        "property_probes": 68,
+        "values_read": 33,
+        "full": 20
+      }
+    },
+    "changed_status": {
+      "seed": {
+        "abstain": 26,
+        "same_evidence_as_residual": 26,
+        "unsupported": 34
+      },
+      "filter": {
+        "abstain": 60,
+        "same_evidence_as_residual": 59
+      },
+      "ordinary0": {
+        "abstain": 60,
+        "same_evidence_as_residual": 59,
+        "adjacency_lists": 34,
+        "values_read": 136
+      },
+      "ordinary1": {
+        "abstain": 59,
+        "same_evidence_as_residual": 60,
+        "adjacency_lists": 34,
+        "values_read": 133,
+        "full": 1
+      },
+      "ordinary2": {
+        "abstain": 60,
+        "same_evidence_as_residual": 59,
+        "adjacency_lists": 34,
+        "values_read": 136
+      },
+      "type_first": {
+        "abstain": 59,
+        "same_evidence_as_residual": 60,
+        "property_probes": 68,
+        "values_read": 33,
+        "full": 1
+      },
+      "residual": {
+        "abstain": 59,
+        "same_evidence_as_residual": 60,
+        "property_probes": 68,
+        "values_read": 33,
+        "full": 1
+      }
+    }
+  },
+  "all": {
+    "articles": 141,
+    "seed": 70,
+    "seed_correct_pair": 69,
+    "original": {
+      "seed": {
+        "abstain": 71,
+        "same_evidence_as_residual": 71,
+        "unsupported": 70
+      },
+      "filter": {
+        "abstain": 141,
+        "same_evidence_as_residual": 101
+      },
+      "ordinary0": {
+        "abstain": 130,
+        "same_evidence_as_residual": 112,
+        "adjacency_lists": 70,
+        "values_read": 272,
+        "full": 11
+      },
+      "ordinary1": {
+        "abstain": 129,
+        "same_evidence_as_residual": 113,
+        "adjacency_lists": 70,
+        "values_read": 259,
+        "full": 12
+      },
+      "ordinary2": {
+        "abstain": 133,
+        "same_evidence_as_residual": 109,
+        "adjacency_lists": 70,
+        "values_read": 271,
+        "full": 8
+      },
+      "type_first": {
+        "abstain": 101,
+        "same_evidence_as_residual": 141,
+        "property_probes": 140,
+        "values_read": 67,
+        "full": 40
+      },
+      "residual": {
+        "abstain": 101,
+        "same_evidence_as_residual": 141,
+        "property_probes": 140,
+        "values_read": 67,
+        "full": 40
+      }
+    },
+    "changed_status": {
+      "seed": {
+        "abstain": 71,
+        "same_evidence_as_residual": 71,
+        "unsupported": 70
+      },
+      "filter": {
+        "abstain": 141,
+        "same_evidence_as_residual": 140
+      },
+      "ordinary0": {
+        "abstain": 141,
+        "same_evidence_as_residual": 140,
+        "adjacency_lists": 70,
+        "values_read": 280
+      },
+      "ordinary1": {
+        "abstain": 140,
+        "same_evidence_as_residual": 141,
+        "adjacency_lists": 70,
+        "values_read": 277,
+        "full": 1
+      },
+      "ordinary2": {
+        "abstain": 141,
+        "same_evidence_as_residual": 140,
+        "adjacency_lists": 70,
+        "values_read": 280
+      },
+      "type_first": {
+        "abstain": 140,
+        "same_evidence_as_residual": 141,
+        "property_probes": 140,
+        "values_read": 67,
+        "full": 1
+      },
+      "residual": {
+        "abstain": 140,
+        "same_evidence_as_residual": 141,
+        "property_probes": 140,
+        "values_read": 67,
+        "full": 1
+      }
+    }
+  }
+}

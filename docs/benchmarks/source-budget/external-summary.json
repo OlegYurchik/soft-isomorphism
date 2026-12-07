@@ -1,0 +1,42 @@
+{
+  "evaluation": {
+    "simgrag": {
+      "n": 40,
+      "returned": 35,
+      "em": 6,
+      "joint": 2
+    },
+    "joint": {
+      "n": 40,
+      "returned": 2,
+      "em": 1,
+      "joint": 0
+    },
+    "bm25": {
+      "n": 40,
+      "returned": 40,
+      "em": 10,
+      "joint": 4
+    }
+  },
+  "musique": {
+    "simgrag": {
+      "n": 40,
+      "returned": 29,
+      "em": 3,
+      "joint": 0
+    },
+    "joint": {
+      "n": 40,
+      "returned": 0,
+      "em": 0,
+      "joint": 0
+    },
+    "bm25": {
+      "n": 40,
+      "returned": 40,
+      "em": 10,
+      "joint": 4
+    }
+  }
+}

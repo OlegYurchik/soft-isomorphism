@@ -1,0 +1,243 @@
+{
+  "Sonnefeld": {
+    "areaCode": [
+      "\"09562\"",
+      "\"9562\"",
+      "\"CO\""
+    ],
+    "areaTotal": [
+      "\"3.469E7\""
+    ],
+    "country": [
+      "Germany"
+    ],
+    "district": [
+      "\"Coburg\"",
+      "Coburg_(district)"
+    ],
+    "elevation": [
+      "\"318\"",
+      "\"318.0\""
+    ],
+    "leaderParty": [
+      "Christian_Social_Union_in_Bavaria"
+    ],
+    "mayor": [
+      "\"Rainer Marr\""
+    ],
+    "party": [
+      "\"CSU\""
+    ],
+    "populationTotal": [
+      "\"5192\""
+    ],
+    "postalCode": [
+      "\"96242\""
+    ],
+    "region": [
+      "\"Oberfranken\""
+    ],
+    "state": [
+      "\"Bayern\""
+    ],
+    "website": [
+      "www.sonnefeld.de"
+    ],
+    "~birthPlace": [
+      "Friedrich_Geißhardt",
+      "Werner_Krauss"
+    ],
+    "~deathPlace": [
+      "Wilhelm_Brückner_(murderer)"
+    ],
+    "~placeOfDeath": [
+      "Wilhelm_Brückner_(murderer)"
+    ]
+  },
+  "Nunatak_Gongamur": {
+    "artist": [
+      "Thomas_Köner"
+    ],
+    "genre": [
+      "Ambient_music"
+    ],
+    "label": [
+      "Barooni"
+    ],
+    "length": [
+      "\"2903.0\""
+    ],
+    "producer": [
+      "Thomas_Köner"
+    ],
+    "recordLabel": [
+      "Barooni"
+    ],
+    "runtime": [
+      "\"2903.0\""
+    ],
+    "subsequentWork": [
+      "Teimo"
+    ],
+    "type": [
+      "Album"
+    ],
+    "~previousWork": [
+      "Teimo"
+    ]
+  },
+  "Ampasimena": {
+    "country": [
+      "Madagascar"
+    ],
+    "elevation": [
+      "\"31.0\""
+    ],
+    "elevationM": [
+      "\"31\""
+    ],
+    "isPartOf": [
+      "Anosy_Region",
+      "Taolanaro_District"
+    ],
+    "populationTotal": [
+      "\"20000\""
+    ],
+    "subdivisionName": [
+      "Anosy_Region",
+      "Taolanaro_District"
+    ],
+    "timeZone": [
+      "East_Africa_Time"
+    ],
+    "utcOffset": [
+      "\"3\""
+    ]
+  },
+  "Czerwięcino": {
+    "country": [
+      "Poland"
+    ],
+    "isPartOf": [
+      "Białogard_County",
+      "Gmina_Karlino",
+      "West_Pomeranian_Voivodeship"
+    ],
+    "populationTotal": [
+      "\"20\""
+    ],
+    "settlementType": [
+      "\"Village\""
+    ],
+    "subdivisionName": [
+      "\"Poland\"",
+      "Białogard_County",
+      "Gmina_Karlino",
+      "West_Pomeranian_Voivodeship"
+    ],
+    "type": [
+      "Village"
+    ]
+  },
+  "House_of_Lies": {
+    "country": [
+      "\"United States\""
+    ],
+    "creator": [
+      "Matthew_Carnahan"
+    ],
+    "firstAired": [
+      "\"2012-01-08\""
+    ],
+    "genre": [
+      "Comedy-drama"
+    ],
+    "language": [
+      "\"English\""
+    ],
+    "lastAired": [
+      "\"present\""
+    ],
+    "network": [
+      "Showtime_(TV_network)"
+    ],
+    "releaseDate": [
+      "\"2012-01-08\""
+    ],
+    "runtime": [
+      "\"1800.0\""
+    ],
+    "starring": [
+      "\"Donis Leonard Jr.\"",
+      "Ben_Schwartz",
+      "Dawn_Olivieri",
+      "Don_Cheadle",
+      "Glynn_Turman",
+      "Josh_Lawson",
+      "Kristen_Bell"
+    ],
+    "website": [
+      "home"
+    ],
+    "~knownFor": [
+      "Matthew_Carnahan"
+    ]
+  },
+  "Megchelen": {
+    "address": [
+      "\"Koninginneweg 14\"",
+      "\"Landfortseweg 4\"",
+      "\"Landfortseweg bij 4\""
+    ],
+    "country": [
+      "Netherlands"
+    ],
+    "isPartOf": [
+      "Gelderland",
+      "Oude_IJsselstreek"
+    ],
+    "municipality": [
+      "\"Megchelen\""
+    ],
+    "settlementType": [
+      "\"Buurtschap\""
+    ],
+    "subdivisionName": [
+      "\"Gelderland\"",
+      "Netherlands",
+      "Oude_IJsselstreek"
+    ]
+  },
+  "Biloli": {
+    "country": [
+      "India"
+    ],
+    "elevation": [
+      "\"347.0\""
+    ],
+    "elevationM": [
+      "\"347\""
+    ],
+    "isPartOf": [
+      "Maharashtra",
+      "Nanded_district"
+    ],
+    "populationTotal": [
+      "\"13430\""
+    ],
+    "settlementType": [
+      "\"city\""
+    ],
+    "subdivisionName": [
+      "Maharashtra",
+      "Nanded_district"
+    ],
+    "timeZone": [
+      "Indian_Standard_Time"
+    ],
+    "utcOffset": [
+      "\"+5:30\"",
+      "\"330.0\""
+    ]
+  }
+}

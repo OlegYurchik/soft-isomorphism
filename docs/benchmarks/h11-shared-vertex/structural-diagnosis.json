@@ -1,0 +1,335 @@
+{
+  "holdout": {
+    "26648be7862088964a398649ceae191934c42df8d12de155ce0be96e49fc90e7": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "born on",
+          "fact": [
+            "Liselotte_Grschebina",
+            "birthDate",
+            "\"1908-05-02\""
+          ],
+          "cosine": 0.47975281885712134
+        },
+        {
+          "query_relation": "studied at",
+          "fact": [
+            "Liselotte_Grschebina",
+            "training",
+            "School_of_Applied_Arts_in_Stuttgart"
+          ],
+          "cosine": 0.42978909794922315
+        }
+      ]
+    },
+    "29d4e4fca2d0e7da1574a29885fe2f2806a140892d2bfdbb7a8c54e3d2fe8fdd": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "was built in",
+          "fact": [
+            "Asher_and_Mary_Isabelle_Richardson_House",
+            "built",
+            "\"1911\""
+          ],
+          "cosine": 0.7747236692417211
+        },
+        {
+          "query_relation": "is located in",
+          "fact": [
+            "Asher_and_Mary_Isabelle_Richardson_House",
+            "location",
+            "Asherton,_Texas"
+          ],
+          "cosine": 0.6207550752423409
+        }
+      ]
+    },
+    "497cc0a41c33408d8e11508f9e818d552fcaac8db8fd6d8f17dad71c9c92de62": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "born on",
+          "fact": [
+            "Liselotte_Grschebina",
+            "birthDate",
+            "\"1908-05-02\""
+          ],
+          "cosine": 0.47975281885712134
+        },
+        {
+          "query_relation": "died on",
+          "fact": [
+            "Liselotte_Grschebina",
+            "deathDate",
+            "\"1994-06-14\""
+          ],
+          "cosine": 0.3889471841608285
+        }
+      ]
+    },
+    "54adbb36d32e8df89a6ef8cc3aef349bcc48259441d65279aece62a5105f4961": {
+      "two_directed_facts": false,
+      "best_joint_pair": []
+    },
+    "70aa090ed76c2a88dcae2ba28429cddc90832893f83d58f60a7d6d704d4cdd4f": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "founded on",
+          "fact": [
+            "Hypermarcas",
+            "foundingYear",
+            "\"2001-01-01\""
+          ],
+          "cosine": 0.5272354175305738
+        },
+        {
+          "query_relation": "founded in",
+          "fact": [
+            "Hypermarcas",
+            "location",
+            "Brazil"
+          ],
+          "cosine": 0.36027740289765414
+        }
+      ]
+    },
+    "861df8af5526b361a41be5bf5d7edfd8360fe5639e2bbfff1551ec8256c95c74": {
+      "two_directed_facts": false,
+      "best_joint_pair": []
+    },
+    "9d53e7b20b8fe40ea0792ed93d5d6c2381382b304dd9c7fa274bea2c32939c58": {
+      "two_directed_facts": true,
+      "best_joint_pair": []
+    },
+    "a2aa24ef8eb7e3f7ec0a190eaf2f5c75598618e503ad0c4ca1cae4c3c7c778fd": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "is located in",
+          "fact": [
+            "200_Public_Square",
+            "location",
+            "\"Cleveland, Ohio 44114\""
+          ],
+          "cosine": 0.6207550752423409
+        },
+        {
+          "query_relation": "has",
+          "fact": [
+            "200_Public_Square",
+            "floorCount",
+            "\"45\""
+          ],
+          "cosine": 0.18315414694498883
+        }
+      ]
+    },
+    "b8b16583f740e6d04e0b699457d793b13790a8f05a98cb2723bb8b4fb4b90d67": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "built in",
+          "fact": [
+            "Asher_and_Mary_Isabelle_Richardson_House",
+            "built",
+            "\"1911\""
+          ],
+          "cosine": 0.8772804178779906
+        },
+        {
+          "query_relation": "located in",
+          "fact": [
+            "Asher_and_Mary_Isabelle_Richardson_House",
+            "location",
+            "Asherton,_Texas"
+          ],
+          "cosine": 0.6928576839502548
+        }
+      ]
+    },
+    "c82be918a1a7e2de4b38524087571207ad9f73b2d52eb18ee4ef1a00b248d912": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "selected in",
+          "fact": [
+            "Alan_Bean",
+            "selection",
+            "\"1963\""
+          ],
+          "cosine": 0.6987500700675113
+        },
+        {
+          "query_relation": "selected by",
+          "fact": [
+            "Alan_Bean",
+            "type",
+            "NASA"
+          ],
+          "cosine": 0.29156835311688184
+        }
+      ]
+    },
+    "cc3c0bf16eebd535740ba9f60e46c1e5931f7d9d4671453e7783b93d990ee3ca": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "has population density of",
+          "fact": [
+            "Ciudad_Ayala",
+            "populationDensity",
+            "\"1604.0\""
+          ],
+          "cosine": 0.9005819759366684
+        },
+        {
+          "query_relation": "is a",
+          "fact": [
+            "Ciudad_Ayala",
+            "type",
+            "City"
+          ],
+          "cosine": 0.3540063197291883
+        }
+      ]
+    },
+    "cc77a104ad432808eb27e7b790508d21f84943d2bd0945efdf5ba866268d83ad": {
+      "two_directed_facts": true,
+      "best_joint_pair": []
+    },
+    "dee3a38027b15084b756cf41fc6b952b5b84abe70665790dd67dc3869457e271": {
+      "two_directed_facts": true,
+      "best_joint_pair": []
+    },
+    "e0406147910189428586f3eac0e3eed6a34aed28c60de24f8159043ef597f45e": {
+      "two_directed_facts": true,
+      "best_joint_pair": []
+    },
+    "e3129a80ad53c3665d9b031bb798ac402a9caae527130dc0c796e2d525ce6c27": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "was born in",
+          "fact": [
+            "Liselotte_Grschebina",
+            "birthPlace",
+            "Karlsruhe"
+          ],
+          "cosine": 0.6551931762630672
+        },
+        {
+          "query_relation": "was born on",
+          "fact": [
+            "Liselotte_Grschebina",
+            "birthDate",
+            "\"1908-05-02\""
+          ],
+          "cosine": 0.465627509415087
+        }
+      ]
+    },
+    "e558ff045765c334a1d8bf040bcb241998b5f7442265bceee556a965d757f987": {
+      "two_directed_facts": true,
+      "best_joint_pair": []
+    },
+    "e81211af9d7397b20e34d61100deb96dc7b99f42d2052ab3583264111ce3fa26": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "are owned by",
+          "fact": [
+            "Fort_Foote",
+            "owner",
+            "National_Park_Service"
+          ],
+          "cosine": 0.6676092006811656
+        },
+        {
+          "query_relation": "are in",
+          "fact": [
+            "Fort_Foote",
+            "location",
+            "Maryland"
+          ],
+          "cosine": 0.37693434968019834
+        }
+      ]
+    },
+    "e82ec5af2aefe88aed7b7f5c9ff9cf2fb42e0f36e271fa65e888db1da381faa2": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "last aired in",
+          "fact": [
+            "Bananaman",
+            "lastAired",
+            "\"1986-04-15\""
+          ],
+          "cosine": 0.9055795123258117
+        },
+        {
+          "query_relation": "aired on",
+          "fact": [
+            "Bananaman",
+            "network",
+            "BBC"
+          ],
+          "cosine": 0.2633590672014215
+        }
+      ]
+    },
+    "f4e6897b261a935fd5dde67df83b007fa993bc62b72661fc5a2049ae668cd064": {
+      "two_directed_facts": false,
+      "best_joint_pair": []
+    },
+    "f53ecc6d3dc1b1d103fb3f9ad014f007f5d156d5061165c6257fd9f8cafa9efc": {
+      "two_directed_facts": true,
+      "best_joint_pair": [
+        {
+          "query_relation": "born in",
+          "fact": [
+            "Mordechai_Breuer",
+            "placeOfBirth",
+            "Karlsruhe"
+          ],
+          "cosine": 0.717940959881579
+        },
+        {
+          "query_relation": "died in",
+          "fact": [
+            "Mordechai_Breuer",
+            "placeOfDeath",
+            "Israel"
+          ],
+          "cosine": 0.5360726183492096
+        }
+      ]
+    }
+  },
+  "development_example": {
+    "two_directed_facts": true,
+    "best_joint_pair": [
+      {
+        "query_relation": "born in",
+        "fact": [
+          "William_Anders",
+          "birthPlace",
+          "British_Hong_Kong"
+        ],
+        "cosine": 0.6773652886408597
+      },
+      {
+        "query_relation": "born on",
+        "fact": [
+          "William_Anders",
+          "birthDate",
+          "\"1933-10-17\""
+        ],
+        "cosine": 0.47975281885712134
+      }
+    ]
+  }
+}

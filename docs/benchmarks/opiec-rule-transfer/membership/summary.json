@@ -1,0 +1,94 @@
+{
+  "C": {
+    "n": 200,
+    "all": {
+      "direct": {
+        "sufficient": 0,
+        "insufficient": 0,
+        "uncertain": 0,
+        "abstain": 200,
+        "given_entity_ids": 0
+      },
+      "directed": {
+        "sufficient": 4,
+        "insufficient": 5,
+        "uncertain": 3,
+        "abstain": 188,
+        "given_entity_ids": 20
+      },
+      "anchored": {
+        "sufficient": 4,
+        "insufficient": 0,
+        "uncertain": 1,
+        "abstain": 195,
+        "given_entity_ids": 6
+      },
+      "lexical": {
+        "sufficient": 4,
+        "insufficient": 0,
+        "uncertain": 1,
+        "abstain": 195,
+        "given_entity_ids": 6
+      }
+    },
+    "paired_anchored": {
+      "directed": {
+        "gains": 2,
+        "losses": 2,
+        "two_sided_exact_p": 1.0
+      },
+      "lexical": {
+        "gains": 0,
+        "losses": 0,
+        "two_sided_exact_p": 1.0
+      }
+    },
+    "different_from_lexical": 0
+  },
+  "D": {
+    "n": 200,
+    "all": {
+      "direct": {
+        "sufficient": 0,
+        "insufficient": 0,
+        "uncertain": 0,
+        "abstain": 200,
+        "given_entity_ids": 0
+      },
+      "directed": {
+        "sufficient": 3,
+        "insufficient": 4,
+        "uncertain": 2,
+        "abstain": 191,
+        "given_entity_ids": 25
+      },
+      "anchored": {
+        "sufficient": 3,
+        "insufficient": 0,
+        "uncertain": 1,
+        "abstain": 196,
+        "given_entity_ids": 9
+      },
+      "lexical": {
+        "sufficient": 3,
+        "insufficient": 0,
+        "uncertain": 1,
+        "abstain": 196,
+        "given_entity_ids": 9
+      }
+    },
+    "paired_anchored": {
+      "directed": {
+        "gains": 3,
+        "losses": 3,
+        "two_sided_exact_p": 1.0
+      },
+      "lexical": {
+        "gains": 0,
+        "losses": 0,
+        "two_sided_exact_p": 1.0
+      }
+    },
+    "different_from_lexical": 0
+  }
+}

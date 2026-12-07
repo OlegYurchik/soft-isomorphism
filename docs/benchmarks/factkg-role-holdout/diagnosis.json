@@ -1,0 +1,31 @@
+{
+  "diagnostic_tokens": 18745,
+  "new_requests": 55,
+  "raw_options_considered": 55,
+  "role_branch": {
+    "cohort": 96,
+    "path_candidates": 31,
+    "cases_with_paths": 10,
+    "positive_cases_with_paths": 6,
+    "missed_true_with_paths": 1,
+    "previously_full_true_with_paths": 5,
+    "false_cases_with_any_S_path": 0,
+    "positive_cases_with_any_S_path": 4,
+    "recoverable": [
+      "8747ee84a8e16b84fbe5deb01b6b1e2d739ab080241147b4497923c9864a7d92"
+    ]
+  },
+  "any_branch_on_missed_true": {
+    "cohort": 14,
+    "path_candidates": 27,
+    "cases_with_paths": 3,
+    "positive_cases_with_paths": 3,
+    "missed_true_with_paths": 3,
+    "previously_full_true_with_paths": 0,
+    "false_cases_with_any_S_path": 0,
+    "positive_cases_with_any_S_path": 1,
+    "recoverable": [
+      "8747ee84a8e16b84fbe5deb01b6b1e2d739ab080241147b4497923c9864a7d92"
+    ]
+  }
+}

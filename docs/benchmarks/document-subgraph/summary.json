@@ -1,0 +1,184 @@
+{
+  "A": {
+    "n": 250,
+    "shapes": {
+      "both_three_or_more": 15,
+      "multiple_source_sentences": 28
+    },
+    "oracle": {
+      "both_hidden_in_pool": 14,
+      "at_least_one_hidden_in_pool": 50,
+      "nonempty_pools": 149,
+      "all_edges_adjacent": 16,
+      "all_edges_directed": 15,
+      "all_edges_above_threshold": 0,
+      "all_edges_literal": 0,
+      "reachable_both_any_orientation": 35,
+      "reachable_both_oriented_anchor": 34,
+      "reachable_both_after_list_cap": 16
+    },
+    "arms": {
+      "single": {
+        "abstain": 248,
+        "wrong": 2,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "branches": {
+        "abstain": 247,
+        "wrong": 3,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "joint": {
+        "abstain": 243,
+        "wrong": 7,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "topology": {
+        "abstain": 224,
+        "wrong": 23,
+        "correct": 3,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      }
+    },
+    "joint_vs": {
+      "single": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 6,
+        "exact_p": 1.0
+      },
+      "branches": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 7,
+        "exact_p": 1.0
+      },
+      "topology": {
+        "gains": 0,
+        "losses": 3,
+        "different_decisions": 23,
+        "exact_p": 0.25
+      }
+    },
+    "counts": {
+      "skipped_large_lists": 928,
+      "candidate_entries": 147786,
+      "index_lists": 31331,
+      "index_entry_bound": 60493,
+      "pair_assignments": 64532
+    },
+    "examples": [
+      {
+        "article": 37128352,
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct"
+        }
+      },
+      {
+        "article": 32736848,
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct"
+        }
+      },
+      {
+        "article": 11066010,
+        "labels": {
+          "single": "abstain",
+          "branches": "abstain",
+          "joint": "abstain",
+          "topology": "correct"
+        }
+      }
+    ]
+  },
+  "B": {
+    "n": 250,
+    "shapes": {
+      "both_three_or_more": 12,
+      "multiple_source_sentences": 33
+    },
+    "oracle": {
+      "both_hidden_in_pool": 21,
+      "at_least_one_hidden_in_pool": 62,
+      "nonempty_pools": 148,
+      "all_edges_adjacent": 18,
+      "all_edges_directed": 15,
+      "all_edges_above_threshold": 0,
+      "all_edges_literal": 0,
+      "reachable_both_after_list_cap": 25,
+      "reachable_both_any_orientation": 47,
+      "reachable_both_oriented_anchor": 43
+    },
+    "arms": {
+      "single": {
+        "abstain": 246,
+        "wrong": 4,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "branches": {
+        "abstain": 247,
+        "wrong": 3,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "joint": {
+        "abstain": 239,
+        "wrong": 11,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      },
+      "topology": {
+        "abstain": 227,
+        "wrong": 23,
+        "correct": 0,
+        "correct_and_every_edge_above_threshold": 0,
+        "wrong_and_every_edge_above_threshold": 0
+      }
+    },
+    "joint_vs": {
+      "single": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 9,
+        "exact_p": 1.0
+      },
+      "branches": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 8,
+        "exact_p": 1.0
+      },
+      "topology": {
+        "gains": 0,
+        "losses": 0,
+        "different_decisions": 26,
+        "exact_p": 1.0
+      }
+    },
+    "counts": {
+      "candidate_entries": 146327,
+      "index_lists": 31774,
+      "index_entry_bound": 63232,
+      "pair_assignments": 52819,
+      "skipped_large_lists": 898
+    },
+    "examples": []
+  }
+}

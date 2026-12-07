@@ -1,0 +1,69 @@
+{
+  "annotation": {
+    "verdicts": {
+      "TRUE": 50,
+      "FALSE": 10
+    },
+    "classifications": {
+      "exact": 60
+    },
+    "tokens": 11441
+  },
+  "names": {
+    "verdicts": {
+      "TRUE": 46,
+      "FALSE": 10,
+      "UNKNOWN": 4
+    },
+    "classifications": {
+      "exact": 35,
+      "same_centre_other_relation": 21,
+      "different_centre": 3,
+      "birth_death_alias": 1
+    },
+    "tokens": 11439
+  },
+  "words": {
+    "verdicts": {
+      "TRUE": 45,
+      "FALSE": 12,
+      "UNKNOWN": 3
+    },
+    "classifications": {
+      "exact": 36,
+      "same_centre_other_relation": 21,
+      "different_centre": 2,
+      "birth_death_alias": 1
+    },
+    "tokens": 11427
+  },
+  "context": {
+    "verdicts": {
+      "TRUE": 47,
+      "FALSE": 10,
+      "UNKNOWN": 3
+    },
+    "classifications": {
+      "exact": 30,
+      "same_centre_other_relation": 27,
+      "different_centre": 1,
+      "birth_death_alias": 2
+    },
+    "tokens": 11467
+  },
+  "context_vs_annotation": {
+    "wins": 0,
+    "losses": 3,
+    "p": 0.25
+  },
+  "context_vs_names": {
+    "wins": 1,
+    "losses": 0,
+    "p": 1.0
+  },
+  "context_vs_words": {
+    "wins": 2,
+    "losses": 0,
+    "p": 0.5
+  }
+}

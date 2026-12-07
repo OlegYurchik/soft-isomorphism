@@ -1,0 +1,28 @@
+{
+  "nodes": 13055,
+  "edges": 14059,
+  "paragraphs": 2627,
+  "sources": 6855,
+  "predicates": 4403,
+  "index_seconds": 13.914422301982995,
+  "plan_seconds": 11.860084092011675,
+  "total_source_tokens": 302373,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "k": 64,
+  "development_full": {
+    "1": 3,
+    "4": 3,
+    "16": 3,
+    "64": 3
+  },
+  "plans": {
+    "development": 76,
+    "evaluation": 208,
+    "musique": 7
+  },
+  "valid_graphs": {
+    "development": 163,
+    "evaluation": 434,
+    "musique": 32
+  }
+}

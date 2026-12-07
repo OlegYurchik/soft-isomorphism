@@ -1,0 +1,14 @@
+{
+  "snapshot_seconds": 21.069506803003605,
+  "name_lookup_seconds": 17.333607875014422,
+  "unique_surfaces": 250,
+  "membership_index_entries": 1237,
+  "membership_index_seconds": 1.7480905749835074,
+  "seed_queries": {
+    "assignments": 1907,
+    "membership_checks": 7439
+  },
+  "indexed_subjects": 70,
+  "index_outgoing_facts": 864,
+  "index_seconds_including_three_orderings": 0.0060527080204337835
+}

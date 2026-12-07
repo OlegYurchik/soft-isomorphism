@@ -1,0 +1,86 @@
+{
+  "positive": 60,
+  "negative": 60,
+  "original": {
+    "names_available": 20,
+    "arms": {
+      "names": {
+        "exact": 7,
+        "positive_issued": 28,
+        "negative_issued": 8
+      },
+      "words": {
+        "exact": 6,
+        "positive_issued": 28,
+        "negative_issued": 8
+      },
+      "context": {
+        "exact": 4,
+        "positive_issued": 28,
+        "negative_issued": 8
+      }
+    }
+  },
+  "normalized": {
+    "names_available": 25,
+    "arms": {
+      "names": {
+        "exact": 9,
+        "positive_issued": 31,
+        "negative_issued": 9
+      },
+      "words": {
+        "exact": 7,
+        "positive_issued": 31,
+        "negative_issued": 9
+      },
+      "context": {
+        "exact": 5,
+        "positive_issued": 31,
+        "negative_issued": 9
+      }
+    }
+  },
+  "gold_names": {
+    "names_available": 60,
+    "arms": {
+      "names": {
+        "exact": 32,
+        "positive_issued": 59,
+        "negative_issued": 0
+      },
+      "words": {
+        "exact": 35,
+        "positive_issued": 59,
+        "negative_issued": 0
+      },
+      "context": {
+        "exact": 25,
+        "positive_issued": 59,
+        "negative_issued": 0
+      }
+    }
+  },
+  "paired": {
+    "node_coverage": {
+      "wins": 5,
+      "losses": 0,
+      "p": 0.0625
+    },
+    "original_context": {
+      "wins": 1,
+      "losses": 0,
+      "p": 1.0
+    },
+    "normalized_words": {
+      "wins": 1,
+      "losses": 3,
+      "p": 0.625
+    },
+    "normalized_names": {
+      "wins": 2,
+      "losses": 6,
+      "p": 0.2890625
+    }
+  }
+}

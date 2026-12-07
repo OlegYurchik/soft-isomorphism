@@ -1,0 +1,10 @@
+{
+  "all_records": 5819752,
+  "holdout_before": 11770,
+  "holdout_articles": 6648,
+  "holdout_targets": 10614,
+  "dev_before": 11283,
+  "dev_articles": 7004,
+  "dev_targets": 11283,
+  "excluded": 1156
+}

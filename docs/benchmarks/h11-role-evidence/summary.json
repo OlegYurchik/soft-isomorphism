@@ -1,0 +1,75 @@
+{
+  "positive": 12,
+  "negative": 60,
+  "roles": {
+    "politician": 1,
+    "soccer manager": 3,
+    "soccer player": 2,
+    "musical artist": 3,
+    "basketball player": 1,
+    "scientist": 1,
+    "president": 1
+  },
+  "base_positive": 12,
+  "correct_centre": 12,
+  "arms": {
+    "base": {
+      "positive": {
+        "S": 10,
+        "I": 2
+      },
+      "negative": {
+        "I": 60
+      },
+      "issued_negative": 0
+    },
+    "claim": {
+      "positive": {
+        "S": 9,
+        "I": 3
+      },
+      "negative": {
+        "I": 60
+      },
+      "issued_negative": 0
+    },
+    "role": {
+      "positive": {
+        "S": 8,
+        "I": 4
+      },
+      "negative": {
+        "I": 60
+      },
+      "issued_negative": 0
+    },
+    "role_properties": {
+      "positive": {
+        "S": 8,
+        "I": 4
+      },
+      "negative": {
+        "I": 60
+      },
+      "issued_negative": 0
+    }
+  },
+  "paired": {
+    "base": {
+      "wins": 1,
+      "losses": 3,
+      "p": 0.625
+    },
+    "claim": {
+      "wins": 0,
+      "losses": 1,
+      "p": 1.0
+    },
+    "role": {
+      "wins": 0,
+      "losses": 0,
+      "p": 1.0
+    }
+  },
+  "distinct_from_role_only": 2
+}

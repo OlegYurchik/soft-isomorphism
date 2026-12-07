@@ -1,0 +1,699 @@
+[
+  {
+    "article": "web_nlg_en-train-30862",
+    "allowed": {
+      "club": [
+        "club",
+        "clubs",
+        "team",
+        "teams"
+      ],
+      "youthclub": [
+        "youthclub",
+        "youthclubs",
+        "youthClub",
+        "youthClubs"
+      ],
+      "league": [
+        "league"
+      ]
+    },
+    "arms": {
+      "joint": {
+        "status": "unique",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ],
+              [
+                "Central_Español",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 87,
+          "entry": 26,
+          "probe": 32
+        }
+      },
+      "left": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Peñarol"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Peñarol"
+              ],
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 34,
+          "entry": 3,
+          "probe": 1
+        }
+      },
+      "right": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Central_Español",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Cristian_Pérez",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Cristian_Pérez",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Central_Español",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 23,
+          "entry": 5
+        }
+      },
+      "no_center": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Boston_River"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ],
+              [
+                "Boston_River",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Edinson_Cavani",
+              "Boston_River"
+            ],
+            "facts": [
+              [
+                "Edinson_Cavani",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Edinson_Cavani",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ],
+              [
+                "Boston_River",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 17,
+          "entry": 10,
+          "probe": 16
+        }
+      },
+      "drop_1": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ],
+              [
+                "Central_Español",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Martín_Campaña",
+              "Deportivo_Maldonado"
+            ],
+            "facts": [
+              [
+                "Martín_Campaña",
+                "youthclubs",
+                "Deportivo_Maldonado"
+              ],
+              [
+                "Martín_Campaña",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ],
+              [
+                "Deportivo_Maldonado",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 54,
+          "entry": 17,
+          "probe": 10
+        }
+      },
+      "drop_2": {
+        "status": "unique",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Central_Español",
+                "league",
+                "Uruguayan_Segunda_División"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 83,
+          "entry": 26,
+          "probe": 31
+        }
+      },
+      "drop_3": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Central_Español"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Central_Español"
+              ],
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Abel_Hernández",
+              "Peñarol"
+            ],
+            "facts": [
+              [
+                "Abel_Hernández",
+                "youthclubs",
+                "Peñarol"
+              ],
+              [
+                "Abel_Hernández",
+                "clubs",
+                "U.S._Città_di_Palermo"
+              ],
+              [
+                "Abel_Hernández",
+                "team",
+                "Uruguay_Olympic_football_team"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 34,
+          "entry": 3,
+          "probe": 1
+        }
+      }
+    },
+    "all_four_necessary": false
+  },
+  {
+    "article": "web_nlg_en-train-31689",
+    "allowed": {
+      "country": [
+        "country"
+      ],
+      "isPartOf": [
+        "isPartOf"
+      ],
+      "leaderTitle": [
+        "leaderTitle"
+      ]
+    },
+    "arms": {
+      "joint": {
+        "status": "unique",
+        "hits": [
+          {
+            "pair": [
+              "Orange_County,_California",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "Orange_County,_California",
+                "country",
+                "United_States"
+              ],
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "Orange_County,_California"
+              ],
+              [
+                "Orange_County,_California",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ],
+              [
+                "United_States",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 76,
+          "entry": 3,
+          "probe": 3
+        }
+      },
+      "left": {
+        "status": "unique",
+        "hits": [
+          {
+            "pair": [
+              "Orange_County,_California",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "Orange_County,_California",
+                "country",
+                "United_States"
+              ],
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "Orange_County,_California"
+              ],
+              [
+                "Orange_County,_California",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 62,
+          "entry": 3,
+          "probe": 2
+        }
+      },
+      "right": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "1997_South_Pacific_Mini_Games",
+              "American_Samoa"
+            ],
+            "facts": [
+              [
+                "1997_South_Pacific_Mini_Games",
+                "country",
+                "American_Samoa"
+              ],
+              [
+                "American_Samoa",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "American_Samoa_Community_College",
+              "American_Samoa"
+            ],
+            "facts": [
+              [
+                "American_Samoa_Community_College",
+                "country",
+                "American_Samoa"
+              ],
+              [
+                "American_Samoa",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 40,
+          "entry": 3
+        }
+      },
+      "no_center": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Orange_County,_California",
+              "American_Samoa"
+            ],
+            "facts": [
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "Orange_County,_California"
+              ],
+              [
+                "Orange_County,_California",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ],
+              [
+                "American_Samoa",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Orange_County,_California",
+              "Federal_government_of_the_United_States"
+            ],
+            "facts": [
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "Orange_County,_California"
+              ],
+              [
+                "Orange_County,_California",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ],
+              [
+                "Federal_government_of_the_United_States",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 53,
+          "entry": 4,
+          "probe": 2
+        }
+      },
+      "drop_1": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "Long_Beach,_California",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "Long_Beach,_California",
+                "country",
+                "United_States"
+              ],
+              [
+                "Long_Beach,_California",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ],
+              [
+                "United_States",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Los_Angeles",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "Los_Angeles",
+                "country",
+                "United_States"
+              ],
+              [
+                "Los_Angeles",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ],
+              [
+                "United_States",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 86,
+          "entry": 4,
+          "probe": 1
+        }
+      },
+      "drop_2": {
+        "status": "ambiguous",
+        "hits": [
+          {
+            "pair": [
+              "California",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "California",
+                "country",
+                "United_States"
+              ],
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "California"
+              ],
+              [
+                "United_States",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          },
+          {
+            "pair": [
+              "Orange_County,_California",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "Orange_County,_California",
+                "country",
+                "United_States"
+              ],
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "Orange_County,_California"
+              ],
+              [
+                "United_States",
+                "leaderTitle",
+                "President_of_the_United_States"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 98,
+          "entry": 5,
+          "probe": 1
+        }
+      },
+      "drop_3": {
+        "status": "unique",
+        "hits": [
+          {
+            "pair": [
+              "Orange_County,_California",
+              "United_States"
+            ],
+            "facts": [
+              [
+                "Orange_County,_California",
+                "country",
+                "United_States"
+              ],
+              [
+                "Anaheim,_California",
+                "isPartOf",
+                "Orange_County,_California"
+              ],
+              [
+                "Orange_County,_California",
+                "isPartOf",
+                "Greater_Los_Angeles_Area"
+              ]
+            ]
+          }
+        ],
+        "cost": {
+          "header": 62,
+          "entry": 3,
+          "probe": 2
+        }
+      }
+    },
+    "all_four_necessary": false
+  }
+]
