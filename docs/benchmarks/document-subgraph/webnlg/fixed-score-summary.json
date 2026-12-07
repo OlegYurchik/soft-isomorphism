@@ -1,5 +1,5 @@
 {
-  "weight_0": {
+  "baseline": {
     "test": {
       "correct": 8,
       "wrong": 29,
@@ -11,7 +11,7 @@
       "abstain": 24
     }
   },
-  "weight_0_25": {
+  "semantic_1": {
     "test": {
       "correct": 8,
       "wrong": 29,
@@ -23,73 +23,60 @@
       "abstain": 24
     }
   },
-  "weight_0_50": {
+  "context_0_25": {
     "test": {
       "correct": 8,
       "wrong": 29,
       "abstain": 25
     },
     "train": {
-      "correct": 56,
-      "wrong": 170,
+      "correct": 45,
+      "wrong": 181,
       "abstain": 24
     }
   },
-  "weight_0_75": {
+  "context_0_50": {
     "test": {
       "correct": 8,
       "wrong": 29,
       "abstain": 25
     },
     "train": {
-      "correct": 56,
-      "wrong": 170,
+      "correct": 45,
+      "wrong": 181,
       "abstain": 24
     }
   },
-  "weight_1": {
+  "context_1": {
     "test": {
       "correct": 8,
       "wrong": 29,
       "abstain": 25
     },
     "train": {
-      "correct": 56,
-      "wrong": 170,
+      "correct": 45,
+      "wrong": 181,
       "abstain": 24
     }
   },
-  "weight_2": {
+  "semantic_context": {
     "test": {
       "correct": 8,
       "wrong": 29,
       "abstain": 25
     },
     "train": {
-      "correct": 56,
-      "wrong": 170,
-      "abstain": 24
-    }
-  },
-  "weight_5": {
-    "test": {
-      "correct": 8,
-      "wrong": 29,
-      "abstain": 25
-    },
-    "train": {
-      "correct": 56,
-      "wrong": 170,
+      "correct": 45,
+      "wrong": 181,
       "abstain": 24
     }
   },
   "changed_vs_weight_0": {
-    "weight_0": 0,
-    "weight_0_25": 0,
-    "weight_0_50": 0,
-    "weight_0_75": 0,
-    "weight_1": 0,
-    "weight_2": 0,
-    "weight_5": 0
+    "baseline": 0,
+    "semantic_1": 0,
+    "context_0_25": 149,
+    "context_0_50": 149,
+    "context_1": 149,
+    "semantic_context": 146
   }
 }

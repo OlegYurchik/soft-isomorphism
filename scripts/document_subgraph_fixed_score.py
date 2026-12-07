@@ -22,7 +22,28 @@ def load(folder):
     return docs, runs
 
 
-def choose(doc, run, graph, score, semantic_weight):
+def context_score(doc, mapping, signatures):
+    """Compare directional relation signatures around mapped query vertices."""
+    query_signatures = defaultdict(list)
+    for source, relation, target in doc["edges"]:
+        query_signatures[source].append(("out", relation))
+        query_signatures[target].append(("in", relation))
+    values = []
+    for query_node, signature in query_signatures.items():
+        candidate = mapping[query_node]
+        candidate_signature = signatures.get(candidate, {"in": set(), "out": set()})
+        matched = 0.0
+        for direction, relation in signature:
+            normalized = relation_text(relation)
+            matched += 1_000_000 if normalized in candidate_signature[direction] else 0
+        # Penalise a candidate whose local relation profile is much broader
+        # than the query profile. This is the contextual component.
+        denominator = max(len(signature), sum(map(len, candidate_signature.values())), 1)
+        values.append(matched / 1_000_000 / denominator)
+    return sum(values) / max(1, len(values))
+
+
+def choose(doc, run, graph, score, signatures, semantic_weight, context_weight):
     edges = doc["edges"]
     anchors = doc["anchors"]
     pools = run["pools"]
@@ -50,10 +71,22 @@ def choose(doc, run, graph, score, semantic_weight):
             coverage = len(support) / len(edges)
             semantic = sum(value for value, _ in support) / max(1, len(support))
             exact = sum(exact for _, exact in support)
+            mapping = {0: left, 1: right}
+            mapping.update({index + 2: anchor for index, anchor in enumerate(anchors)})
+            contextual = context_score(doc, mapping, signatures)
             # Coverage remains the structural component.  The coefficient
             # controls how much semantic relation similarity can reorder
             # candidates with comparable structural support.
-            rank = (coverage + semantic_weight * semantic, coverage, exact, semantic)
+            if context_weight == 0:
+                rank = (coverage + semantic_weight * semantic / 1_000_000, coverage, exact, semantic)
+            else:
+                rank = (
+                    coverage + semantic_weight * semantic / 1_000_000 + context_weight * contextual,
+                    coverage,
+                    contextual,
+                    exact,
+                    semantic,
+                )
             best = better(best, (rank, (left, right)))
     return None if best is None else best[1]
 
@@ -66,20 +99,28 @@ def main(webnlg):
     encoder = OnnxRelationEncoder()
     properties = {p for values in graph.values() for p in values if not p.startswith("~")}
     encoder.encode_many(properties)
+    relevant = {anchor for doc in docs.values() for anchor in doc["anchors"]}
+    relevant.update(x for run in runs.values() for pool in run["pools"] for x in pool)
+    signatures = {}
+    for node in relevant:
+        relations = graph.get(node, {})
+        signatures[node] = {"in": set(), "out": set()}
+        for relation in relations:
+            side = "in" if relation.startswith("~") else "out"
+            signatures[node][side].add(relation_text(relation.lstrip("~")))
 
     def score(a, b):
         return round(1_000_000 * encoder.similarity(a, b))
 
     result = {}
     decisions = {}
-    for mode, semantic_weight in (
-        ("weight_0", 0.0),
-        ("weight_0_25", 0.25),
-        ("weight_0_50", 0.50),
-        ("weight_0_75", 0.75),
-        ("weight_1", 1.0),
-        ("weight_2", 2.0),
-        ("weight_5", 5.0),
+    for mode, semantic_weight, context_weight in (
+        ("baseline", 0.0, 0.0),
+        ("semantic_1", 1.0, 0.0),
+        ("context_0_25", 0.0, 0.25),
+        ("context_0_50", 0.0, 0.50),
+        ("context_1", 0.0, 1.0),
+        ("semantic_context", 1.0, 1.0),
     ):
         counts = {
             split: {"correct": 0, "wrong": 0, "abstain": 0}
@@ -87,7 +128,9 @@ def main(webnlg):
         }
         decisions[mode] = {}
         for article, doc in docs.items():
-            pair = choose(doc, runs[article], graph, score, semantic_weight)
+            pair = choose(
+                doc, runs[article], graph, score, signatures, semantic_weight, context_weight
+            )
             decisions[mode][article] = pair
             split_counts = counts[doc["split"]]
             if pair is None:
@@ -97,7 +140,7 @@ def main(webnlg):
             else:
                 split_counts["wrong"] += 1
         result[mode] = counts
-    baseline = decisions["weight_0"]
+    baseline = decisions["baseline"]
     result["changed_vs_weight_0"] = {
         mode: sum(decisions[mode][article] != baseline[article] for article in docs)
         for mode in decisions
