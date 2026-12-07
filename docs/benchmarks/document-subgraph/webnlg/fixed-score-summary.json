@@ -1,0 +1,38 @@
+{
+  "base": {
+    "test": {
+      "correct": 8,
+      "wrong": 29,
+      "abstain": 25
+    },
+    "train": {
+      "correct": 56,
+      "wrong": 170,
+      "abstain": 24
+    }
+  },
+  "coverage": {
+    "test": {
+      "correct": 8,
+      "wrong": 29,
+      "abstain": 25
+    },
+    "train": {
+      "correct": 56,
+      "wrong": 170,
+      "abstain": 24
+    }
+  },
+  "strict_structure": {
+    "test": {
+      "correct": 8,
+      "wrong": 29,
+      "abstain": 25
+    },
+    "train": {
+      "correct": 56,
+      "wrong": 170,
+      "abstain": 24
+    }
+  }
+}
