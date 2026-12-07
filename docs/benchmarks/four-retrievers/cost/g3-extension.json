@@ -1,0 +1,92 @@
+{
+  "method": "g3-extension",
+  "n": 772,
+  "environment": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "affinity": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "python": "3.14.1",
+    "system": "Linux",
+    "onnxruntime": "1.31.1",
+    "minilm_sha256": "c80a8b34256ea453093d612e3ac48d3d965a0c0a48c7906709af8b8e28461bf9",
+    "intra_op_threads": 4,
+    "inter_op_threads": 1,
+    "spinning": false
+  },
+  "setup": {
+    "index": {
+      "cpu_ns": 19030028034,
+      "wall_ns": 19182739628
+    },
+    "title_links_included": {
+      "cpu_ns": 10906046180,
+      "wall_ns": 10978039909
+    },
+    "model": {
+      "cpu_ns": 211611899,
+      "wall_ns": 214351646
+    }
+  },
+  "reader": {
+    "pair": {
+      "final_tokens": 274871,
+      "budget_repeats": 0,
+      "format_repeats": 0,
+      "prompt_tokens": 254993,
+      "completion_tokens": 19878,
+      "calls": 772
+    },
+    "full_plus": {
+      "final_tokens": 751670,
+      "budget_repeats": 0,
+      "format_repeats": 6,
+      "prompt_tokens": 737205,
+      "completion_tokens": 22527,
+      "calls": 778
+    },
+    "selected": {
+      "final_tokens": 274529,
+      "budget_repeats": 0,
+      "format_repeats": 2,
+      "prompt_tokens": 255305,
+      "completion_tokens": 20206,
+      "calls": 774
+    },
+    "full": {
+      "final_tokens": 745154,
+      "budget_repeats": 0,
+      "format_repeats": 8,
+      "prompt_tokens": 733570,
+      "completion_tokens": 22964,
+      "calls": 780
+    }
+  },
+  "different_from_frozen": {
+    "pair": 0,
+    "full_plus": 0,
+    "selected": 50,
+    "full": 0
+  },
+  "times": {
+    "pair": {
+      "cpu_ns": 1070021405369,
+      "wall_ns": 338813544154
+    },
+    "full_plus": {
+      "cpu_ns": 1091346115464,
+      "wall_ns": 346114055248
+    },
+    "selected": {
+      "cpu_ns": 982316085207,
+      "wall_ns": 313576489064
+    },
+    "full": {
+      "cpu_ns": 2159089,
+      "wall_ns": 3445814
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "method": "ngmrag",
+  "n": 800,
+  "environment": {
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+    "affinity": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "python": "3.14.1",
+    "system": "Linux",
+    "onnxruntime": "1.31.1",
+    "minilm_sha256": "c80a8b34256ea453093d612e3ac48d3d965a0c0a48c7906709af8b8e28461bf9",
+    "intra_op_threads": 4,
+    "inter_op_threads": 1,
+    "spinning": false
+  },
+  "setup": {
+    "index": {
+      "cpu_ns": 4349333974,
+      "wall_ns": 4394056910
+    },
+    "title_links_included": {
+      "cpu_ns": 1208519526,
+      "wall_ns": 1218320471
+    },
+    "model": {
+      "cpu_ns": 254800813,
+      "wall_ns": 259523460
+    }
+  },
+  "reader": {
+    "pair": {
+      "final_tokens": 234023,
+      "budget_repeats": 0,
+      "format_repeats": 0,
+      "prompt_tokens": 220608,
+      "completion_tokens": 13415,
+      "calls": 693
+    },
+    "selected": {
+      "final_tokens": 231540,
+      "budget_repeats": 0,
+      "format_repeats": 0,
+      "prompt_tokens": 218347,
+      "completion_tokens": 13193,
+      "calls": 693
+    }
+  },
+  "different_from_frozen": {
+    "pair": 1,
+    "selected": 29
+  },
+  "times": {
+    "pair": {
+      "cpu_ns": 541181518423,
+      "wall_ns": 166473955295
+    },
+    "selected": {
+      "cpu_ns": 493550681172,
+      "wall_ns": 152678576986
+    }
+  }
+}
