@@ -22,7 +22,7 @@ def load(folder):
     return docs, runs
 
 
-def choose(doc, run, graph, score, mode):
+def choose(doc, run, graph, score, semantic_weight):
     edges = doc["edges"]
     anchors = doc["anchors"]
     pools = run["pools"]
@@ -50,14 +50,10 @@ def choose(doc, run, graph, score, mode):
             coverage = len(support) / len(edges)
             semantic = sum(value for value, _ in support) / max(1, len(support))
             exact = sum(exact for _, exact in support)
-            if mode == "base":
-                rank = (coverage, semantic)
-            elif mode == "coverage":
-                rank = (coverage, exact, semantic)
-            elif mode == "strict_structure":
-                rank = (coverage, exact, semantic, -abs(len(support) - len(edges)))
-            else:
-                raise ValueError(mode)
+            # Coverage remains the structural component.  The coefficient
+            # controls how much semantic relation similarity can reorder
+            # candidates with comparable structural support.
+            rank = (coverage + semantic_weight * semantic, coverage, exact, semantic)
             best = better(best, (rank, (left, right)))
     return None if best is None else best[1]
 
@@ -75,13 +71,24 @@ def main(webnlg):
         return round(1_000_000 * encoder.similarity(a, b))
 
     result = {}
-    for mode in ("base", "coverage", "strict_structure"):
+    decisions = {}
+    for mode, semantic_weight in (
+        ("weight_0", 0.0),
+        ("weight_0_25", 0.25),
+        ("weight_0_50", 0.50),
+        ("weight_0_75", 0.75),
+        ("weight_1", 1.0),
+        ("weight_2", 2.0),
+        ("weight_5", 5.0),
+    ):
         counts = {
             split: {"correct": 0, "wrong": 0, "abstain": 0}
             for split in sorted({doc["split"] for doc in docs.values()})
         }
+        decisions[mode] = {}
         for article, doc in docs.items():
-            pair = choose(doc, runs[article], graph, score, mode)
+            pair = choose(doc, runs[article], graph, score, semantic_weight)
+            decisions[mode][article] = pair
             split_counts = counts[doc["split"]]
             if pair is None:
                 split_counts["abstain"] += 1
@@ -90,6 +97,11 @@ def main(webnlg):
             else:
                 split_counts["wrong"] += 1
         result[mode] = counts
+    baseline = decisions["weight_0"]
+    result["changed_vs_weight_0"] = {
+        mode: sum(decisions[mode][article] != baseline[article] for article in docs)
+        for mode in decisions
+    }
     output = folder / "fixed-score-summary.json"
     output.write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
