@@ -30,7 +30,7 @@ STOP = set(
 
 
 class Reranker:
-    def __init__(self):
+    def __init__(self, *, allow_spinning=True):
         import numpy as np
         import onnxruntime as ort
         from tokenizers import Tokenizer
@@ -39,6 +39,8 @@ class Reranker:
         options = ort.SessionOptions()
         options.intra_op_num_threads = 4
         options.inter_op_num_threads = 1
+        if not allow_spinning:
+            options.add_session_config_entry("session.intra_op.allow_spinning", "0")
         self.session = ort.InferenceSession(
             str(MODEL / "model.onnx"), options, providers=["CPUExecutionProvider"]
         )

@@ -71,6 +71,20 @@ def prepare():
     archive(NAME + "-references", references)
 
 
+def append_external(index, ranker, question, full, pair, links):
+    original, chosen = set(full), set(pair)
+    edges = [
+        (a, b)
+        for a, b in links
+        if a in chosen and b in chosen and a in original and b not in original
+    ]
+    if not edges:
+        return list(full)
+    scores = weights(ranker, index, question, sorted({i for e in edges for i in e}))
+    _, target = min(edges, key=lambda e: (-scores[e[0]] * scores[e[1]], e))
+    return full + [target]
+
+
 def rank():
     index = SentenceIndex({tuple(s) for s in load("release-sources")})
     ranker = Reranker()
@@ -80,20 +94,9 @@ def rank():
         row = questions[qid]
         q = row["question"]
         full = [i for t in row["hits"] for i in index.by_title[t]]
-        original = set(full)
         current = transfer(index, ranker, q, full)
-        chosen = set(current["pair"])
-        edges = [
-            (a, b)
-            for a, b in current["edges"]
-            if a in chosen and b in chosen and a in original and b not in original
-        ]
-        extra = []
-        if edges:
-            scores = weights(ranker, index, q, sorted({i for e in edges for i in e}))
-            _, target = min(edges, key=lambda e: (-scores[e[0]] * scores[e[1]], e))
-            extra.append(target)
-        return dict(**current, full=full, full_plus=full + extra)
+        full_plus = append_external(index, ranker, q, full, current["pair"], current["edges"])
+        return dict(**current, full=full, full_plus=full_plus)
 
     write_arm(NAME, run, list(questions))
 

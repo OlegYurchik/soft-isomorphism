@@ -33,6 +33,10 @@ class SentenceIndex:
         self.by_title = defaultdict(list)
         for i, (t, _, _) in enumerate(self.keys):
             self.by_title[t].append(i)
+        self.links = self.title_links()
+        self.bm = BM25(self.keys)
+
+    def title_links(self):
         names = defaultdict(set)
         full_names = defaultdict(set)
         for title in self.by_title:
@@ -63,11 +67,10 @@ class SentenceIndex:
             }
             frequency.update(linked)
             mentions.append(linked)
-        self.links = [
+        return [
             sorted((t for t in group if frequency[t] <= 64), key=lambda t: (frequency[t], t))
             for group in mentions
         ]
-        self.bm = BM25(self.keys)
 
     @lru_cache(maxsize=16384)
     def context_cost(self, ids):
