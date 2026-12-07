@@ -288,6 +288,7 @@ def main(annotated):
                 article=doc["article"],
                 split=doc["split"],
                 arms=runs,
+                pools=[list(pool) for pool in pools],
                 pool_sizes=list(map(len, pools)),
                 gold_in_pool=[x in pool for x, pool in zip(gold, pools, strict=True)],
                 oracle=oracle,

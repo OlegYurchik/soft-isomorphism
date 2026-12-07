@@ -1,8 +1,8 @@
 {
-  "snapshot_seconds": 19.579676024994114,
-  "encoding_seconds": 3.172536066995235,
+  "snapshot_seconds": 37.40046423299998,
+  "encoding_seconds": 8.635901804000014,
   "encoding_labels": 547,
   "model_sha256": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
   "articles": 312,
-  "search_seconds": 1.8152412709896453
+  "search_seconds": 3.6496107219990677
 }
