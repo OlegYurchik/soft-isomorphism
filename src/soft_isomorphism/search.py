@@ -127,6 +127,86 @@ def _lower_bound(
     return 0.3 * node_sum / len(nodes) + 0.7 * edge_sum / mass
 
 
+def _coupled_lower_bound(
+    nodes: Sequence[Node],
+    edges: Sequence[Edge],
+    kg_nodes: Mapping[str, Node],
+    kg_edges: Sequence[Triple],
+    candidate_ids: Mapping[str, Sequence[str]],
+    partial: Mapping[str, str | None],
+) -> float:
+    """Lower bound that keeps several unfinished edges on one candidate.
+
+    The ordinary bound minimizes each unfinished edge independently.  Here,
+    edges incident to the same unassigned query node share one candidate
+    during the minimization.  This is still a lower bound because every
+    complete assignment is included in the candidate domain.
+    """
+    by_pair: dict[tuple[str, str], list[str]] = {}
+    for triple in kg_edges:
+        by_pair.setdefault((triple.source, triple.target), []).append(triple.relation)
+
+    node_sum = 0.0
+    for node in nodes:
+        if node.id in partial:
+            image = partial[node.id]
+            node_sum += (
+                0.8
+                if image is None
+                else (
+                    0.0 if node.label == "?" else label_distance(node.label, kg_nodes[image].label)
+                )
+            )
+
+    unfinished = [
+        edge for edge in edges if edge.source not in partial or edge.target not in partial
+    ]
+    assigned_edge_sum = 0.0
+    mass = sum(max(0.2, min(1.0, edge.confidence)) for edge in edges)
+    grouped: dict[str, list[Edge]] = {}
+    for edge in unfinished:
+        unknown = edge.source if edge.source not in partial else edge.target
+        grouped.setdefault(unknown, []).append(edge)
+
+    def edge_cost(edge: Edge, image: str | None) -> float:
+        other_id = edge.target if edge.source not in partial else edge.source
+        other = partial.get(other_id)
+        if image is None or other is None:
+            return 1.0
+        source, target = (image, other) if edge.source not in partial else (other, image)
+        return min(
+            (_edge_distance(edge.relation, r) for r in by_pair.get((source, target), ())),
+            default=1.0,
+        )
+
+    grouped_edges = {id(edge) for group in grouped.values() for edge in group}
+    for edge in edges:
+        if id(edge) in grouped_edges:
+            continue
+        if edge.source not in partial or edge.target not in partial:
+            continue
+        source, target = partial[edge.source], partial[edge.target]
+        best = min(
+            (_edge_distance(edge.relation, r) for r in by_pair.get((source, target), ())),
+            default=1.0,
+        )
+        assigned_edge_sum += max(0.2, min(1.0, edge.confidence)) * best
+
+    for unknown, group in grouped.items():
+        domain = [
+            value for value in candidate_ids.get(unknown, ()) if value not in partial.values()
+        ]
+        weight = sum(max(0.2, min(1.0, edge.confidence)) for edge in group)
+        if not domain:
+            assigned_edge_sum += weight
+            continue
+        assigned_edge_sum += min(
+            sum(max(0.2, min(1.0, edge.confidence)) * edge_cost(edge, image) for edge in group)
+            for image in domain
+        )
+    return 0.3 * node_sum / len(nodes) + 0.7 * assigned_edge_sum / mass
+
+
 def beam_search(
     nodes: Sequence[Node],
     edges: Sequence[Edge],
@@ -137,10 +217,13 @@ def beam_search(
     beam_width: int = 64,
     max_expansions: int = 50_000,
     top_k: int = 10,
+    bound_strategy: str = "independent",
 ) -> SearchOutcome:
     """Approximate beam search. Never claims global optimality after beam pruning."""
     if not nodes or beam_width < 1 or max_expansions < 1 or top_k < 1:
         raise ValueError("nonempty nodes and positive limits required")
+    if bound_strategy not in {"independent", "coupled"}:
+        raise ValueError("bound_strategy must be independent or coupled")
     started = perf_counter()
     degree = {node.id: 0 for node in nodes}
     for edge in edges:
@@ -175,9 +258,14 @@ def beam_search(
                     return SearchOutcome(
                         (), expanded - 1, perf_counter() - started, "budget_exhausted", False
                     )
-                next_states.append(
-                    (_lower_bound(nodes, edges, kg_nodes, by_pair, new_state), new_state)
+                bound = (
+                    _lower_bound(nodes, edges, kg_nodes, by_pair, new_state)
+                    if bound_strategy == "independent"
+                    else _coupled_lower_bound(
+                        nodes, edges, kg_nodes, kg_edges, candidate_ids, new_state
+                    )
                 )
+                next_states.append((bound, new_state))
         if not next_states:
             return SearchOutcome(
                 (), expanded, perf_counter() - started, "no_feasible_mapping", False
